@@ -13,8 +13,8 @@ modes and buy nothing at ten items a day.
    RSS ──▶ fetch ──▶ [ items ]
                         │
                         ▼
-                      bind ──────▶ OpenAlex / Crossref
-                        │           (validity filter, then score)
+                      bind ──────▶ OpenAlex / Crossref / Europe PMC / Semantic Scholar
+                        │           (V1-V4, resolve abstracts, V5, then score)
                         ▼
                    Binding{Bound|Weak|Unbound}
                         │
@@ -45,6 +45,7 @@ makes NFR-2 (independent, idempotent stages) and SC-5 (offline replay) hold.
 | `store` | persistence, the ledger | typed rows in, typed rows out | – | – |
 | `fetch` | RSS ingestion | `Source → [Item]`, failures reported not raised | yes | – |
 | `bind` | primary-source identification | `Item → Binding` | yes | – |
+| `abstracts` | the abstract resolution chain | `DOI → (text, supplying catalogue)`, a failed hop is a miss | yes | – |
 | `corroborate` | cross-source matching | `Item → Corroboration` | – (reads store) | – |
 | `claims` | claim extraction and verdicts | `(Item, Binding) → [Verdict]` | – | **propose only** |
 | `assess` | limitation rules | `(Item, Binding) → Assessment` | – | – |
@@ -102,6 +103,8 @@ guaranteed at the type boundary rather than trusted to the search code.
 | [ADR-006](adr/ADR-006-abstract-resolution-chain.md) | Abstracts resolve through an ordered DOI-keyed catalogue chain, not one source |
 | [ADR-007](adr/ADR-007-springer-catalogue-and-the-open-access-constraint.md) | Springer Nature joins the chain, open-access content only, enforced in code |
 | [ADR-008](adr/ADR-008-abstract-resolution-placement.md) | The chain runs inside `bind`, between discovery and V5, over a bounded candidate prefix |
+| [ADR-009](adr/ADR-009-journal-feed-has-no-role.md) | A journal feed has no role in the source model |
+| [ADR-010](adr/ADR-010-minimum-abstract-length.md) | Text shorter than a real abstract is not an abstract (proposed) |
 
 ## 5. Data flow and the ledger
 

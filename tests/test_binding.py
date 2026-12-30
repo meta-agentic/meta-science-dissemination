@@ -40,10 +40,12 @@ def candidate(**kw) -> bind.Candidate:
 
 
 class TestValidity:
-    """V1-V5, checked before scoring."""
+    """V1-V4, then V5 once abstracts are resolved. All before scoring."""
 
     def test_valid_candidate_passes(self):
         ok, rule, _ = bind.is_valid_candidate(candidate(), news_item(), SETTINGS)
+        assert ok, rule
+        ok, rule, _ = bind.has_usable_abstract(candidate(abstract="A real abstract. " * 20), SETTINGS)
         assert ok, rule
 
     def test_v1_candidate_that_is_the_item_itself_is_rejected(self):
@@ -86,8 +88,7 @@ class TestValidity:
 
     def test_v5_candidate_without_an_abstract_is_rejected(self):
         for blank in ("", "   ", "\n"):
-            ok, rule, _ = bind.is_valid_candidate(
-                candidate(abstract=blank), news_item(), SETTINGS)
+            ok, rule, _ = bind.has_usable_abstract(candidate(abstract=blank), SETTINGS)
             assert not ok and rule == "V5", repr(blank)
 
     def test_the_spikes_actual_failure_case(self):
