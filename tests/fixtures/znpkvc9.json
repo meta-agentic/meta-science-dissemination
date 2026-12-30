@@ -1,0 +1,585 @@
+{
+ "captured_at": "2026-12-30T20:09:14+00:00",
+ "item": {
+  "id": "science_news:429fcd195b5b6e6b",
+  "source_id": "science_news",
+  "title": "To prevent forest fires, Trump wants to end a road-building ban. Scientists are skeptical",
+  "link": "https://www.science.org/content/article/prevent-forest-fires-trump-wants-end-road-building-ban-scientists-are-skeptical",
+  "summary": "Administration claims decades-old “roadless rule” prevents efforts to improve forest health",
+  "doi": "10.1126/science.znpkvc9",
+  "author": "Warren Cornwall",
+  "published_at": "2026-09-04T10:00:00+00:00",
+  "fetched_at": "2026-09-06T11:34:12+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.znpkvc9",
+  "title": "To prevent forest fires, Trump wants to end a road-building ban. Scientists are skeptical",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-09-04",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "Trump wants to end a road-building ban in order to prevent forest fires",
+   "type": "causal",
+   "numbers": []
+  },
+  {
+   "text": "Scientists are skeptical of the claim that ending the road-building ban will prevent forest fires",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "The administration claims the decades-old 'roadless rule' prevents efforts to improve forest health",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "The US Department of Agriculture has proposed rescinding the 2001 Roadless Area Conservation Rule",
+   "type": "attribution",
+   "numbers": [
+    "2001"
+   ]
+  },
+  {
+   "text": "The Roadless Area Conservation Rule generally prohibits timber harvest and road building in inventoried roadless areas across the National Forest System",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "The need to address wildfire is cited as a primary purpose for overturning the Roadless Rule",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "The researchers analyzed four decades of spatially explicit wildfire data across the 11 western states",
+   "type": "attribution",
+   "numbers": [
+    "11"
+   ]
+  },
+  {
+   "text": "Inventoried roadless areas and developed lands burned at broadly similar annual proportional rates",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "From 1984 to 2023, inventoried roadless areas burned at an estimated 1.13 times the annual rate of developed lands, with a 95% confidence interval of 0.92 to 1.36",
+   "type": "quantity",
+   "numbers": [
+    "1984",
+    "2023",
+    "1.13",
+    "95",
+    "0.92",
+    "1.36"
+   ]
+  },
+  {
+   "text": "From 2014 to 2023, inventoried roadless areas burned at an estimated 0.89 times the annual rate of developed lands, with a confidence interval of 0.70 to 1.17",
+   "type": "quantity",
+   "numbers": [
+    "2014",
+    "2023",
+    "0.89",
+    "0.70",
+    "1.17"
+   ]
+  },
+  {
+   "text": "Congressionally designated wilderness areas, which would be unaffected by the proposed rule change, burned at almost double the annual rate of inventoried roadless areas or developed lands",
+   "type": "quantity",
+   "numbers": []
+  },
+  {
+   "text": "The study concludes that the Roadless Rule has limited overall influence on wildfire at broad spatial scales",
+   "type": "causal",
+   "numbers": []
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": []
+  },
+  "crossref search": {
+   "message": {
+    "items": [
+     {
+      "DOI": "10.1126/science.znpkvc9",
+      "title": [
+       "To prevent forest fires, Trump wants to end a road-building ban. Scientists are skeptical"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         4
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1525/9780520416949-006",
+      "title": [
+       "3 Adventures in Roadless Road Trips"
+      ],
+      "container-title": [
+       "Dream Road to Pan America"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.38035/ijphs.v4i3.2286",
+      "title": [
+       "Review of Pending Inpatient Claims to Improve the Effectiveness of BPJS Health Claims at Muhammadiyah Hospital Bandung"
+      ],
+      "abstract": "a administrative administrative aims and and and and and and are are as as Bandung between BPJS BPJS BPJS by by can caused causes causes causes claim claim claims claims claims claims claims claims claims, claims. codes. common delayed diagnosis discrepancies documentation, during effectiveness effectiveness effectiveness. enhance errors errors, errors, essential evaluating examine expected findings for frequent generally hospital hospital. identify improvement improving incidence incomplete inpatient inpatient inpatient insight into involved, is issue Kesehatan Kesehatan Kesehatan lead measures medical medical Muhammadiyah of of of of of of of or overall payments Pending Pending pending pending pending pending potential procedure process. process. provide records reduce reduce represent RS situations specific strategies study submission Such supporting taken the the the the the the the the the The the the Therefore, This to to to to to to types under well",
+      "container-title": [
+       "International Journal of  Psychology and  Health Science"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         7
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1126/science.aem2421",
+      "title": [
+       "Scientists question U.S. Forest Service’s rationale for rescinding ‘roadless rule’"
+      ],
+      "abstract": "<jats:p>Trump administration officials argue the change is necessary to reduce wildfire risk in national forests</jats:p>",
+      "container-title": [
+       "Science"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         10
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1111/csp2.70411",
+      "title": [
+       "Roadless status under the Roadless Area Conservation Rule is not associated with increased wildfire in the\n                    <scp>US</scp>\n                    National Forest System"
+      ],
+      "abstract": "(95% (CI: 0.70 0.89 0.92 1.13 1.17). 1.36). 11 1984 2001 2014 2023, 2023, a Abstract across across address Agriculture almost an an analysis analyzed and and and and and annual annual annual annual Area areas areas areas areas areas areas areas areas, as assess at at at at at at be between broad broadly building burn burned burned burned burned by change, CI: cited classes Congressionally Conservation data decades decision demonstrating Department designated developed developed developed developed developed developed differences different double estimated estimated explicit extent extent facilitate fire fire for Forest forest four From From generally harvest has has in in indicates influence informed inventoried inventoried inventoried inventoried inventoried inventoried is lands lands lands lands lands. landscape. limited making, National national need of of of of of of of of on or Our overall overturning portions primary prohibits proportional proposed proposed purpose rate rate rate rates, rates. rescinding road roaded Roadless roadless Roadless roadless roadless roadless roadless roadless roadless Roadless rule Rule Rule, Rule. scales. severity shows similar similar spatial spatially states study System. that that that The the the The the the the the the the the the the the the This timber times times to To to to to to to unaffected US versus we western which which wilderness wildfire wildfire wildfire would",
+      "container-title": [
+       "Conservation Science and Practice"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         8
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.63120/partnership.v1i1.152",
+      "title": [
+       "Legal Education on Inheritance and Land Administration as An Efforts to Prevent Disputes in Ringinputih Village"
+      ],
+      "abstract": "(KKN), (SKAW), a a about about activity activity, administration. administrative aimed analyzed and and and and and and and and and approach as asset asset asset asset asset awareness beyond C C can cause Certificates communities community Community community completeness, comprising concerns conducted conflict. coordination Data deliberation deliberation demonstrating descriptively determination, discussions discussions, dispute disputes disputes. distribution distribution. document documentation, documents, documents, education, emphasize escalating extend family family findings findings from group heir Heirs heirs, highlighted identification, identified improve incomplete inheritance inheritance inheritance inheritance inheritance, inherited inherited interfaith into involving issues knowledge lack Land land land land land land, laws, legal legal legal legal Letter Letter literacy management management marital marriages, means need needs. Observations observations, observations, of of of of officials officials, ownership ownership Participants participants’ participatory peaceful prevent preventing previous problems procedures. Program program program’s promoting property, question-and-answer questions raised records, regarding relevance resolution. responses. rights, service Service sessions. show strengthen that the The The the The the These This through to to to to to uncertainty used using village village were when while with with",
+      "container-title": [
+       "Partnership: Journal of Applied Social Research"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         15
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1186/isrctn13141154",
+      "title": [
+       "Using a digital tool to help workplaces prevent violence and other psychosocial risks and improve worker well-being and health"
+      ],
+      "container-title": [
+       "http://isrctn.com/"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         29
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.21070/ups.11970",
+      "title": [
+       "Efforts to Improve Fine Motor Skills of 4-5 Year Old Children Through Beading Activities Using Recycled Materials"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         14
+        ]
+       ]
+      },
+      "type": "posted-content",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1111/jvs.70177",
+      "title": [
+       "Long‐Term Structural, Compositional, and Ecological Shifts in a Temperate Old‐Growth Forest: Insights From Six Decades of Vegetation Resurveys"
+      ],
+      "abstract": "(51 (i) (ii) , 1967 1983, 2 2 2015, 2015. 2025 2025; 400‐m 49‐m 62 a a a a a a A. Abies ABSTRACT accompanied across across across Aims alba alba alpha, also analyses analyses analyzed and and and and and and and and and and and and and and and and and and are are around arranged as as assessed be be Because beta beta, beta‐diversity biotic biotic both Braun–Blanquet Braun–Blanquet Braun–Blanquet broad browsing. but by by can canopy cautiously. change change change change. changes changes, climate climatic, community community community‐weighted comparison complementary complementary complex components. composition, composition; compositional Conclusions conditions, conditions, conducted congruence consistency consistency consistent consistently contrast, contrasting cover. cover; dataset datasets datasets, datasets: decades decades, decline decline declined decreasing demonstrate derived designs Despite different Dinaric disentangle disentangling diversity diversity diversity, diversity; dominance driven drivers drivers. due ecological Ecological ecosystems Ellenberg Ellenberg essential evaluated evaluating even even evidence exact Fagus focusing for for for forest forest forest Forest forest forest, forests from from gamma global ha), herb‐layer highlights historical historical historical homogenization homogenization homogenization. how identified in in in in in in in In in in increasing increasing increasing indicates indicating indicator indicator indicators inferred inferred interacting interpretation interpreted largely layers, light likely local localized, Location locations Long‐term long‐term long‐term long‐term long‐term long‐term long‐term losers, loss. main markedly methodologies. Methods moisture monitoring Mountains, Multivariate must nestedness new not nutrient of of of of of of of of of of old‐growth old‐growth old‐growth on on only original Our over particularly partitioning persistent plant plot plots plots. plot‐level plot‐level precisely pressures. primarily pronounced quantified Rajhenavski rather rather reaction, recorded reduction regeneration regeneration relevés relevés relevés remained remained repeated reserve reserve reserve‐level reserve‐level respond Results results resurvey resurvey resurvey. resurveys resurveys, revealed richness robustness Rog second semi‐permanent shifted shifts shifts shifts showing significant six six Slovenia. soil species species species species species species Species‐level stable, stable. strict strongly structural structural, structurally structure structure, supports suppressed, surveys sustained sylvatica systematically temperate temporal than than that that the the The the The the the the the the thermophilization, these this to to to transient trends trends trends turnover turnover two two under undergo understanding ungulate unknown, used useful using values values. vegetation vegetation vegetation vegetation vegetation vegetation‐layer warming was We We We were were were when while while winners with with with",
+      "container-title": [
+       "Journal of Vegetation Science"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1016/j.sleh.2026.08.007",
+      "title": [
+       "Drowsy driving prevention: Building on history, a purposeful platform, and the road ahead"
+      ],
+      "container-title": [
+       "Sleep Health"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1016/j.biocon.2026.111950",
+      "title": [
+       "Roadless rule rescission threatens highest integrity forest ecosystems in the United States"
+      ],
+      "container-title": [
+       "Biological Conservation"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1177/00178969261505703",
+      "title": [
+       "Building national policy to prevent gender-based violence against LGBTIQA+ people: A case study"
+      ],
+      "abstract": "(LGBTIQA+) , A a a against also and and and and and and and and and and and and and approaches approaches asexual associated at Australia Australia. authors’ based be been between beyond bisexual, broadening building can can capacity-building. case case case challenges change. community Conclusion: consultation, contribute contribution Design: develop development development, diverse diverse, Drawing education education engagement engagement, equitable established established. examines examines excluded experiences expertise expertise extend focuses for framework framework frameworks framework’s from gay, gender gender gender-based gender-based have health health Health health highlights historically how how However, identifies illustrates implementation in in including individual influence inform inform insider-perspective instrumental intersex, It knowledge La learning Lesbian, LGBTIQA+ LGBTIQA+ longer-term major Methods: national national navigating negotiating Objectives: of of on on on organisational other Our outcomes paper partnership partnerships. people people. policy policy policy-level preventing prevention prevention prevention. programme’s queer, Rainbow reflections, reflective, remains resistance Results: role sector sector sector-wide Setting: sexuality specialist specialist stakeholders. study study study study study supporting The the the the The the The the This through to to to to to to to trans translation, Trobe understandings undertaken. University, violence violence, was Watch wellbeing with with",
+      "container-title": [
+       "Health Education Journal"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         18
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1038/d41586-026-03023-0",
+      "title": [
+       "Chemists struggle to ditch hazardous solvents — even after decades of ‘green’ efforts"
+      ],
+      "container-title": [
+       "Nature"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         25
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.70387/001c.173647",
+      "title": [
+       "Building a Multisectoral Coalition to Prevent Lead Exposure in Ethiopia"
+      ],
+      "abstract": "(LMICs) (PLF). 2025 a a a a actions activities, advocacy advocated affect agencies among and and and and and and and and are article Authority awareness. be between by century children. clear coalition Coalition collaboration continue could countries countries. creation despite Despite due efforts efforts. enhance Environmental Ethiopia Ethiopia, Ethiopia. Ethiopian Ethiopian evidence exposure exposure, for for formal furthered Future future global Global have health Health health, high high-income human in in in in in increase initiatives insufficient interest last Lead lead Lead Lead-Free lead’s LMICs, low- major major Many meaningful memorandum middle-income milestones Ministry mitigation mothers multisectoral of of of of of of of other outlines over particularly particularly Partnership persists poisoning Poisoning populations prevention Prevention progress Protection public remains risks signed sources South. steps strategies, substantial Such supported that the The the The the the the the This threat through to to to to to understanding vulnerable were which",
+      "container-title": [
+       "Journal of Environmental Health"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         1
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1007/s10653-026-03639-1",
+      "title": [
+       "Four decades after the Chernobyl accident: vertical distribution and operational fractionation of 137Cs in forest soil of the Opole Anomaly, Poland"
+      ],
+      "container-title": [
+       "Environmental Geochemistry and Health"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         14
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.64628/aai.enn4nhfs7",
+      "title": [
+       "Breeding only healthy dogs can backfire – how efforts to prevent disease in dachshunds can hurt in the long run"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         30
+        ]
+       ]
+      },
+      "type": "posted-content",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1097/01.wnt.0001291704.35871.6f",
+      "title": [
+       "Professional Fulfillment May Lead to Better Brain Health for Neurologists"
+      ],
+      "container-title": [
+       "Neurology Today"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         5
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1080/13416979.2026.2746158",
+      "title": [
+       "Development of research on retention forestry over the last four decades"
+      ],
+      "container-title": [
+       "Journal of Forest Research"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         10
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1001/jamahealthforum.2026.2345",
+      "title": [
+       "Removing Synthetic Food Dyes from the Food Supply—Contextualizing the Efforts of the US Food and Drug Administration"
+      ],
+      "abstract": "<jats:p>This Viewpoint examines the regulatory landscape of synthetic food dyes, highlights recent federal and state actions, and discusses implications for policy, industry, and clinical practice.</jats:p>",
+      "container-title": [
+       "JAMA Health Forum"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         7
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1371/journal.pgph.0007257",
+      "title": [
+       "Building better citation practices in public health research: Practical considerations for student researchers, from source discovery to crafting and positioning claims"
+      ],
+      "abstract": "a a academic academic academic active address advice affect AI AI, AI-powered and and and and and and and and and and and and and and and and and and approaches, are arguments arguments, arguments. arising article, article, as as benefits best bias, both broader build building can can careers. choosing citation citation citation citation citations citing claims claims, claims, comprehensive conducting connect considerations craft craft credible critical Despite different Discovering, discovery, discuss drawing effective effectively encounter errors, Finally, for for for for for formal framing from from from fundamental generative Given guidance health health highlight how importance improve In In including including influence inform introductory is is judgment. limited literature literature, many many methodological no of of of of offer offer often on on or or our our our our our our papers. particularly persuades persuasive pitfalls pitfalls plagiarism. point, position potential potential practical practical practices practices practices practices, practices. provide public public publications quality questions, quotation readers reading reading, receive refine reflect research research research research research researchers researchers researchers researchers rise scientific searches selecting selecting, serve shape skills sound. source source source source sources Sources sources sources sources sources specific stance starting strategies strengthen struggle student student student student successful successfully such such support synthesis techniques that that that the the the the the the their their their their them these thinking thinking, this this this throughout to to to to to to to to to to to tools tools, training training, types uncritical use use use use. using Using valuable we We we we we which will Without work writing writing writing, writing. writing.",
+      "container-title": [
+       "PLOS Global Public Health"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         9
+        ]
+       ]
+      },
+      "type": "journal-article"
+     }
+    ]
+   }
+  },
+  "openalex 10.1126/science.aem2421": {
+   "abstract_inverted_index": {
+    "Trump": [
+     0
+    ],
+    "administration": [
+     1
+    ],
+    "officials": [
+     2
+    ],
+    "argue": [
+     3
+    ],
+    "the": [
+     4
+    ],
+    "change": [
+     5
+    ],
+    "is": [
+     6
+    ],
+    "necessary": [
+     7
+    ],
+    "to": [
+     8
+    ],
+    "reduce": [
+     9
+    ],
+    "wildfire": [
+     10
+    ],
+    "risk": [
+     11
+    ],
+    "in": [
+     12
+    ],
+    "national": [
+     13
+    ],
+    "forests.": [
+     14
+    ]
+   }
+  },
+  "europepmc 10.1126/science.aem2421": {
+   "resultList": {
+    "result": [
+     {
+      "doi": "10.1126/science.aem2421",
+      "abstractText": "Trump administration officials argue the change is necessary to reduce wildfire risk in national forests."
+     }
+    ]
+   }
+  },
+  "semanticscholar 10.1126/science.aem2421": {
+   "abstract": "Trump administration officials argue the change is necessary to reduce wildfire risk in national forests."
+  },
+  "openalex 10.1038/d41586-026-03023-0": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1038/d41586-026-03023-0": {
+   "resultList": {
+    "result": [
+     {
+      "doi": "10.1038/d41586-026-03023-0",
+      "abstractText": null
+     }
+    ]
+   }
+  },
+  "semanticscholar 10.1038/d41586-026-03023-0": {
+   "abstract": null
+  }
+ }
+}

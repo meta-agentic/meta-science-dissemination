@@ -1,0 +1,546 @@
+{
+ "captured_at": "2026-12-30T20:11:24+00:00",
+ "item": {
+  "id": "science_news:28b76f9373d51b77",
+  "source_id": "science_news",
+  "title": "Dutch news media get hefty fines for ‘promoting’ weight loss drugs",
+  "link": "https://www.science.org/content/article/dutch-news-media-get-hefty-fines-promoting-weight-loss-drugs",
+  "summary": "Regulators crack down on stories that were too positive about drugs that target GLP-1",
+  "doi": "10.1126/science.zjte01v",
+  "author": "Jop de Vrieze",
+  "published_at": "2026-09-03T02:27:00+00:00",
+  "fetched_at": "2026-09-06T11:34:12+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.zjte01v",
+  "title": "Dutch news media get hefty fines for ‘promoting’ weight loss drugs",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-09-03",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "Dutch news media received hefty fines for promoting weight loss drugs.",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "Regulators cracked down on stories that were too positive about drugs that target GLP-1.",
+   "type": "causal",
+   "numbers": []
+  },
+  {
+   "text": "The study analyzed 23,580 English-language posts from the United States in 2023.",
+   "type": "quantity",
+   "numbers": [
+    "23,580",
+    "2023"
+   ]
+  },
+  {
+   "text": "A total of 26,832 initial posts were collected in 2023.",
+   "type": "quantity",
+   "numbers": [
+    "26,832",
+    "2023"
+   ]
+  },
+  {
+   "text": "4.6% of posts (1087 of 23,580) mentioned insulin.",
+   "type": "quantity",
+   "numbers": [
+    "4.6",
+    "1087",
+    "23,580"
+   ]
+  },
+  {
+   "text": "95.4% of posts (n=22,493) did not mention insulin.",
+   "type": "quantity",
+   "numbers": [
+    "95.4",
+    "22,493"
+   ]
+  },
+  {
+   "text": "Semaglutide-containing drugs such as Ozempic and Mounjaro were the most referenced medications, particularly in weight-loss contexts.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "Weight loss conversations made up the majority of online posts.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "Only 7% to 10% of posts came from self-identified physicians.",
+   "type": "quantity",
+   "numbers": [
+    "7",
+    "10"
+   ]
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": []
+  },
+  "crossref search": {
+   "message": {
+    "items": [
+     {
+      "DOI": "10.1126/science.zjte01v",
+      "title": [
+       "Dutch news media get hefty fines for ‘promoting’ weight loss drugs"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         3
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1136/bmj-2026-100992",
+      "title": [
+       "GLP-1s in the media: Dutch news groups fined over positive coverage"
+      ],
+      "container-title": [
+       "BMJ"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         29
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1136/bmj-2026-100904",
+      "title": [
+       "Weight loss drugs: Does microdosing GLP-1s work?"
+      ],
+      "container-title": [
+       "BMJ"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         1
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1001/jama.2026.25990",
+      "title": [
+       "Combination Weight Loss Drugs, Food Noise, Pediatric GLP-1 Medications, and More From ObesityWeek"
+      ],
+      "abstract": "<jats:p>This Medical News article is an interview with Marc-Andre Cornier, MD, immediate past president of The Obesity Society and a professor of medicine at the Medical University of South Carolina.</jats:p>",
+      "container-title": [
+       "JAMA"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         4
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1136/bmj-2026-100557",
+      "title": [
+       "GLP-1 deaths: Are weight loss drugs linked to hundreds of fatalities?"
+      ],
+      "container-title": [
+       "BMJ"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         12
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.3390/antiox15091143",
+      "title": [
+       "Phytochemicals and Irisin as Multi-Target Regulators of Adipose Tissue Browning and Metabolic Reprogramming: Synergies with GLP-1 Pathways"
+      ],
+      "abstract": "(berberine, a A a acid across across act adipocytes, adipose against aims AMPK, and and and and and and and and and and and and and and and and and as axes. Background: Both brain, browning by can capsaicin, catechins, cell- characterized chronic Co-targeting comprehensive Conclusions: conducted databases, de disorder disturbances, drive dysfunction electronic energy energy enhances enhancing Evidence: examine exercise-induced expenditure. fatty for framework groundwork gut, hepatocytes, homeostasis, homeostasis, identify impaired in in in in in including including increases inflammation, integrative irisin irisin irisin irisin, is key key laying lipogenesis literature liver low-grade major mechanisms mechanistic, metabolic metabolic metabolic metabolic metabolic metabolic metabolic mitochondrial mitochondrial modulate molecular multi-organ multi-target multifaceted myocytes. myokine novo Nrf2, Obesity obesity. Objectives: of of of of offers oxidation particularly pathways pathways, phycocyanin) phytochemicals phytochemicals phytochemicals phytochemicals PI3K/Akt/mTOR, powerful PPARγ. promoting properties PubMed, redox regulators relevant reprogramming reprogramming, reprogramming. restores Results: resveratrol, review roles Science, Scopus, search selected signaling signaling signaling SIRT1, six skeletal Sources strategy studies. suppressing synergistic systemic targeted that the the the the the the their therapies. thermogenesis These This This This thymoquinone, tissue, tissue-specific to to via vitro vivo, was Web white",
+      "container-title": [
+       "Antioxidants"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         9
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1038/d41586-026-04072-1",
+      "title": [
+       "Peptide cuts weight and appetite — without side effects of GLP-1 drugs"
+      ],
+      "container-title": [
+       "Nature"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         17
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.64628/ab.exhspacp5",
+      "title": [
+       "GLP-1 weight-loss drugs change how people eat, but nausea needs closer study"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         22
+        ]
+       ]
+      },
+      "type": "posted-content",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1038/d41586-026-03020-3",
+      "title": [
+       "GLP-1 drugs fail to help some people lose weight — scientists are on a quest for answers"
+      ],
+      "container-title": [
+       "Nature"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         24
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1016/j.phrs.2026.108382",
+      "title": [
+       "Beyond GLP-1: Amylin-based pharmacotherapy and the search for better-tolerated weight-loss drugs"
+      ],
+      "container-title": [
+       "Pharmacological Research"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.63725/uajsi.v1.i1.08",
+      "title": [
+       "Medicalising the Unruly Body: GLP-1 Drugs, Social Control and the Moral Regulation  of Body Weight"
+      ],
+      "abstract": "(2010–2026) (GLP-1 2020. 41 a a a A A a a a a a a Access achievement. across after against agonists and and and and and and and and and and and arguments around as asking becomes becomes between bibliographic body body body, body, but but charge. cheater, class, clinical coercion Collective combined complete condition conduct control control, control. converting corpus critical databases decisive delivers devalued deviant diffusion disciplinary dissolving do: drugs dutiful emerged. everyday extend failing fat fat fat-acceptance fatness, figures: finally finely following Four fracture frontier. gender geography, Global Global GLP-1 glucagon-like governable governance governed had hardens health health how identities in individualises inequalities intensify interpretive interrogated into is is its its judgement judgement, lapsed less life. matter, medical medical medicalisation medicalisation medicalisation, medicalised medicated migrates moment moral moral moral moral more most movements narrated narrative new non-compliant normality North not not of of of of of of of of of of one, operates peptide-1 pharmaceuticalisation Pharmaceuticalisation policy politicised. post-stigma PRISMA producing purchasable race, rapid RAs RAs) rather rather reads recede. receptor recode redistribute regainer, reported review scholarly science search self-management, sharply should size size-based so social social Social sociology sociology sources sources South South. stigma studies studies, synthesis systematic technology than than than that that The the the the the the the the the the the the the The theories they they thinness This through through through to treatment, under untreated. was was what what whether which which widely with without work work world",
+      "container-title": [
+       "University of Africa Journal of Social Inquiry"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         10
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1016/j.jagp.2026.03.023",
+      "title": [
+       "A RAPID REVIEW OF THE RAPID WEIGHT LOSS DRUGS: GLP-1 RECEPTOR AGONISTS ROLE IN NEUROCOGNITIVE DISORDERS"
+      ],
+      "container-title": [
+       "The American Journal of Geriatric Psychiatry"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1016/j.bodyim.2026.102213",
+      "title": [
+       "Associations between positive body image, embodiment, and GLP-1 consideration for weight loss among women in the United Kingdom"
+      ],
+      "container-title": [
+       "Body Image"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1377/forefront.20260928.917984",
+      "title": [
+       "Medicare’s Missing On-Ramp For Access To GLP-1s For Weight Management"
+      ],
+      "container-title": [
+       "Forefront Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         7
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1186/isrctn16837784",
+      "title": [
+       "Supporting weight-loss maintenance after GLP-1 therapy"
+      ],
+      "container-title": [
+       "http://isrctn.com/"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         27
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.21955/healthopenres.1115035.1",
+      "title": [
+       "GLP-1-related weight-loss medications and cancer"
+      ],
+      "abstract": "access; activity alongside and and and and and and benefits, biological but cancer cancer cancer concludes considers current current eating equity evidence evidence evidence; existing for for future GLP-1-related GLP-1-related healthy importance improve insufficient is It It limitations mechanisms; medication medications medications of of on or outcomes. physical position potential prevention prevention, priorities promising research. reviews risks specifically statement support survivorship. that the the This to to treatment use; using weight-loss",
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         28
+        ]
+       ]
+      },
+      "type": "posted-content"
+     },
+     {
+      "DOI": "10.2196/87590",
+      "title": [
+       "Social Media Discussions of Anti-Diabetic Drugs and the Popularity of GLP-1 Therapies: Content Analysis"
+      ],
+      "abstract": "(1087/23,580) (ADDs) (FDA) (GLP-1 (n=22,493) 10% 2023, 2023. 23,580 23,580 23,580 26,832 4.6% 7% 95.4% a A about about about Abstract access accessibility, ADDs ADDs, ADDs, Administration After agonists aimed an analysis analysis analyze analyzed and and and and and and and and and and and and antidiabetic antidiabetic antidiabetic are around as as associated Background behaviors Boolean by by calls came care. chronic clinical clinical clinician collected compared concerns concerns concerns. Conclusions conducted contexts. conversations conversations conversations Conversations conversations coverage, current current diabetes diabetes. did did discourse discourse discourse. disease dominated driving Drug drug drug drugs drugs drugs dual due efficacy emphasis engagement. English-language equitable examine expansion favored findings Food for for for for for for frequency from from gained GLP-1 glucagon-like growing guidance has health holistic illustrates in in in in in in included increasing initial insulin insulin insulin insulin, insulin-exclusive, insulin-inclusive, insulin. insurance interests is is Key keyword lifestyle like loss loss loss loss loss. loss. loss–associated loss–oriented made majority management management, managing marginal medication medications medications medications, medications. medications. mention mention mentioned mentions, Methods monitoring most Mounjaro much necessary need noninsulin not not Notably, now Objective of of of of of of of of of of Of of of of of of of off-label on on on ongoing online online online online online. Only opinions or or Ozempic Ozempic paper particularly patient patients peptide-1 perceptions perspectives physicians, physicians. post posts posts posts posts posts posts, posts. prescribed prominence prominent promoting proportion public public public public public public raises RAs RAs) recent receptor referenced reflected regarding regarding regarding remained Results retrospective sample searches self-identified self-identified Semaglutide-containing sentiment shift shortages, size. state States study study such supply surrounding surveillance terms, terms. that The the the the the the the the the the the The the the the thematic themes therapies therapies, these These This This This to to to to total underscore United up updated use use use using validation, versus visibility volume We We weight weight weight weight Weight weight weight weight weight weight-loss were were were widely with with with with with with with without without years;",
+      "container-title": [
+       "JMIR Diabetes"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         26
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.64628/aai.dqht6tj9x",
+      "title": [
+       "GLP-1 drugs are forcing retailers to overhaul return policies for clothes"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         16
+        ]
+       ]
+      },
+      "type": "posted-content",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1111/dom.71542/v2/review1",
+      "title": [
+       "Review for \"Weaker or Just Lighter? Monitoring Strength and Function, Not Just Lean Mass, During GLP-1 Weight Loss\""
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         30
+        ]
+       ]
+      },
+      "type": "peer-review",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1111/dom.71542/v1/review1",
+      "title": [
+       "Review for \"Weaker or Just Lighter? Monitoring Strength and Function, Not Just Lean Mass, During GLP-1 Weight Loss\""
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         10
+        ]
+       ]
+      },
+      "type": "peer-review",
+      "abstract": null
+     }
+    ]
+   }
+  },
+  "openalex 10.1038/d41586-026-03020-3": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1038/d41586-026-03020-3": {
+   "resultList": {
+    "result": [
+     {
+      "doi": "10.1038/d41586-026-03020-3",
+      "abstractText": null
+     }
+    ]
+   }
+  },
+  "semanticscholar 10.1038/d41586-026-03020-3": {
+   "abstract": null
+  },
+  "openalex 10.1038/d41586-026-04072-1": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1038/d41586-026-04072-1": {
+   "resultList": {
+    "result": [
+     {
+      "doi": "10.1038/d41586-026-04072-1",
+      "abstractText": null
+     }
+    ]
+   }
+  },
+  "semanticscholar 10.1038/d41586-026-04072-1": {
+   "abstract": null
+  },
+  "openalex 10.1136/bmj-2026-100557": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1136/bmj-2026-100557": {
+   "resultList": {
+    "result": [
+     {
+      "doi": "10.1136/bmj-2026-100557",
+      "abstractText": null
+     }
+    ]
+   }
+  },
+  "semanticscholar 10.1136/bmj-2026-100557": {
+   "abstract": null
+  },
+  "openalex 10.1136/bmj-2026-100992": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1136/bmj-2026-100992": {
+   "resultList": {
+    "result": [
+     {
+      "doi": "10.1136/bmj-2026-100992",
+      "abstractText": null
+     }
+    ]
+   }
+  },
+  "semanticscholar 10.1136/bmj-2026-100992": {
+   "abstract": null
+  }
+ }
+}

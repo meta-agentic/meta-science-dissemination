@@ -145,6 +145,16 @@ The tests cover the verification layer and the gate — the parts that decide
 what gets published. The prose generator is not unit-tested, because its output
 is constrained by what those functions let through.
 
+`tests/fixtures/` holds real news items with the catalogue answers and claims
+captured for them. The `test_corpus_*` modules run the whole analysis over them
+offline and check that no story confirms itself, that claims are verified only
+against an abstract, and that the gate says both yes and no. To refresh the
+items by hand, from the live feeds and catalogues:
+
+```bash
+.venv/bin/python scripts/capture_fixtures.py --feed
+```
+
 ## Licence
 
 MIT.

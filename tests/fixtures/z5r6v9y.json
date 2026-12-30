@@ -1,0 +1,1518 @@
+{
+ "captured_at": "2026-12-30T20:00:49+00:00",
+ "item": {
+  "id": "science_news:0879d89f314f6f23",
+  "source_id": "science_news",
+  "title": "Major highway of the human nervous system gets a complete road map",
+  "link": "https://www.science.org/doi/10.1126/science.z5r6v9y",
+  "summary": "First comprehensive map of the vagus nerve may point to more precise stimulation therapies",
+  "doi": "10.1126/science.z5r6v9y",
+  "author": null,
+  "published_at": "2026-08-03T12:40:00+00:00",
+  "fetched_at": "2026-12-30T20:00:33+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.z5r6v9y",
+  "title": "Major highway of the human nervous system gets a complete road map",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-08-03",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "The vagus nerve now has a complete road map.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "This is the first comprehensive map of the vagus nerve.",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "The map may point to more precise vagus nerve stimulation therapies.",
+   "type": "causal",
+   "numbers": []
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": [
+    {
+     "doi": "https://doi.org/10.5281/zenodo.21473014",
+     "title": "Shakti Yoga: 9 Practices That Awaken Feminine Energy, Intuitive Movement, and the Body's Own Intelligence",
+     "abstract_inverted_index": {
+      "This": [
+       0
+      ],
+      "article": [
+       1,
+       35,
+       225
+      ],
+      "examines": [
+       2
+      ],
+      "Shakti": [
+       3,
+       44,
+       78,
+       154,
+       169,
+       178
+      ],
+      "Yoga": [
+       4,
+       170
+      ],
+      "—": [
+       5,
+       21,
+       80,
+       83,
+       87
+      ],
+      "the": [
+       6,
+       23,
+       27,
+       38,
+       51,
+       56,
+       64,
+       74,
+       91,
+       96,
+       121,
+       125,
+       150,
+       164,
+       174,
+       198,
+       220
+      ],
+      "constellation": [
+       7
+      ],
+      "of": [
+       8,
+       26,
+       43,
+       55,
+       77,
+       98,
+       153,
+       160,
+       168
+      ],
+      "yoga": [
+       9
+      ],
+      "practices": [
+       10,
+       167
+      ],
+      "oriented": [
+       11
+      ],
+      "toward": [
+       12
+      ],
+      "feminine": [
+       13,
+       161
+      ],
+      "energy": [
+       14,
+       54,
+       162
+      ],
+      "awareness,": [
+       15
+      ],
+      "intuitive": [
+       16,
+       84,
+       99
+      ],
+      "movement,": [
+       17
+      ],
+      "and": [
+       18,
+       31,
+       40,
+       71,
+       107,
+       124,
+       184,
+       197,
+       239
+      ],
+      "embodied": [
+       19
+      ],
+      "intelligence": [
+       20,
+       200
+      ],
+      "through": [
+       22,
+       219
+      ],
+      "dual": [
+       24
+      ],
+      "lens": [
+       25
+      ],
+      "Indian": [
+       28
+      ],
+      "philosophical": [
+       29,
+       41
+      ],
+      "tradition": [
+       30
+      ],
+      "contemporary": [
+       32
+      ],
+      "neuroscience.": [
+       33
+      ],
+      "The": [
+       34
+      ],
+      "proceeds": [
+       36
+      ],
+      "through:": [
+       37
+      ],
+      "etymology": [
+       39
+      ],
+      "basis": [
+       42
+      ],
+      "(Sanskrit:": [
+       45
+      ],
+      "shak,": [
+       46
+      ],
+      "to": [
+       47,
+       226
+      ],
+      "be": [
+       48
+      ],
+      "able/potent)": [
+       49
+      ],
+      "as": [
+       50,
+       59,
+       62,
+       90,
+       156,
+       177
+      ],
+      "primary": [
+       52
+      ],
+      "creative": [
+       53,
+       88
+      ],
+      "universe,": [
+       57
+      ],
+      "not": [
+       58
+      ],
+      "gender": [
+       60
+      ],
+      "but": [
+       61
+      ],
+      "quality;": [
+       63
+      ],
+      "Shiva-Shakti": [
+       65
+      ],
+      "duality": [
+       66
+      ],
+      "in": [
+       67
+      ],
+      "Soundarya": [
+       68
+      ],
+      "Lahari,": [
+       69
+      ],
+      "Tantra,": [
+       70
+      ],
+      "Samkhya": [
+       72
+      ],
+      "philosophy;": [
+       73
+      ],
+      "three": [
+       75
+      ],
+      "powers": [
+       76
+      ],
+      "(Ichha": [
+       79
+      ],
+      "will/desire,": [
+       81
+      ],
+      "Jnana": [
+       82
+      ],
+      "knowing,": [
+       85
+      ],
+      "Kriya": [
+       86
+      ],
+      "action)": [
+       89
+      ],
+      "governing": [
+       92
+      ],
+      "framework": [
+       93
+      ],
+      "for": [
+       94,
+       117
+      ],
+      "practice;": [
+       95
+      ],
+      "neuroscience": [
+       97
+      ],
+      "movement": [
+       100
+      ],
+      "(interoception,": [
+       101
+      ],
+      "anterior": [
+       102
+      ],
+      "insula,": [
+       103
+      ],
+      "afferent": [
+       104
+      ],
+      "vagal": [
+       105
+      ],
+      "fibres,": [
+       106
+      ],
+      "Eusebio": [
+       108
+      ],
+      "et": [
+       109,
+       191
+      ],
+      "al.’s": [
+       110
+      ],
+      "2022": [
+       111,
+       139
+      ],
+      "RCT": [
+       112
+      ],
+      "demonstrating": [
+       113
+      ],
+      "interoception-focused": [
+       114
+      ],
+      "yoga’s": [
+       115
+      ],
+      "superiority": [
+       116
+      ],
+      "mental": [
+       118
+      ],
+      "health": [
+       119
+      ],
+      "outcomes);": [
+       120
+      ],
+      "Ida": [
+       122
+      ],
+      "Nadi": [
+       123
+      ],
+      "nasal": [
+       126
+      ],
+      "cycle": [
+       127,
+       176,
+       179
+      ],
+      "brain": [
+       128
+      ],
+      "lateralization": [
+       129
+      ],
+      "research": [
+       130
+      ],
+      "(Werntz,": [
+       131
+      ],
+      "Shannahoff-Khalsa": [
+       132
+      ],
+      "UC": [
+       133
+      ],
+      "San": [
+       134
+      ],
+      "Diego": [
+       135
+      ],
+      "1983-1987;": [
+       136
+      ],
+      "Scientific": [
+       137
+      ],
+      "Reports": [
+       138
+      ],
+      "EEG": [
+       140
+      ],
+      "study)": [
+       141
+      ],
+      "confirming": [
+       142
+      ],
+      "left": [
+       143
+      ],
+      "nostril": [
+       144
+      ],
+      "breathing": [
+       145
+      ],
+      "activates": [
+       146
+      ],
+      "right-hemisphere": [
+       147
+      ],
+      "creative/intuitive": [
+       148
+      ],
+      "processing;": [
+       149
+      ],
+      "nine": [
+       151,
+       165
+      ],
+      "forms": [
+       152
+      ],
+      "(Navadurga)": [
+       155
+      ],
+      "a": [
+       157
+      ],
+      "functional": [
+       158
+      ],
+      "map": [
+       159
+      ],
+      "practices;": [
+       163
+      ],
+      "specific": [
+       166
+      ],
+      "with": [
+       171,
+       180
+      ],
+      "their": [
+       172
+      ],
+      "mechanisms;": [
+       173
+      ],
+      "menstrual": [
+       175
+      ],
+      "phase-aligned": [
+       181
+      ],
+      "practice": [
+       182
+      ],
+      "recommendations": [
+       183
+      ],
+      "meta-analysis": [
+       185
+      ],
+      "evidence": [
+       186
+      ],
+      "(Kim": [
+       187
+      ],
+      "SD": [
+       188
+      ],
+      "2019;": [
+       189
+      ],
+      "Tsai": [
+       190
+      ],
+      "al.": [
+       192
+      ],
+      "2024,": [
+       193
+      ],
+      "Sports": [
+       194
+      ],
+      "Medicine": [
+       195
+      ],
+      "Open);": [
+       196
+      ],
+      "somatic": [
+       199
+      ],
+      "argument": [
+       201
+      ],
+      "(embodied": [
+       202
+      ],
+      "cognition": [
+       203
+      ],
+      "research,": [
+       204
+      ],
+      "Gendlin’s": [
+       205
+      ],
+      "felt": [
+       206
+      ],
+      "sense,": [
+       207
+      ],
+      "Van": [
+       208
+      ],
+      "der": [
+       209
+      ],
+      "Kolk’s": [
+       210
+      ],
+      "body-based": [
+       211
+      ],
+      "trauma": [
+       212
+      ],
+      "research).": [
+       213
+      ],
+      "Six": [
+       214
+      ],
+      "internal": [
+       215
+      ],
+      "backlinks": [
+       216
+      ],
+      "are": [
+       217
+      ],
+      "woven": [
+       218
+      ],
+      "body": [
+       221
+      ],
+      "text": [
+       222
+      ],
+      "connecting": [
+       223
+      ],
+      "this": [
+       224
+      ],
+      "related": [
+       227
+      ],
+      "platform": [
+       228
+      ],
+      "content": [
+       229
+      ],
+      "on": [
+       230
+      ],
+      "mantras,": [
+       231
+      ],
+      "quantum": [
+       232
+      ],
+      "fields,": [
+       233
+      ],
+      "attraction": [
+       234
+      ],
+      "polarity,": [
+       235
+      ],
+      "consciousness,": [
+       236
+      ],
+      "cosmic": [
+       237
+      ],
+      "energy,": [
+       238
+      ],
+      "therapeutic": [
+       240
+      ],
+      "touch.": [
+       241
+      ]
+     },
+     "publication_date": "2026-07-21",
+     "type": "article",
+     "primary_location": {
+      "source": {
+       "display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.3389/fnins.2026.1867545",
+     "title": "Effects of acupuncture on mild cognitive impairment via the microbiota–gut–brain axis: a systematic review",
+     "abstract_inverted_index": {
+      "Background:": [
+       0
+      ],
+      "Mild": [
+       1
+      ],
+      "Cognitive": [
+       2,
+       128
+      ],
+      "Impairment": [
+       3
+      ],
+      "(MCI)": [
+       4
+      ],
+      "is": [
+       5
+      ],
+      "a": [
+       6,
+       148,
+       160,
+       168,
+       351
+      ],
+      "critical": [
+       7
+      ],
+      "window": [
+       8
+      ],
+      "for": [
+       9,
+       356
+      ],
+      "intervention": [
+       10
+      ],
+      "in": [
+       11,
+       40,
+       154,
+       163,
+       194,
+       199,
+       217
+      ],
+      "neurodegenerative": [
+       12
+      ],
+      "diseases.": [
+       13
+      ],
+      "As": [
+       14
+      ],
+      "emerging": [
+       15
+      ],
+      "evidence": [
+       16
+      ],
+      "suggests": [
+       17
+      ],
+      "the": [
+       18,
+       33,
+       42,
+       113,
+       126,
+       164,
+       186,
+       195,
+       200,
+       241,
+       327
+      ],
+      "role": [
+       19
+      ],
+      "of": [
+       20,
+       38,
+       58,
+       151,
+       172,
+       224,
+       274,
+       279,
+       288,
+       297,
+       307
+      ],
+      "microbiota-gut-brain": [
+       21
+      ],
+      "(MGB)": [
+       22
+      ],
+      "axis": [
+       23,
+       44
+      ],
+      "on": [
+       24,
+       88,
+       246
+      ],
+      "cognitive": [
+       25,
+       47,
+       123,
+       210,
+       357
+      ],
+      "health,": [
+       26
+      ],
+      "this": [
+       27
+      ],
+      "systematic": [
+       28,
+       51
+      ],
+      "review": [
+       29
+      ],
+      "aims": [
+       30
+      ],
+      "to": [
+       31,
+       45,
+       66,
+       178,
+       333
+      ],
+      "evaluate": [
+       32
+      ],
+      "efficacy": [
+       34
+      ],
+      "and": [
+       35,
+       61,
+       81,
+       135,
+       231,
+       233,
+       259,
+       285,
+       294,
+       305,
+       309,
+       317,
+       337
+      ],
+      "underlying": [
+       36
+      ],
+      "mechanisms": [
+       37
+      ],
+      "acupuncture": [
+       39,
+       120,
+       146,
+       196,
+       349
+      ],
+      "modulating": [
+       41,
+       326
+      ],
+      "MGB": [
+       43,
+       328
+      ],
+      "alleviate": [
+       46
+      ],
+      "decline.": [
+       48
+      ],
+      "Methods:": [
+       49
+      ],
+      "A": [
+       50
+      ],
+      "search": [
+       52
+      ],
+      "was": [
+       53,
+       191
+      ],
+      "conducted": [
+       54
+      ],
+      "across": [
+       55
+      ],
+      "PubMed/MEDLINE,": [
+       56
+      ],
+      "Web": [
+       57
+      ],
+      "Science,": [
+       59
+      ],
+      "Scopus,": [
+       60
+      ],
+      "Cochrane": [
+       62
+      ],
+      "CENTRAL": [
+       63
+      ],
+      "from": [
+       64,
+       156
+      ],
+      "inception": [
+       65
+      ],
+      "April": [
+       67
+      ],
+      "2026.": [
+       68
+      ],
+      "Following": [
+       69
+      ],
+      "PRISMA": [
+       70
+      ],
+      "2020": [
+       71
+      ],
+      "guidelines,": [
+       72
+      ],
+      "we": [
+       73
+      ],
+      "included": [
+       74
+      ],
+      "both": [
+       75
+      ],
+      "clinical": [
+       76,
+       97,
+       117,
+       188
+      ],
+      "randomized": [
+       77,
+       98,
+       144
+      ],
+      "controlled": [
+       78,
+       99
+      ],
+      "trials": [
+       79
+      ],
+      "(RCTs)": [
+       80
+      ],
+      "preclinical": [
+       82
+      ],
+      "animal": [
+       83,
+       106,
+       250
+      ],
+      "studies": [
+       84,
+       95
+      ],
+      "investigating": [
+       85
+      ],
+      "acupuncture's": [
+       86
+      ],
+      "effects": [
+       87,
+       269
+      ],
+      "MCI": [
+       89,
+       324
+      ],
+      "via": [
+       90
+      ],
+      "gut": [
+       91,
+       218
+      ],
+      "microbiota.": [
+       92
+      ],
+      "Results:": [
+       93
+      ],
+      "Five": [
+       94
+      ],
+      "(2": [
+       96
+      ],
+      "trials,": [
+       100
+      ],
+      "n": [
+       101,
+       108
+      ],
+      "=": [
+       102,
+       109
+      ],
+      "102": [
+       103
+      ],
+      "participants;": [
+       104
+      ],
+      "3": [
+       105
+      ],
+      "studies,": [
+       107,
+       118
+      ],
+      "165": [
+       110
+      ],
+      "animals)": [
+       111
+      ],
+      "met": [
+       112
+      ],
+      "inclusion": [
+       114
+      ],
+      "criteria.": [
+       115
+      ],
+      "In": [
+       116,
+       142,
+       183,
+       249
+      ],
+      "manual": [
+       119
+      ],
+      "significantly": [
+       121,
+       192,
+       253
+      ],
+      "improved": [
+       122,
+       254,
+       345
+      ],
+      "outcomes,": [
+       124
+      ],
+      "including": [
+       125,
+       221,
+       313
+      ],
+      "Montreal": [
+       127
+      ],
+      "Assessment": [
+       129,
+       138
+      ],
+      "(MoCA),": [
+       130
+      ],
+      "Mini-Mental": [
+       131
+      ],
+      "State": [
+       132
+      ],
+      "Examination": [
+       133
+      ],
+      "(MMSE),": [
+       134
+      ],
+      "Alzheimer's": [
+       136
+      ],
+      "Disease": [
+       137
+      ],
+      "Scale-Cognitive": [
+       139
+      ],
+      "Subscale": [
+       140
+      ],
+      "(ADAS-Cog).": [
+       141
+      ],
+      "one": [
+       143
+      ],
+      "trial,": [
+       145,
+       185
+      ],
+      "produced": [
+       147
+      ],
+      "mean": [
+       149,
+       170
+      ],
+      "reduction": [
+       150,
+       278
+      ],
+      "3.94": [
+       152
+      ],
+      "points": [
+       153,
+       174
+      ],
+      "ADAS-Cog": [
+       155
+      ],
+      "baseline": [
+       157
+      ],
+      "compared": [
+       158
+      ],
+      "with": [
+       159,
+       236,
+       272,
+       344
+      ],
+      "1.72-point": [
+       161
+      ],
+      "increase": [
+       162
+      ],
+      "waitlist": [
+       165
+      ],
+      "group,": [
+       166
+      ],
+      "yielding": [
+       167
+      ],
+      "between-group": [
+       169
+      ],
+      "difference": [
+       171
+      ],
+      "-5.66": [
+       173
+      ],
+      "(95%": [
+       175
+      ],
+      "CI:": [
+       176
+      ],
+      "-6.98": [
+       177
+      ],
+      "-4.35)": [
+       179
+      ],
+      "after": [
+       180
+      ],
+      "12": [
+       181
+      ],
+      "weeks.": [
+       182
+      ],
+      "another": [
+       184
+      ],
+      "total": [
+       187
+      ],
+      "effective": [
+       189
+      ],
+      "rate": [
+       190
+      ],
+      "higher": [
+       193
+      ],
+      "group": [
+       197,
+       202
+      ],
+      "than": [
+       198
+      ],
+      "control": [
+       201
+      ],
+      "(82.8%": [
+       203
+      ],
+      "vs.": [
+       204
+      ],
+      "61.3%,": [
+       205
+      ],
+      "p": [
+       206
+      ],
+      "<": [
+       207
+      ],
+      "0.05).": [
+       208
+      ],
+      "These": [
+       209,
+       340
+      ],
+      "improvements": [
+       211
+      ],
+      "were": [
+       212,
+       234,
+       270
+      ],
+      "accompanied": [
+       213
+      ],
+      "by": [
+       214,
+       325
+      ],
+      "favorable": [
+       215
+      ],
+      "alterations": [
+       216
+      ],
+      "microbiota": [
+       219,
+       332
+      ],
+      "composition,": [
+       220
+      ],
+      "increased": [
+       222,
+       301
+      ],
+      "abundance": [
+       223
+      ],
+      "butyrate-producing": [
+       225
+      ],
+      "taxa": [
+       226
+      ],
+      "such": [
+       227,
+       282
+      ],
+      "as": [
+       228,
+       283,
+       350
+      ],
+      "Faecalibacterium,": [
+       229
+      ],
+      "Ruminococcaceae,": [
+       230
+      ],
+      "Ruminococcus,": [
+       232
+      ],
+      "associated": [
+       235,
+       271
+      ],
+      "enhanced": [
+       237
+      ],
+      "functional": [
+       238,
+       247,
+       346
+      ],
+      "connectivity": [
+       239
+      ],
+      "within": [
+       240
+      ],
+      "brain's": [
+       242
+      ],
+      "default": [
+       243
+      ],
+      "mode": [
+       244
+      ],
+      "network": [
+       245
+      ],
+      "MRI.": [
+       248
+      ],
+      "models,": [
+       251
+      ],
+      "electroacupuncture": [
+       252
+      ],
+      "spatial": [
+       255
+      ],
+      "learning,": [
+       256
+      ],
+      "memory": [
+       257
+      ],
+      "performance,": [
+       258
+      ],
+      "exploratory": [
+       260
+      ],
+      "behavior": [
+       261
+      ],
+      "while": [
+       262
+      ],
+      "reducing": [
+       263
+      ],
+      "hippocampal": [
+       264
+      ],
+      "neuronal": [
+       265
+      ],
+      "damage.": [
+       266
+      ],
+      "Mechanistically,": [
+       267
+      ],
+      "these": [
+       268
+      ],
+      "enrichment": [
+       273
+      ],
+      "beneficial": [
+       275,
+       331
+      ],
+      "microbial": [
+       276,
+       341
+      ],
+      "taxa,": [
+       277
+      ],
+      "pro-inflammatory": [
+       280
+      ],
+      "bacteria": [
+       281
+      ],
+      "Proteobacteria": [
+       284
+      ],
+      "Escherichia-Shigella,": [
+       286
+      ],
+      "upregulation": [
+       287
+      ],
+      "intestinal": [
+       289,
+       298,
+       335
+      ],
+      "tight": [
+       290
+      ],
+      "junction": [
+       291
+      ],
+      "proteins": [
+       292
+      ],
+      "(ZO-1": [
+       293
+      ],
+      "Occludin),": [
+       295
+      ],
+      "restoration": [
+       296
+      ],
+      "barrier": [
+       299
+      ],
+      "integrity,": [
+       300
+      ],
+      "serotonin": [
+       302
+      ],
+      "(5-HT)": [
+       303
+      ],
+      "levels,": [
+       304
+      ],
+      "suppression": [
+       306
+      ],
+      "neuroinflammatory": [
+       308
+      ],
+      "oxidative": [
+       310
+      ],
+      "stress": [
+       311
+      ],
+      "markers,": [
+       312
+      ],
+      "TNF-α,": [
+       314
+      ],
+      "IL-1β,": [
+       315
+      ],
+      "IL-6,": [
+       316
+      ],
+      "reactive": [
+       318
+      ],
+      "oxygen": [
+       319
+      ],
+      "species.": [
+       320
+      ],
+      "Conclusion:": [
+       321
+      ],
+      "Acupuncture": [
+       322
+      ],
+      "alleviates": [
+       323
+      ],
+      "axis,": [
+       329
+      ],
+      "enriching": [
+       330
+      ],
+      "restore": [
+       334
+      ],
+      "integrity": [
+       336
+      ],
+      "suppress": [
+       338
+      ],
+      "neuroinflammation.": [
+       339
+      ],
+      "shifts": [
+       342
+      ],
+      "correlate": [
+       343
+      ],
+      "connectivity,": [
+       347
+      ],
+      "establishing": [
+       348
+      ],
+      "potent": [
+       352
+      ],
+      "gut-centric": [
+       353
+      ],
+      "neuroprotective": [
+       354
+      ],
+      "strategy": [
+       355
+      ],
+      "health.": [
+       358
+      ]
+     },
+     "publication_date": "2026-08-04",
+     "type": "review",
+     "primary_location": {
+      "source": {
+       "display_name": "Frontiers in Neuroscience"
+      }
+     }
+    }
+   ]
+  }
+ }
+}

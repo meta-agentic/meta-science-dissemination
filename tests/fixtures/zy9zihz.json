@@ -1,0 +1,477 @@
+{
+ "captured_at": "2026-12-30T20:04:03+00:00",
+ "item": {
+  "id": "science_news:c48826ce39fe50a6",
+  "source_id": "science_news",
+  "title": "The most compelling  Science  News stories of 2026—as picked by our editors",
+  "link": "https://www.science.org/content/article/most-compelling-cite-science-cite-news-stories-2026-picked-our-editors",
+  "summary": "From deepfakes to ancient dogs, these are the articles that stuck with our News editors this year",
+  "doi": "10.1126/science.zy9zihz",
+  "author": "Christie Wilcox",
+  "published_at": "2026-12-28T10:00:00+00:00",
+  "fetched_at": "2026-12-30T20:00:33+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.zy9zihz",
+  "title": "The most compelling Science News stories of 2026—as picked by our editors",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-12-28",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "Science News editors picked the most compelling Science News stories of 2026.",
+   "type": "attribution",
+   "numbers": [
+    "2026"
+   ]
+  },
+  {
+   "text": "The editors' selection of articles ranges in topic from deepfakes to ancient dogs.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "The listed articles stuck with the News editors this year.",
+   "type": "attribution",
+   "numbers": []
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": []
+  },
+  "crossref search": {
+   "message": {
+    "items": [
+     {
+      "DOI": "10.1126/science.zy9zihz",
+      "title": [
+       "The most compelling &lt;cite&gt;Science&lt;/cite&gt; News stories of 2026—as picked by our editors"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         28
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.59425/eabc.1796025600",
+      "title": [
+       "Asia still stuck in Trump’s Iran quagmire"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         30
+        ]
+       ]
+      },
+      "type": "report",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1515/9789629378295-004",
+      "title": [
+       "Chapter 3 Strategic and Tactical Stories"
+      ],
+      "container-title": [
+       "Brand Storytelling"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1126/science.zxo5mcg",
+      "title": [
+       "Our favorite online news stories of 2026"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         16
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1126/science.z5f0zpd",
+      "title": [
+       "&lt;em&gt;Science&lt;/em&gt;’s 2026 Breakthrough of the Year: AI transforms math"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         17
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.3366/9781474417662-002",
+      "title": [
+       "Preface by the General Editors"
+      ],
+      "container-title": [
+       "Short Stories I"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.7312/mers20696-008",
+      "title": [
+       "Notes"
+      ],
+      "container-title": [
+       "Dogs Save"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.7312/mers20696-006",
+      "title": [
+       "Coda"
+      ],
+      "container-title": [
+       "Dogs Save"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.7312/mers20696-fm",
+      "title": [
+       "Frontmatter"
+      ],
+      "container-title": [
+       "Dogs Save"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.7312/mers20696-010",
+      "title": [
+       "Index"
+      ],
+      "container-title": [
+       "Dogs Save"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.7312/mers20696-toc",
+      "title": [
+       "CONTENTS"
+      ],
+      "container-title": [
+       "Dogs Save"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.7312/mers20696-009",
+      "title": [
+       "Bibliography"
+      ],
+      "container-title": [
+       "Dogs Save"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.7312/mers20696-007",
+      "title": [
+       "Acknowledgments"
+      ],
+      "container-title": [
+       "Dogs Save"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1126/science.zchjz7u",
+      "title": [
+       "Ancient islanders ferried wallabies across the open sea"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         3
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.7312/mers20696-005",
+      "title": [
+       "4. Troubling Redemption"
+      ],
+      "container-title": [
+       "Dogs Save"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.7312/mers20696-004",
+      "title": [
+       "3. Relational Redemption"
+      ],
+      "container-title": [
+       "Dogs Save"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1126/science.zaznuxt",
+      "title": [
+       "Earth’s ancient magnetic field was nearly as strong as today’s"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         15
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1126/science.zkzgc8s",
+      "title": [
+       "Ancient Peruvians built big to withstand—and benefit from—El Niño"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         16
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1016/j.dajour.2026.100771",
+      "title": [
+       "Erratum: Omitted footnotes in previously published articles co-authored by editors"
+      ],
+      "container-title": [
+       "Decision Analytics Journal"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1126/science.zs1bpig",
+      "title": [
+       "The best online news stories of 2026, &lt;cite&gt;Science&lt;/cite&gt;’s Breakthrough of the Year, and social spiders"
+      ],
+      "container-title": [
+       "AAAS Podcast DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         17
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     }
+    ]
+   }
+  },
+  "openalex 10.3366/9781474417662-002": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.3366/9781474417662-002": {},
+  "semanticscholar 10.3366/9781474417662-002": {},
+  "openalex 10.1515/9789629378295-004": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1515/9789629378295-004": {},
+  "semanticscholar 10.1515/9789629378295-004": {},
+  "openalex 10.7312/mers20696-008": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.7312/mers20696-008": {},
+  "semanticscholar 10.7312/mers20696-008": {},
+  "openalex 10.7312/mers20696-006": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.7312/mers20696-006": {},
+  "semanticscholar 10.7312/mers20696-006": {},
+  "openalex 10.7312/mers20696-fm": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.7312/mers20696-fm": {},
+  "semanticscholar 10.7312/mers20696-fm": {}
+ }
+}

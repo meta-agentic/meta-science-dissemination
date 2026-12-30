@@ -1,0 +1,547 @@
+{
+ "captured_at": "2026-12-30T20:03:38+00:00",
+ "item": {
+  "id": "science_news:60faa14269b64307",
+  "source_id": "science_news",
+  "title": "Lab animals may have bad psychedelic trips that confound hallucinogen studies",
+  "link": "https://www.science.org/content/article/lab-animals-may-have-bad-psychedelic-trips-confound-hallucinogen-studies",
+  "summary": "Concerns about “set and setting” should guide testing of the drugs in nonhuman species, some researchers argue",
+  "doi": "10.1126/science.zkct9i3",
+  "author": "Sara Reardon",
+  "published_at": "2026-12-29T01:27:00+00:00",
+  "fetched_at": "2026-12-30T20:00:33+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.zkct9i3",
+  "title": "Lab animals may have bad psychedelic trips that confound hallucinogen studies",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-12-29",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "Lab animals may have bad psychedelic trips.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "Bad psychedelic trips in lab animals confound hallucinogen studies.",
+   "type": "causal",
+   "numbers": []
+  },
+  {
+   "text": "Some researchers argue that concerns about \"set and setting\" should guide testing of psychedelic drugs in nonhuman species.",
+   "type": "attribution",
+   "numbers": []
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": [
+    {
+     "doi": "https://doi.org/10.3390/sanpp176030023",
+     "title": "From Ritual to Clinical Protocol: Psychedelics and Psychedelic-Assisted Therapy Across History, Culture and Clinical Evidence",
+     "abstract_inverted_index": {
+      "Psychedelic-assisted": [
+       0
+      ],
+      "therapy": [
+       1,
+       91
+      ],
+      "has": [
+       2
+      ],
+      "re-entered": [
+       3
+      ],
+      "psychiatry,": [
+       4
+      ],
+      "but": [
+       5,
+       101
+      ],
+      "clinical": [
+       6,
+       41
+      ],
+      "evidence": [
+       7,
+       141
+      ],
+      "is": [
+       8,
+       37,
+       152
+      ],
+      "often": [
+       9
+      ],
+      "separated": [
+       10
+      ],
+      "from": [
+       11
+      ],
+      "the": [
+       12,
+       48,
+       52
+      ],
+      "historical": [
+       13,
+       161
+      ],
+      "and": [
+       14,
+       32,
+       72,
+       81,
+       89,
+       103,
+       109,
+       128,
+       176,
+       181
+      ],
+      "cultural": [
+       15
+      ],
+      "contexts": [
+       16
+      ],
+      "of": [
+       17,
+       160,
+       170,
+       178
+      ],
+      "altered-state": [
+       18
+      ],
+      "healing.": [
+       19
+      ],
+      "This": [
+       20
+      ],
+      "critical": [
+       21
+      ],
+      "narrative": [
+       22
+      ],
+      "review": [
+       23,
+       49
+      ],
+      "integrates": [
+       24
+      ],
+      "archaeology,": [
+       25
+      ],
+      "ethnography,": [
+       26
+      ],
+      "neuropharmacology,": [
+       27
+      ],
+      "evolutionary": [
+       28
+      ],
+      "theory,": [
+       29
+      ],
+      "trials,": [
+       30,
+       167
+      ],
+      "safety": [
+       31,
+       107
+      ],
+      "implementation.": [
+       33
+      ],
+      "The": [
+       34
+      ],
+      "source": [
+       35
+      ],
+      "selection": [
+       36
+      ],
+      "non-systematic;": [
+       38
+      ],
+      "a": [
+       39,
+       136,
+       143,
+       155
+      ],
+      "bounded": [
+       40
+      ],
+      "update": [
+       42
+      ],
+      "through": [
+       43
+      ],
+      "2": [
+       44
+      ],
+      "November": [
+       45
+      ],
+      "2026": [
+       46
+      ],
+      "supplements": [
+       47
+      ],
+      "without": [
+       50
+      ],
+      "reconstructing": [
+       51
+      ],
+      "original": [
+       53
+      ],
+      "screening": [
+       54
+      ],
+      "process.": [
+       55
+      ],
+      "Chemical": [
+       56
+      ],
+      "findings": [
+       57
+      ],
+      "establish": [
+       58
+      ],
+      "ancient": [
+       59
+      ],
+      "possession": [
+       60
+      ],
+      "or": [
+       61,
+       117
+      ],
+      "exposure": [
+       62
+      ],
+      "to": [
+       63
+      ],
+      "several": [
+       64
+      ],
+      "psychoactive": [
+       65
+      ],
+      "plants,": [
+       66
+      ],
+      "while": [
+       67
+      ],
+      "therapeutic": [
+       68
+      ],
+      "intent,": [
+       69
+      ],
+      "Palaeolithic": [
+       70
+      ],
+      "use": [
+       71
+      ],
+      "genetic-adaptation": [
+       73
+      ],
+      "claims": [
+       74
+      ],
+      "require": [
+       75
+      ],
+      "greater": [
+       76
+      ],
+      "caution.": [
+       77
+      ],
+      "Classic": [
+       78
+      ],
+      "psychedelics,": [
+       79
+      ],
+      "MDMA": [
+       80
+      ],
+      "ketamine/esketamine": [
+       82
+      ],
+      "are": [
+       83
+      ],
+      "distinguished": [
+       84
+      ],
+      "pharmacologically.": [
+       85
+      ],
+      "Psilocybin": [
+       86
+      ],
+      "for": [
+       87,
+       92,
+       142
+      ],
+      "depression": [
+       88
+      ],
+      "MDMA-assisted": [
+       90
+      ],
+      "post-traumatic": [
+       93
+      ],
+      "stress": [
+       94
+      ],
+      "disorder": [
+       95
+      ],
+      "have": [
+       96
+      ],
+      "relatively": [
+       97
+      ],
+      "developed": [
+       98
+      ],
+      "trial": [
+       99
+      ],
+      "programmes,": [
+       100
+      ],
+      "positive": [
+       102
+      ],
+      "inconclusive": [
+       104
+      ],
+      "primary": [
+       105
+      ],
+      "outcomes,": [
+       106
+      ],
+      "signals": [
+       108
+      ],
+      "regulatory": [
+       110
+      ],
+      "concerns": [
+       111
+      ],
+      "prevent": [
+       112
+      ],
+      "equating": [
+       113
+      ],
+      "maturity": [
+       114
+      ],
+      "with": [
+       115,
+       148
+      ],
+      "reliability": [
+       116
+      ],
+      "routine": [
+       118
+      ],
+      "effectiveness.": [
+       119
+      ],
+      "Functional": [
+       120,
+       146
+      ],
+      "unblinding,": [
+       121
+      ],
+      "selected": [
+       122
+      ],
+      "samples,": [
+       123
+      ],
+      "co-interventions,": [
+       124
+      ],
+      "incomplete": [
+       125
+      ],
+      "harms": [
+       126
+      ],
+      "ascertainment": [
+       127
+      ],
+      "uncertain": [
+       129
+      ],
+      "durability": [
+       130
+      ],
+      "constrain": [
+       131
+      ],
+      "interpretation.": [
+       132
+      ],
+      "Intranasal": [
+       133
+      ],
+      "esketamine": [
+       134
+      ],
+      "provides": [
+       135
+      ],
+      "supervised-delivery": [
+       137
+      ],
+      "comparator": [
+       138
+      ],
+      "rather": [
+       139
+      ],
+      "than": [
+       140
+      ],
+      "shared": [
+       144
+      ],
+      "mechanism.": [
+       145
+      ],
+      "convergence": [
+       147
+      ],
+      "older": [
+       149
+      ],
+      "ritual": [
+       150
+      ],
+      "systems": [
+       151
+      ],
+      "proposed": [
+       153
+      ],
+      "as": [
+       154
+      ],
+      "conceptual": [
+       156
+      ],
+      "interpretation,": [
+       157
+      ],
+      "not": [
+       158
+      ],
+      "proof": [
+       159
+      ],
+      "descent.": [
+       162
+      ],
+      "Future": [
+       163
+      ],
+      "work": [
+       164
+      ],
+      "requires": [
+       165
+      ],
+      "comparative": [
+       166
+      ],
+      "explicit": [
+       168
+      ],
+      "monitoring": [
+       169
+      ],
+      "excluded": [
+       171
+      ],
+      "populations,": [
+       172
+      ],
+      "community-led": [
+       173
+      ],
+      "ethical": [
+       174
+      ],
+      "engagement": [
+       175
+      ],
+      "evaluation": [
+       177
+      ],
+      "staffing,": [
+       179
+      ],
+      "fidelity": [
+       180
+      ],
+      "cost.": [
+       182
+      ]
+     },
+     "publication_date": "2026-12-17",
+     "type": "article",
+     "primary_location": {
+      "source": {
+       "display_name": "Swiss Archives of Neurology, Psychiatry and Psychotherapy"
+      }
+     }
+    }
+   ]
+  }
+ }
+}

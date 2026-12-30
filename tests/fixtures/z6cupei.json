@@ -1,0 +1,7203 @@
+{
+ "captured_at": "2026-12-30T20:01:49+00:00",
+ "item": {
+  "id": "science_news:63bfd78822002c68",
+  "source_id": "science_news",
+  "title": "These moths smell with their wings",
+  "link": "https://www.science.org/doi/10.1126/science.z6cupei",
+  "summary": "",
+  "doi": "10.1126/science.z6cupei",
+  "author": null,
+  "published_at": "2026-07-31T00:00:00+00:00",
+  "fetched_at": "2026-12-30T20:00:33+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.z6cupei",
+  "title": "These moths smell with their wings",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-07-31",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "These moths smell with their wings.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "The wings of the tobacco hawkmoth have an average of 21-32 sensory bristles along their margins.",
+   "type": "quantity",
+   "numbers": [
+    "21",
+    "32"
+   ]
+  },
+  {
+   "text": "The wings have a subapical pore and numerous wall pores that are signs of chemosensory function.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "The wings can detect chemicals upon contact or in gaseous form.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "Genes encoding chemosensory receptors, including gustatory receptors, IR76b, and IR8a, are expressed in the wings.",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "Several odorant receptor genes are expressed in the wings.",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "Expression of the ORCo gene was not detected in the wings.",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "Only the volatile amines pyrrolidine and piperidine elicited electrophysiological responses from the wings.",
+   "type": "causal",
+   "numbers": []
+  },
+  {
+   "text": "Protein modeling and molecular docking identified members of the IR7d clade as candidate receptors for pyrrolidine and piperidine.",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "Pyrrolidine and piperidine are characteristic alkaloids found in solanaceous plants.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "Tobacco hawkmoths prefer solanaceous plants for laying eggs.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "The wings of M. sexta function as accessory olfactory organs that may influence oviposition choice.",
+   "type": "causal",
+   "numbers": []
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": [
+    {
+     "doi": "https://doi.org/10.1126/science.z6cupei",
+     "title": "These moths smell with their wings",
+     "abstract_inverted_index": null,
+     "publication_date": "2026-07-31",
+     "type": "dataset",
+     "primary_location": {
+      "source": {
+       "display_name": "AAAS Articles DO Group"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.1242/jeb.253062",
+     "title": "Tobacco hawkmoth wings have a sense of smell",
+     "abstract_inverted_index": {
+      "Tobacco": [
+       0
+      ],
+      "hawkmoth": [
+       1
+      ],
+      "wings": [
+       2
+      ],
+      "have": [
+       3
+      ],
+      "a": [
+       4
+      ],
+      "sense": [
+       5
+      ],
+      "of": [
+       6
+      ],
+      "smell": [
+       7
+      ]
+     },
+     "publication_date": "2026-07-06",
+     "type": "article",
+     "primary_location": {
+      "source": {
+       "display_name": "Journal of Experimental Biology"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.1242/jeb.252047",
+     "title": "Noses on the wing: the olfactory capacity of hawkmoth wings",
+     "abstract_inverted_index": {
+      "In": [
+       0,
+       18,
+       55
+      ],
+      "addition": [
+       1,
+       56
+      ],
+      "to": [
+       2,
+       57
+      ],
+      "their": [
+       3,
+       16
+      ],
+      "primary": [
+       4
+      ],
+      "olfactory": [
+       5,
+       24,
+       217
+      ],
+      "organs,": [
+       6
+      ],
+      "the": [
+       7,
+       23,
+       27,
+       30,
+       50,
+       82,
+       97,
+       115,
+       122,
+       137,
+       142,
+       146,
+       158,
+       167,
+       178,
+       209
+      ],
+      "antennae,": [
+       8
+      ],
+      "insects": [
+       9
+      ],
+      "can": [
+       10,
+       84
+      ],
+      "smell": [
+       11
+      ],
+      "using": [
+       12
+      ],
+      "other": [
+       13
+      ],
+      "parts": [
+       14
+      ],
+      "of": [
+       15,
+       26,
+       29,
+       45,
+       52,
+       77,
+       99,
+       117,
+       124,
+       141,
+       177,
+       211
+      ],
+      "bodies.": [
+       17
+      ],
+      "this": [
+       19
+      ],
+      "study,": [
+       20
+      ],
+      "we": [
+       21,
+       41,
+       64
+      ],
+      "examined": [
+       22
+      ],
+      "capabilities": [
+       25
+      ],
+      "wings": [
+       28,
+       83,
+       210
+      ],
+      "tobacco": [
+       31,
+       198
+      ],
+      "hawkmoth,": [
+       32
+      ],
+      "Manduca": [
+       33
+      ],
+      "sexta": [
+       34,
+       213
+      ],
+      "(Lepidoptera:": [
+       35
+      ],
+      "Sphingidae).": [
+       36
+      ],
+      "Using": [
+       37
+      ],
+      "scanning": [
+       38
+      ],
+      "electron": [
+       39
+      ],
+      "microscopy,": [
+       40
+      ],
+      "identified": [
+       42,
+       175
+      ],
+      "an": [
+       43
+      ],
+      "average": [
+       44
+      ],
+      "21-32": [
+       46
+      ],
+      "sensory": [
+       47
+      ],
+      "bristles": [
+       48
+      ],
+      "along": [
+       49
+      ],
+      "margins": [
+       51
+      ],
+      "each": [
+       53
+      ],
+      "wing.": [
+       54
+      ],
+      "raised": [
+       58
+      ],
+      "sockets": [
+       59
+      ],
+      "that": [
+       60,
+       81,
+       156,
+       208,
+       219
+      ],
+      "indicate": [
+       61
+      ],
+      "mechanosensory": [
+       62
+      ],
+      "function,": [
+       63,
+       79
+      ],
+      "observed": [
+       65
+      ],
+      "a": [
+       66
+      ],
+      "subapical": [
+       67
+      ],
+      "pore": [
+       68
+      ],
+      "and": [
+       69,
+       109,
+       120,
+       162,
+       171
+      ],
+      "numerous": [
+       70
+      ],
+      "wall": [
+       71
+      ],
+      "pores.": [
+       72
+      ],
+      "These": [
+       73,
+       189
+      ],
+      "pores": [
+       74
+      ],
+      "are": [
+       75,
+       190
+      ],
+      "signs": [
+       76
+      ],
+      "chemosensory": [
+       78,
+       102
+      ],
+      "suggesting": [
+       80
+      ],
+      "detect": [
+       85
+      ],
+      "chemicals": [
+       86
+      ],
+      "upon": [
+       87
+      ],
+      "contact": [
+       88
+      ],
+      "or": [
+       89
+      ],
+      "in": [
+       90,
+       136,
+       194
+      ],
+      "gaseous": [
+       91
+      ],
+      "form.": [
+       92
+      ],
+      "Gene": [
+       93
+      ],
+      "expression": [
+       94,
+       140
+      ],
+      "analysis": [
+       95
+      ],
+      "revealed": [
+       96,
+       155
+      ],
+      "presence": [
+       98
+      ],
+      "genes": [
+       100
+      ],
+      "encoding": [
+       101,
+       128,
+       144,
+       183
+      ],
+      "receptors,": [
+       103
+      ],
+      "such": [
+       104
+      ],
+      "as": [
+       105,
+       182,
+       215
+      ],
+      "gustatory": [
+       106
+      ],
+      "receptors": [
+       107,
+       111,
+       131,
+       185
+      ],
+      "(GRs)": [
+       108
+      ],
+      "ionotropic": [
+       110
+      ],
+      "(IRs),": [
+       112
+      ],
+      "including": [
+       113
+      ],
+      "IR76b,": [
+       114
+      ],
+      "co-receptor": [
+       116,
+       123
+      ],
+      "amine-sensing": [
+       118
+      ],
+      "IRs,": [
+       119
+      ],
+      "IR8a,": [
+       121
+      ],
+      "acid-sensing": [
+       125
+      ],
+      "IRs.": [
+       126
+      ],
+      "Genes": [
+       127
+      ],
+      "several": [
+       129
+      ],
+      "odorant": [
+       130
+      ],
+      "(ORs)": [
+       132
+      ],
+      "were": [
+       133
+      ],
+      "also": [
+       134
+      ],
+      "expressed": [
+       135
+      ],
+      "wings;": [
+       138
+      ],
+      "however,": [
+       139
+      ],
+      "gene": [
+       143
+      ],
+      "ORCo,": [
+       145
+      ],
+      "obligatory": [
+       147
+      ],
+      "OR": [
+       148
+      ],
+      "co-receptor,": [
+       149
+      ],
+      "was": [
+       150
+      ],
+      "not": [
+       151
+      ],
+      "detected.": [
+       152
+      ],
+      "Electrophysiological": [
+       153
+      ],
+      "recordings": [
+       154
+      ],
+      "only": [
+       157
+      ],
+      "volatile": [
+       159
+      ],
+      "amines": [
+       160
+      ],
+      "pyrrolidine": [
+       161
+      ],
+      "piperidine": [
+       163
+      ],
+      "elicited": [
+       164
+      ],
+      "responses": [
+       165
+      ],
+      "from": [
+       166
+      ],
+      "wings.": [
+       168
+      ],
+      "Protein": [
+       169
+      ],
+      "modeling": [
+       170
+      ],
+      "molecular": [
+       172
+      ],
+      "docking": [
+       173
+      ],
+      "simulations": [
+       174
+      ],
+      "members": [
+       176
+      ],
+      "Lepidoptera-specific": [
+       179
+      ],
+      "IR7d": [
+       180
+      ],
+      "clade": [
+       181
+      ],
+      "candidate": [
+       184
+      ],
+      "for": [
+       186,
+       201
+      ],
+      "these": [
+       187,
+       205
+      ],
+      "compounds.": [
+       188
+      ],
+      "characteristic": [
+       191
+      ],
+      "alkaloids": [
+       192
+      ],
+      "found": [
+       193
+      ],
+      "solanaceous": [
+       195
+      ],
+      "plants,": [
+       196
+      ],
+      "which": [
+       197
+      ],
+      "hawkmoths": [
+       199
+      ],
+      "prefer": [
+       200
+      ],
+      "laying": [
+       202
+      ],
+      "eggs.": [
+       203
+      ],
+      "Together,": [
+       204
+      ],
+      "findings": [
+       206
+      ],
+      "demonstrate": [
+       207
+      ],
+      "M.": [
+       212
+      ],
+      "function": [
+       214
+      ],
+      "accessory": [
+       216
+      ],
+      "organs": [
+       218
+      ],
+      "may": [
+       220
+      ],
+      "influence": [
+       221
+      ],
+      "oviposition": [
+       222
+      ],
+      "choice.": [
+       223
+      ]
+     },
+     "publication_date": "2026-07-06",
+     "type": "article",
+     "primary_location": {
+      "source": {
+       "display_name": "Journal of Experimental Biology"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.53562/ajcb.87281",
+     "title": "Enhancing Urban Biodiversity Awareness and Conservation Through Nature Walk-Based Pedagogy",
+     "abstract_inverted_index": {
+      "Nature": [
+       0
+      ],
+      "walks": [
+       1
+      ],
+      "can": [
+       2,
+       19,
+       202
+      ],
+      "be": [
+       3
+      ],
+      "an": [
+       4,
+       32,
+       44
+      ],
+      "effective": [
+       5,
+       29
+      ],
+      "pedagogical": [
+       6
+      ],
+      "tool": [
+       7
+      ],
+      "for": [
+       8,
+       93,
+       175
+      ],
+      "exploring": [
+       9
+      ],
+      "and": [
+       10,
+       46,
+       49,
+       59,
+       103,
+       117,
+       132,
+       161,
+       173,
+       188,
+       198,
+       208
+      ],
+      "understanding": [
+       11,
+       33,
+       82
+      ],
+      "the": [
+       12,
+       22,
+       35,
+       37,
+       41,
+       74
+      ],
+      "urban": [
+       13,
+       84,
+       176
+      ],
+      "biodiversity.": [
+       14,
+       85,
+       177
+      ],
+      "Through": [
+       15
+      ],
+      "observation-based": [
+       16
+      ],
+      "pedagogy,": [
+       17
+      ],
+      "students": [
+       18,
+       95
+      ],
+      "learn": [
+       20
+      ],
+      "about": [
+       21
+      ],
+      "biodiversity": [
+       23
+      ],
+      "that": [
+       24
+      ],
+      "surrounds": [
+       25
+      ],
+      "them.": [
+       26
+      ],
+      "This": [
+       27
+      ],
+      "is": [
+       28
+      ],
+      "in": [
+       30,
+       43,
+       79,
+       196
+      ],
+      "inculcating": [
+       31
+      ],
+      "of": [
+       34,
+       76,
+       83,
+       135
+      ],
+      "ecosystem,": [
+       36,
+       45
+      ],
+      "intricate": [
+       38
+      ],
+      "relationships": [
+       39
+      ],
+      "between": [
+       40
+      ],
+      "organisms": [
+       42
+      ],
+      "their": [
+       47
+      ],
+      "adaptations": [
+       48
+      ],
+      "interactions,": [
+       50
+      ],
+      "thereby": [
+       51
+      ],
+      "increasing": [
+       52
+      ],
+      "environmental": [
+       53,
+       189
+      ],
+      "awareness.": [
+       54,
+       190
+      ],
+      "Their": [
+       55
+      ],
+      "critical": [
+       56
+      ],
+      "thinking,": [
+       57
+      ],
+      "teamwork,": [
+       58
+      ],
+      "communication": [
+       60
+      ],
+      "skills": [
+       61,
+       187
+      ],
+      "also": [
+       62,
+       128
+      ],
+      "improve": [
+       63
+      ],
+      "through": [
+       64
+      ],
+      "group-based": [
+       65
+      ],
+      "activities": [
+       66
+      ],
+      "such": [
+       67
+      ],
+      "as": [
+       68
+      ],
+      "nature": [
+       69,
+       88,
+       120,
+       144,
+       193
+      ],
+      "walks.": [
+       70
+      ],
+      "The": [
+       71
+      ],
+      "study": [
+       72
+      ],
+      "evaluated": [
+       73
+      ],
+      "effectiveness": [
+       75
+      ],
+      "Nature-based": [
+       77
+      ],
+      "pedagogy": [
+       78,
+       180
+      ],
+      "improving": [
+       80
+      ],
+      "students’": [
+       81
+      ],
+      "Three": [
+       86
+      ],
+      "themed": [
+       87
+      ],
+      "walk": [
+       89,
+       145
+      ],
+      "sessions": [
+       90
+      ],
+      "were": [
+       91
+      ],
+      "conducted": [
+       92
+      ],
+      "undergraduate": [
+       94,
+       213
+      ],
+      "(N=173)": [
+       96
+      ],
+      "focusing": [
+       97
+      ],
+      "on": [
+       98
+      ],
+      "entomological": [
+       99
+      ],
+      "diversity,": [
+       100,
+       102
+      ],
+      "lepidopteran": [
+       101
+      ],
+      "pond": [
+       104,
+       162
+      ],
+      "ecosystem": [
+       105
+      ],
+      "ecology.": [
+       106
+      ],
+      "Each": [
+       107
+      ],
+      "session": [
+       108
+      ],
+      "included": [
+       109
+      ],
+      "a": [
+       110,
+       115,
+       119,
+       125
+      ],
+      "lecture-based": [
+       111
+      ],
+      "module,": [
+       112,
+       122
+      ],
+      "followed": [
+       113,
+       123
+      ],
+      "by": [
+       114,
+       124
+      ],
+      "quiz": [
+       116,
+       139
+      ],
+      "then": [
+       118
+      ],
+      "walk-based": [
+       121,
+       194
+      ],
+      "quiz.": [
+       126
+      ],
+      "Students": [
+       127,
+       149
+      ],
+      "recorded": [
+       129
+      ],
+      "field": [
+       130,
+       185
+      ],
+      "observations": [
+       131
+      ],
+      "microscopic": [
+       133
+      ],
+      "analysis": [
+       134
+      ],
+      "collected": [
+       136
+      ],
+      "samples.": [
+       137
+      ],
+      "Mean": [
+       138
+      ],
+      "score": [
+       140
+      ],
+      "significantly": [
+       141
+      ],
+      "improved": [
+       142,
+       170
+      ],
+      "after": [
+       143
+      ],
+      "based": [
+       146,
+       179,
+       206
+      ],
+      "module": [
+       147
+      ],
+      "sessions.": [
+       148
+      ],
+      "exhibited": [
+       150
+      ],
+      "enhanced": [
+       151
+      ],
+      "ability": [
+       152
+      ],
+      "to": [
+       153
+      ],
+      "identify": [
+       154
+      ],
+      "insect": [
+       155
+      ],
+      "orders,": [
+       156
+      ],
+      "life": [
+       157
+      ],
+      "stages,": [
+       158
+      ],
+      "ecological": [
+       159
+      ],
+      "interactions": [
+       160
+      ],
+      "biodiversi": [
+       163
+      ],
+      "ty.": [
+       164
+      ],
+      "Qualitative": [
+       165
+      ],
+      "feedback": [
+       166
+      ],
+      "reflected": [
+       167
+      ],
+      "high": [
+       168
+      ],
+      "engagement,": [
+       169
+      ],
+      "conceptual": [
+       171,
+       183
+      ],
+      "clarity": [
+       172
+      ],
+      "appreciation": [
+       174
+      ],
+      "Nature-walk": [
+       178
+      ],
+      "substantially": [
+       181
+      ],
+      "improves": [
+       182
+      ],
+      "understanding,": [
+       184
+      ],
+      "identification": [
+       186
+      ],
+      "Integrating": [
+       191
+      ],
+      "structured": [
+       192
+      ],
+      "modules": [
+       195
+      ],
+      "Zoology": [
+       197
+      ],
+      "Life": [
+       199
+      ],
+      "Sciences": [
+       200
+      ],
+      "curricula": [
+       201
+      ],
+      "enhance": [
+       203
+      ],
+      "experiential,": [
+       204
+      ],
+      "inquiry-": [
+       205
+      ],
+      "learning": [
+       207
+      ],
+      "promote": [
+       209
+      ],
+      "conservation-oriented": [
+       210
+      ],
+      "attitudes": [
+       211
+      ],
+      "among": [
+       212
+      ],
+      "students.": [
+       214
+      ]
+     },
+     "publication_date": "2026-07-08",
+     "type": "article",
+     "primary_location": {
+      "source": {
+       "display_name": "Asian Journal of Conservation Biology"
+      }
+     }
+    },
+    {
+     "doi": null,
+     "title": "Beneficial Insects for Crop Protection Technical Guide",
+     "abstract_inverted_index": {
+      "This": [
+       0
+      ],
+      "is": [
+       1
+      ],
+      "an": [
+       2
+      ],
+      "Agricology": [
+       3
+      ],
+      "guide,": [
+       4
+      ],
+      "written": [
+       5
+      ],
+      "by": [
+       6
+      ],
+      "Kelly": [
+       7
+      ],
+      "Jowett,": [
+       8
+      ],
+      "Dion": [
+       9
+      ],
+      "Garrett": [
+       10
+      ],
+      "&": [
+       11
+      ],
+      "Patricia": [
+       12
+      ],
+      "Ortega-Ramos": [
+       13
+      ],
+      "of": [
+       14,
+       34,
+       93,
+       183
+      ],
+      "Rothamsted": [
+       15
+      ],
+      "Research": [
+       16
+      ],
+      "with": [
+       17
+      ],
+      "contributions": [
+       18
+      ],
+      "from": [
+       19,
+       71
+      ],
+      "Martin": [
+       20,
+       149
+      ],
+      "Lines,": [
+       21,
+       150
+      ],
+      "Georgina": [
+       22
+      ],
+      "Bray": [
+       23
+      ],
+      "and": [
+       24,
+       45,
+       59,
+       68,
+       81,
+       107,
+       109,
+       143,
+       156,
+       179
+      ],
+      "Janie": [
+       25
+      ],
+      "Caldbeck,": [
+       26
+      ],
+      "aims": [
+       27
+      ],
+      "to": [
+       28,
+       31,
+       57,
+       125
+      ],
+      "enable": [
+       29
+      ],
+      "growers": [
+       30
+      ],
+      "be": [
+       32
+      ],
+      "part": [
+       33,
+       92
+      ],
+      "the": [
+       35,
+       39,
+       61,
+       72,
+       181
+      ],
+      "solution": [
+       36
+      ],
+      "rather": [
+       37
+      ],
+      "than": [
+       38
+      ],
+      "problem.": [
+       40
+      ],
+      "With": [
+       41
+      ],
+      "declining": [
+       42
+      ],
+      "insect": [
+       43
+      ],
+      "abundance,": [
+       44
+      ],
+      "diminishing": [
+       46
+      ],
+      "options": [
+       47
+      ],
+      "for": [
+       48,
+       162
+      ],
+      "effective": [
+       49
+      ],
+      "insecticides,": [
+       50
+      ],
+      "it": [
+       51
+      ],
+      "has": [
+       52
+      ],
+      "never": [
+       53
+      ],
+      "been": [
+       54
+      ],
+      "more": [
+       55
+      ],
+      "important": [
+       56
+      ],
+      "understand": [
+       58
+      ],
+      "support": [
+       60
+      ],
+      "beneficial": [
+       62,
+       79
+      ],
+      "insects": [
+       63,
+       80
+      ],
+      "living": [
+       64
+      ],
+      "on": [
+       65,
+       172
+      ],
+      "your": [
+       66
+      ],
+      "farm": [
+       67
+      ],
+      "attracting": [
+       69
+      ],
+      "others": [
+       70
+      ],
+      "wider": [
+       73,
+       117
+      ],
+      "environment.": [
+       74
+      ],
+      "The": [
+       75,
+       120
+      ],
+      "guide": [
+       76,
+       121
+      ],
+      "explains": [
+       77,
+       103
+      ],
+      "how": [
+       78,
+       111,
+       165
+      ],
+      "other": [
+       82
+      ],
+      "predatory": [
+       83
+      ],
+      "arthropods": [
+       84
+      ],
+      "can": [
+       85,
+       169
+      ],
+      "provide": [
+       86
+      ],
+      "effective,": [
+       87
+      ],
+      "natural": [
+       88
+      ],
+      "crop": [
+       89
+      ],
+      "protection": [
+       90
+      ],
+      "as": [
+       91
+      ],
+      "Integrated": [
+       94
+      ],
+      "Pest": [
+       95
+      ],
+      "Management": [
+       96
+      ],
+      "(IPM).": [
+       97
+      ],
+      "It": [
+       98
+      ],
+      "introduces": [
+       99
+      ],
+      "key": [
+       100
+      ],
+      "predator": [
+       101
+      ],
+      "groups,": [
+       102
+      ],
+      "their": [
+       104
+      ],
+      "life": [
+       105
+      ],
+      "cycles": [
+       106
+      ],
+      "habitats,": [
+       108,
+       155
+      ],
+      "shows": [
+       110
+      ],
+      "they": [
+       112
+      ],
+      "suppress": [
+       113
+      ],
+      "pests": [
+       114
+      ],
+      "while": [
+       115,
+       174
+      ],
+      "supporting": [
+       116
+      ],
+      "ecosystem": [
+       118
+      ],
+      "services.": [
+       119
+      ],
+      "outlines": [
+       122
+      ],
+      "practical": [
+       123
+      ],
+      "ways": [
+       124
+      ],
+      "encourage": [
+       126
+      ],
+      "these": [
+       127
+      ],
+      "species": [
+       128
+      ],
+      "through": [
+       129
+      ],
+      "habitat": [
+       130
+      ],
+      "creation,": [
+       131
+      ],
+      "reduced": [
+       132,
+       144
+      ],
+      "pesticide": [
+       133
+      ],
+      "use,": [
+       134
+      ],
+      "diverse": [
+       135
+      ],
+      "cropping,": [
+       136
+      ],
+      "cover": [
+       137
+      ],
+      "crops,": [
+       138
+      ],
+      "field": [
+       139
+      ],
+      "margins,": [
+       140
+      ],
+      "beetle": [
+       141
+      ],
+      "banks": [
+       142
+      ],
+      "tillage.": [
+       145
+      ],
+      "Case": [
+       146
+      ],
+      "studies": [
+       147
+      ],
+      "(featuring": [
+       148
+      ],
+      "Papley": [
+       151
+      ],
+      "Grove:": [
+       152
+      ],
+      "Creating": [
+       153
+      ],
+      "productive": [
+       154
+      ],
+      "Georgie": [
+       157
+      ],
+      "Bray,": [
+       158
+      ],
+      "Hope": [
+       159
+      ],
+      "Farm:": [
+       160
+      ],
+      "Farming": [
+       161
+      ],
+      "wildlife)": [
+       163
+      ],
+      "demonstrate": [
+       164
+      ],
+      "conservation": [
+       166
+      ],
+      "biological": [
+       167
+      ],
+      "control": [
+       168
+      ],
+      "reduce": [
+       170
+      ],
+      "reliance": [
+       171
+      ],
+      "insecticides": [
+       173
+      ],
+      "maintaining": [
+       175
+      ],
+      "productivity,": [
+       176
+      ],
+      "improving": [
+       177
+      ],
+      "biodiversity": [
+       178
+      ],
+      "increasing": [
+       180
+      ],
+      "resilience": [
+       182
+      ],
+      "farming": [
+       184
+      ],
+      "systems.": [
+       185
+      ]
+     },
+     "publication_date": "2026-07-01",
+     "type": "report",
+     "primary_location": {
+      "source": {
+       "display_name": "Rothamsted Repository (Rothamsted Repository)"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.1079/9781800623361.0006",
+     "title": "Interference Methods",
+     "abstract_inverted_index": {
+      "Interference": [
+       0
+      ],
+      "methods": [
+       1,
+       4
+      ],
+      "incorporate": [
+       2
+      ],
+      "all": [
+       3
+      ],
+      "that": [
+       5,
+       15,
+       74
+      ],
+      "seek": [
+       6
+      ],
+      "to": [
+       7,
+       33,
+       58,
+       78,
+       80,
+       93
+      ],
+      "interfere": [
+       8
+      ],
+      "with": [
+       9,
+       41
+      ],
+      "the": [
+       10,
+       18,
+       25,
+       60,
+       66,
+       83,
+       99
+      ],
+      "communication": [
+       11
+      ],
+      "of": [
+       12,
+       24,
+       65,
+       69,
+       71
+      ],
+      "insects": [
+       13,
+       31,
+       100
+      ],
+      "so": [
+       14
+      ],
+      "it": [
+       16
+      ],
+      "stops": [
+       17
+      ],
+      "life": [
+       19
+      ],
+      "cycle": [
+       20
+      ],
+      "and": [
+       21,
+       49
+      ],
+      "potential": [
+       22
+      ],
+      "fecundity": [
+       23
+      ],
+      "pest.": [
+       26
+      ],
+      "Different": [
+       27
+      ],
+      "ways": [
+       28
+      ],
+      "in": [
+       29
+      ],
+      "which": [
+       30,
+       95
+      ],
+      "communicate": [
+       32
+      ],
+      "fulfil": [
+       34
+      ],
+      "their": [
+       35,
+       104
+      ],
+      "biological": [
+       36
+      ],
+      "needs": [
+       37,
+       92
+      ],
+      "are": [
+       38,
+       76,
+       101
+      ],
+      "explored,": [
+       39
+      ],
+      "along": [
+       40
+      ],
+      "how": [
+       42
+      ],
+      "we": [
+       43
+      ],
+      "can": [
+       44
+      ],
+      "exploit": [
+       45
+      ],
+      "these": [
+       46
+      ],
+      "for": [
+       47,
+       103
+      ],
+      "effective": [
+       48
+      ],
+      "selective": [
+       50
+      ],
+      "control": [
+       51
+      ],
+      "or": [
+       52,
+       63,
+       97
+      ],
+      "population": [
+       53
+      ],
+      "suppression.": [
+       54
+      ],
+      "It": [
+       55
+      ],
+      "is": [
+       56
+      ],
+      "important": [
+       57
+      ],
+      "understand": [
+       59,
+       94
+      ],
+      "relative": [
+       61
+      ],
+      "importance": [
+       62
+      ],
+      "reliance": [
+       64
+      ],
+      "different": [
+       67
+      ],
+      "types": [
+       68
+      ],
+      "signals": [
+       70,
+       98
+      ],
+      "each": [
+       72
+      ],
+      "species": [
+       73
+      ],
+      "you": [
+       75
+      ],
+      "trying": [
+       77
+      ],
+      "control,": [
+       79
+      ],
+      "correctly": [
+       81
+      ],
+      "choose": [
+       82
+      ],
+      "appropriate": [
+       84
+      ],
+      "interference": [
+       85
+      ],
+      "method.": [
+       86
+      ],
+      "To": [
+       87
+      ],
+      "do": [
+       88
+      ],
+      "this,": [
+       89
+      ],
+      "one": [
+       90
+      ],
+      "first": [
+       91
+      ],
+      "cues": [
+       96
+      ],
+      "employing": [
+       102
+      ],
+      "communication.": [
+       105
+      ]
+     },
+     "publication_date": "2026-08-04",
+     "type": "book-chapter",
+     "primary_location": {
+      "source": {
+       "display_name": "CABI eBooks"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.5281/zenodo.21736108",
+     "title": "BIOLOGICAL CONTROL FOR SUSTAINABLE PEST MANAGEMENT",
+     "abstract_inverted_index": {
+      "This": [
+       0
+      ],
+      "book": [
+       1,
+       78,
+       284
+      ],
+      "covers": [
+       2
+      ],
+      "all": [
+       3,
+       314
+      ],
+      "aspects": [
+       4
+      ],
+      "of": [
+       5,
+       8,
+       45,
+       51,
+       68,
+       85,
+       94,
+       104,
+       136,
+       142,
+       146,
+       170,
+       192,
+       250,
+       287,
+       301
+      ],
+      "biological": [
+       6,
+       46,
+       83,
+       174,
+       251
+      ],
+      "control": [
+       7,
+       84,
+       175,
+       188,
+       252
+      ],
+      "pests": [
+       9,
+       205
+      ],
+      "and": [
+       10,
+       20,
+       26,
+       33,
+       35,
+       43,
+       49,
+       53,
+       61,
+       65,
+       75,
+       90,
+       96,
+       122,
+       149,
+       153,
+       173,
+       180,
+       200,
+       231,
+       243,
+       248,
+       269,
+       278,
+       294,
+       296,
+       319,
+       321
+      ],
+      "diseases": [
+       11
+      ],
+      "in": [
+       12,
+       28,
+       98,
+       215,
+       221,
+       237
+      ],
+      "agriculture.": [
+       13,
+       234
+      ],
+      "It": [
+       14,
+       210
+      ],
+      "has": [
+       15,
+       176,
+       259
+      ],
+      "been": [
+       16,
+       254,
+       260
+      ],
+      "designed": [
+       17
+      ],
+      "for": [
+       18,
+       167
+      ],
+      "undergraduate": [
+       19
+      ],
+      "postgraduate": [
+       21
+      ],
+      "students,": [
+       22,
+       291
+      ],
+      "researchers,": [
+       23,
+       316
+      ],
+      "academicians,": [
+       24
+      ],
+      "extension": [
+       25
+      ],
+      "professionals": [
+       27
+      ],
+      "entomology,": [
+       29
+      ],
+      "plant": [
+       30
+      ],
+      "protection,": [
+       31
+      ],
+      "microbiology": [
+       32
+      ],
+      "biotechnology": [
+       34
+      ],
+      "allied": [
+       36
+      ],
+      "areas.": [
+       37
+      ],
+      "The": [
+       38,
+       77,
+       102,
+       257
+      ],
+      "chapters": [
+       39
+      ],
+      "cover": [
+       40
+      ],
+      "the": [
+       41,
+       62,
+       82,
+       91,
+       120,
+       143,
+       165,
+       190,
+       246,
+       275,
+       299,
+       315
+      ],
+      "principles": [
+       42
+      ],
+      "mechanisms": [
+       44
+      ],
+      "control,": [
+       47
+      ],
+      "taxonomy": [
+       48
+      ],
+      "biology": [
+       50,
+       242
+      ],
+      "predators": [
+       52
+      ],
+      "parasitoids,": [
+       54,
+       70,
+       198
+      ],
+      "host-seeking": [
+       55
+      ],
+      "behavior,": [
+       56
+      ],
+      "colonization": [
+       57
+      ],
+      "strategies,": [
+       58
+      ],
+      "release": [
+       59
+      ],
+      "methods": [
+       60,
+       169
+      ],
+      "mass": [
+       63
+      ],
+      "production": [
+       64
+      ],
+      "field": [
+       66
+      ],
+      "application": [
+       67
+      ],
+      "predators,": [
+       69,
+       197
+      ],
+      "entomopathogenic": [
+       71
+      ],
+      "fungi,": [
+       72
+      ],
+      "bacteria,": [
+       73
+      ],
+      "viruses": [
+       74
+      ],
+      "nematodes.": [
+       76
+      ],
+      "also": [
+       79,
+       117
+      ],
+      "delves": [
+       80
+      ],
+      "into": [
+       81
+      ],
+      "weeds,": [
+       86
+      ],
+      "genetically": [
+       87
+      ],
+      "engineered": [
+       88
+      ],
+      "microbes": [
+       89
+      ],
+      "new": [
+       92
+      ],
+      "role": [
+       93
+      ],
+      "CRISPR": [
+       95
+      ],
+      "gene-editing": [
+       97,
+       244
+      ],
+      "sustainable": [
+       99,
+       168,
+       233
+      ],
+      "weed": [
+       100
+      ],
+      "control.": [
+       101
+      ],
+      "challenges": [
+       103
+      ],
+      "agriculture": [
+       105
+      ],
+      "today": [
+       106
+      ],
+      "are": [
+       107
+      ],
+      "not": [
+       108
+      ],
+      "only": [
+       109
+      ],
+      "to": [
+       110,
+       118,
+       151,
+       157,
+       184,
+       203,
+       206,
+       228,
+       273,
+       290,
+       309,
+       313
+      ],
+      "provide": [
+       111
+      ],
+      "a": [
+       112
+      ],
+      "food": [
+       113
+      ],
+      "security": [
+       114
+      ],
+      "guarantee,": [
+       115
+      ],
+      "but": [
+       116,
+       132
+      ],
+      "protect": [
+       119
+      ],
+      "environment": [
+       121
+      ],
+      "ecological": [
+       123
+      ],
+      "balance.": [
+       124
+      ],
+      "Chemical": [
+       125
+      ],
+      "pesticides": [
+       126
+      ],
+      "have": [
+       127,
+       133,
+       163,
+       253
+      ],
+      "greatly": [
+       128
+      ],
+      "enhanced": [
+       129
+      ],
+      "crop": [
+       130
+      ],
+      "productivity": [
+       131
+      ],
+      "caused": [
+       134
+      ],
+      "problems": [
+       135
+      ],
+      "pesticide": [
+       137
+      ],
+      "resistance,": [
+       138
+      ],
+      "pest": [
+       139,
+       171,
+       304
+      ],
+      "resurgence,": [
+       140
+      ],
+      "contamination": [
+       141
+      ],
+      "environment,": [
+       144
+      ],
+      "loss": [
+       145
+      ],
+      "beneficial": [
+       147,
+       201
+      ],
+      "organisms": [
+       148
+      ],
+      "hazards": [
+       150
+      ],
+      "human": [
+       152
+      ],
+      "animal": [
+       154
+      ],
+      "health": [
+       155
+      ],
+      "due": [
+       156
+      ],
+      "their": [
+       158
+      ],
+      "excessive": [
+       159
+      ],
+      "use.": [
+       160
+      ],
+      "These": [
+       161
+      ],
+      "concerns": [
+       162
+      ],
+      "highlighted": [
+       164
+      ],
+      "need": [
+       166
+      ],
+      "management": [
+       172
+      ],
+      "become": [
+       177
+      ],
+      "an": [
+       178,
+       212
+      ],
+      "effective": [
+       179
+      ],
+      "environmentally": [
+       181
+      ],
+      "friendly": [
+       182,
+       303
+      ],
+      "alternative": [
+       183
+      ],
+      "other": [
+       185
+      ],
+      "methods.": [
+       186
+      ],
+      "Biological": [
+       187
+      ],
+      "involves": [
+       189
+      ],
+      "use": [
+       191,
+       300
+      ],
+      "living": [
+       193
+      ],
+      "organisms,": [
+       194
+      ],
+      "such": [
+       195
+      ],
+      "as": [
+       196
+      ],
+      "pathogens": [
+       199
+      ],
+      "microorganisms,": [
+       202
+      ],
+      "reduce": [
+       204
+      ],
+      "below": [
+       207
+      ],
+      "economic": [
+       208
+      ],
+      "thresholds.": [
+       209
+      ],
+      "is": [
+       211
+      ],
+      "important": [
+       213
+      ],
+      "tool": [
+       214
+      ],
+      "Integrated": [
+       216
+      ],
+      "Pest": [
+       217
+      ],
+      "Management": [
+       218
+      ],
+      "(IPM)": [
+       219
+      ],
+      "which": [
+       220
+      ],
+      "turn": [
+       222
+      ],
+      "minimises": [
+       223
+      ],
+      "reliance": [
+       224
+      ],
+      "on": [
+       225
+      ],
+      "chemicals,": [
+       226
+      ],
+      "helps": [
+       227
+      ],
+      "maintain": [
+       229
+      ],
+      "biodiversity": [
+       230
+      ],
+      "supports": [
+       232
+      ],
+      "With": [
+       235
+      ],
+      "advances": [
+       236
+      ],
+      "recent": [
+       238
+      ],
+      "biotechnology,": [
+       239
+      ],
+      "genomics,": [
+       240
+      ],
+      "molecular": [
+       241
+      ],
+      "technologies,": [
+       245
+      ],
+      "potential": [
+       247
+      ],
+      "efficacy": [
+       249
+      ],
+      "further": [
+       255
+      ],
+      "increased.": [
+       256
+      ],
+      "information": [
+       258
+      ],
+      "extracted": [
+       261
+      ],
+      "from": [
+       262
+      ],
+      "standard": [
+       263
+      ],
+      "textbooks,": [
+       264
+      ],
+      "scientific": [
+       265,
+       271
+      ],
+      "journals,": [
+       266
+      ],
+      "technical": [
+       267
+      ],
+      "reports": [
+       268
+      ],
+      "latest": [
+       270
+      ],
+      "publications": [
+       272
+      ],
+      "make": [
+       274
+      ],
+      "contents": [
+       276
+      ],
+      "accurate": [
+       277
+      ],
+      "relevant.": [
+       279
+      ],
+      "We": [
+       280,
+       306
+      ],
+      "hope": [
+       281
+      ],
+      "that": [
+       282
+      ],
+      "this": [
+       283
+      ],
+      "will": [
+       285
+      ],
+      "be": [
+       286
+      ],
+      "great": [
+       288
+      ],
+      "help": [
+       289,
+       297
+      ],
+      "teachers,": [
+       292
+      ],
+      "researchers": [
+       293
+      ],
+      "practitioners": [
+       295
+      ],
+      "spread": [
+       298
+      ],
+      "environment-": [
+       302
+      ],
+      "management.": [
+       305
+      ],
+      "would": [
+       307
+      ],
+      "like": [
+       308
+      ],
+      "express": [
+       310
+      ],
+      "our": [
+       311
+      ],
+      "thanks": [
+       312
+      ],
+      "colleagues,": [
+       317
+      ],
+      "reviewers": [
+       318
+      ],
+      "well-wishers": [
+       320
+      ],
+      "welcome": [
+       322
+      ],
+      "any": [
+       323
+      ],
+      "constructive": [
+       324
+      ],
+      "comments": [
+       325
+      ],
+      "about": [
+       326
+      ],
+      "future": [
+       327
+      ],
+      "editions.": [
+       328
+      ]
+     },
+     "publication_date": "2026-08-01",
+     "type": "book",
+     "primary_location": {
+      "source": {
+       "display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.1038/s41598-026-53492-6",
+     "title": "Heat waves impair foraging initiation and directional movement toward a floral scent in the buff-tailed bumblebee (Bombus terrestris)",
+     "abstract_inverted_index": {
+      "Global": [
+       0
+      ],
+      "climate": [
+       1,
+       209
+      ],
+      "change": [
+       2,
+       210
+      ],
+      "is": [
+       3,
+       85
+      ],
+      "disrupting": [
+       4
+      ],
+      "key": [
+       5,
+       29
+      ],
+      "ecological": [
+       6
+      ],
+      "processes": [
+       7
+      ],
+      "and": [
+       8,
+       15,
+       33,
+       39,
+       76,
+       141,
+       194,
+       204
+      ],
+      "species": [
+       9
+      ],
+      "interactions.": [
+       10
+      ],
+      "In": [
+       11,
+       88
+      ],
+      "particular,": [
+       12
+      ],
+      "the": [
+       13,
+       24,
+       104,
+       114,
+       125,
+       131,
+       149,
+       167,
+       172,
+       206,
+       215,
+       221
+      ],
+      "frequency": [
+       14
+      ],
+      "severity": [
+       16
+      ],
+      "of": [
+       17,
+       73,
+       106,
+       116,
+       159,
+       175,
+       214,
+       224
+      ],
+      "heat": [
+       18,
+       49,
+       64,
+       95,
+       126,
+       135,
+       168,
+       188
+      ],
+      "waves": [
+       19,
+       189
+      ],
+      "have": [
+       20,
+       98
+      ],
+      "increased": [
+       21
+      ],
+      "dramatically": [
+       22
+      ],
+      "over": [
+       23
+      ],
+      "last": [
+       25
+      ],
+      "decade.": [
+       26
+      ],
+      "Bumblebees": [
+       27
+      ],
+      "are": [
+       28,
+       45,
+       53
+      ],
+      "pollinators": [
+       30
+      ],
+      "in": [
+       31,
+       71,
+       100,
+       124,
+       130,
+       178,
+       201
+      ],
+      "natural": [
+       32
+      ],
+      "agricultural": [
+       34
+      ],
+      "systems,": [
+       35
+      ],
+      "representing": [
+       36
+      ],
+      "great": [
+       37
+      ],
+      "economic": [
+       38
+      ],
+      "biodiversity": [
+       40
+      ],
+      "value.": [
+       41
+      ],
+      "However,": [
+       42
+      ],
+      "these": [
+       43
+      ],
+      "insects": [
+       44
+      ],
+      "particularly": [
+       46
+      ],
+      "vulnerable": [
+       47
+      ],
+      "to": [
+       48,
+       57,
+       157,
+       163
+      ],
+      "stress,": [
+       50
+      ],
+      "because": [
+       51
+      ],
+      "they": [
+       52,
+       147
+      ],
+      "exceptionally": [
+       54
+      ],
+      "well": [
+       55
+      ],
+      "adapted": [
+       56
+      ],
+      "cold": [
+       58
+      ],
+      "environments.": [
+       59
+      ],
+      "Previous": [
+       60
+      ],
+      "studies": [
+       61
+      ],
+      "showed": [
+       62
+      ],
+      "that": [
+       63,
+       113,
+       118,
+       158,
+       187,
+       208
+      ],
+      "stress": [
+       65
+      ],
+      "has": [
+       66
+      ],
+      "negatively": [
+       67
+      ],
+      "impacted": [
+       68
+      ],
+      "bumblebee": [
+       69
+      ],
+      "foraging": [
+       70,
+       77,
+       120,
+       139,
+       192,
+       222
+      ],
+      "terms": [
+       72
+      ],
+      "flight": [
+       74
+      ],
+      "performance": [
+       75,
+       223
+      ],
+      "success,": [
+       78
+      ],
+      "but": [
+       79
+      ],
+      "its": [
+       80
+      ],
+      "effect": [
+       81
+      ],
+      "on": [
+       82
+      ],
+      "chemosensory": [
+       83
+      ],
+      "orientation": [
+       84
+      ],
+      "still": [
+       86
+      ],
+      "unknown.": [
+       87
+      ],
+      "this": [
+       89,
+       225
+      ],
+      "study,": [
+       90
+      ],
+      "we": [
+       91
+      ],
+      "experimentally": [
+       92
+      ],
+      "investigated": [
+       93
+      ],
+      "if": [
+       94
+      ],
+      "wave-treated": [
+       96,
+       127,
+       136
+      ],
+      "bumblebees": [
+       97,
+       176
+      ],
+      "difficulties": [
+       99
+      ],
+      "sensing": [
+       101
+      ],
+      "or": [
+       102
+      ],
+      "locating": [
+       103
+      ],
+      "source": [
+       105,
+       152
+      ],
+      "a": [
+       107,
+       154,
+       179
+      ],
+      "synthetic": [
+       108
+      ],
+      "floral": [
+       109,
+       199
+      ],
+      "blend.": [
+       110
+      ],
+      "We": [
+       111
+      ],
+      "found": [
+       112
+      ],
+      "proportion": [
+       115
+      ],
+      "individuals": [
+       117
+      ],
+      "initiated": [
+       119
+      ],
+      "was": [
+       121
+      ],
+      "significantly": [
+       122
+      ],
+      "lower": [
+       123
+      ],
+      "group": [
+       128
+      ],
+      "than": [
+       129
+      ],
+      "control": [
+       132,
+       160
+      ],
+      "group.": [
+       133
+      ],
+      "Moreover,": [
+       134
+      ],
+      "bees": [
+       137
+      ],
+      "started": [
+       138
+      ],
+      "later": [
+       140
+      ],
+      "approached": [
+       142
+      ],
+      "scent": [
+       143,
+       151
+      ],
+      "sources": [
+       144
+      ],
+      "randomly,": [
+       145
+      ],
+      "although": [
+       146
+      ],
+      "reached": [
+       148
+      ],
+      "first": [
+       150
+      ],
+      "with": [
+       153
+      ],
+      "latency": [
+       155
+      ],
+      "comparable": [
+       156
+      ],
+      "individuals.": [
+       161
+      ],
+      "Contrary": [
+       162
+      ],
+      "our": [
+       164
+      ],
+      "initial": [
+       165
+      ],
+      "expectations,": [
+       166
+      ],
+      "wave": [
+       169
+      ],
+      "treatment": [
+       170
+      ],
+      "influenced": [
+       171
+      ],
+      "antennal": [
+       173
+      ],
+      "response": [
+       174
+      ],
+      "only": [
+       177
+      ],
+      "body": [
+       180
+      ],
+      "size-dependent": [
+       181
+      ],
+      "manner.": [
+       182
+      ],
+      "Our": [
+       183
+      ],
+      "findings": [
+       184
+      ],
+      "provide": [
+       185
+      ],
+      "evidence": [
+       186
+      ],
+      "can": [
+       190
+      ],
+      "reduce": [
+       191
+      ],
+      "activity": [
+       193
+      ],
+      "impair": [
+       195
+      ],
+      "directional": [
+       196
+      ],
+      "movements": [
+       197
+      ],
+      "toward": [
+       198
+      ],
+      "scents": [
+       200
+      ],
+      "buff-tailed": [
+       202
+      ],
+      "bumblebees,": [
+       203
+      ],
+      "support": [
+       205
+      ],
+      "idea": [
+       207
+      ],
+      "may": [
+       211
+      ],
+      "be": [
+       212
+      ],
+      "one": [
+       213
+      ],
+      "most": [
+       216
+      ],
+      "harmful": [
+       217
+      ],
+      "anthropogenic": [
+       218
+      ],
+      "factors": [
+       219
+      ],
+      "affecting": [
+       220
+      ],
+      "pollinator": [
+       226
+      ],
+      "species.": [
+       227
+      ]
+     },
+     "publication_date": "2026-07-08",
+     "type": "article",
+     "primary_location": {
+      "source": {
+       "display_name": "Scientific Reports"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.1007/978-3-032-24250-1_4",
+     "title": "Uncharted Rhythmic Diversity Across the Animal World",
+     "abstract_inverted_index": {
+      "Historically,": [
+       0
+      ],
+      "rhythmic": [
+       1,
+       22,
+       70
+      ],
+      "capacities": [
+       2,
+       71
+      ],
+      "in": [
+       3,
+       9,
+       73,
+       172
+      ],
+      "animals": [
+       4
+      ],
+      "have": [
+       5,
+       19,
+       66,
+       76
+      ],
+      "been": [
+       6,
+       20
+      ],
+      "systematically": [
+       7
+      ],
+      "studied": [
+       8
+      ],
+      "few": [
+       10
+      ],
+      "taxa,": [
+       11
+      ],
+      "like": [
+       12,
+       36
+      ],
+      "fireflies": [
+       13
+      ],
+      "and": [
+       14,
+       52,
+       88,
+       93,
+       112,
+       129,
+       145,
+       151,
+       160,
+       169
+      ],
+      "crickets,": [
+       15
+      ],
+      "while": [
+       16
+      ],
+      "other": [
+       17
+      ],
+      "behaviours": [
+       18,
+       141
+      ],
+      "considered": [
+       21
+      ],
+      "but": [
+       23
+      ],
+      "lack": [
+       24
+      ],
+      "de": [
+       25
+      ],
+      "facto": [
+       26
+      ],
+      "rigorous": [
+       27
+      ],
+      "analysis,": [
+       28
+      ],
+      "such": [
+       29
+      ],
+      "as": [
+       30
+      ],
+      "chimpanzee": [
+       31
+      ],
+      "“rain": [
+       32
+      ],
+      "dance”.": [
+       33
+      ],
+      "Emerging": [
+       34
+      ],
+      "fields": [
+       35
+      ],
+      "animal": [
+       37,
+       131,
+       140,
+       174
+      ],
+      "rhythm": [
+       38,
+       86,
+       107,
+       150,
+       168
+      ],
+      "often": [
+       39
+      ],
+      "suffer": [
+       40
+      ],
+      "from": [
+       41
+      ],
+      "data": [
+       42,
+       51
+      ],
+      "scarcity,": [
+       43
+      ],
+      "leading": [
+       44
+      ],
+      "to": [
+       45,
+       65,
+       123,
+       148,
+       158
+      ],
+      "premature": [
+       46
+      ],
+      "theories": [
+       47
+      ],
+      "that": [
+       48,
+       106,
+       142
+      ],
+      "overemphasize": [
+       49
+      ],
+      "limited": [
+       50
+      ],
+      "confuse": [
+       53
+      ],
+      "the": [
+       54,
+       99,
+       115,
+       173
+      ],
+      "absence": [
+       55
+      ],
+      "of": [
+       56,
+       60,
+       138
+      ],
+      "evidence": [
+       57,
+       59
+      ],
+      "with": [
+       58
+      ],
+      "absence.": [
+       61
+      ],
+      "Species": [
+       62
+      ],
+      "are": [
+       63
+      ],
+      "assumed": [
+       64
+      ],
+      "negligible": [
+       67,
+       79
+      ],
+      "or": [
+       68,
+       80
+      ],
+      "no": [
+       69,
+       81
+      ],
+      "when": [
+       72
+      ],
+      "fact": [
+       74
+      ],
+      "they": [
+       75
+      ],
+      "only": [
+       77
+      ],
+      "received": [
+       78
+      ],
+      "empirical": [
+       82
+      ],
+      "effort.": [
+       83
+      ],
+      "To": [
+       84
+      ],
+      "understand": [
+       85
+      ],
+      "behaviour": [
+       87
+      ],
+      "its": [
+       89,
+       170
+      ],
+      "evolution": [
+       90,
+       171
+      ],
+      "across": [
+       91,
+       114,
+       153
+      ],
+      "lineages": [
+       92
+      ],
+      "under": [
+       94
+      ],
+      "different": [
+       95
+      ],
+      "conditions": [
+       96
+      ],
+      "(including": [
+       97
+      ],
+      "along": [
+       98
+      ],
+      "human": [
+       100
+      ],
+      "lineage),": [
+       101
+      ],
+      "it": [
+       102
+      ],
+      "is": [
+       103,
+       108,
+       121,
+       157
+      ],
+      "therefore": [
+       104
+      ],
+      "crucial": [
+       105
+      ],
+      "comprehensively": [
+       109
+      ],
+      "described,": [
+       110
+      ],
+      "characterized,": [
+       111
+      ],
+      "analysed": [
+       113
+      ],
+      "widest": [
+       116
+      ],
+      "taxonomic": [
+       117
+      ],
+      "span": [
+       118
+      ],
+      "possible.": [
+       119
+      ],
+      "It": [
+       120
+      ],
+      "necessary": [
+       122
+      ],
+      "proactively": [
+       124
+      ],
+      "seek": [
+       125
+      ],
+      "out": [
+       126
+      ],
+      "new,": [
+       127
+      ],
+      "unnoticed": [
+       128
+      ],
+      "overlooked": [
+       130
+      ],
+      "rhythms.": [
+       132
+      ],
+      "This": [
+       133
+      ],
+      "chapter": [
+       134
+      ],
+      "presents": [
+       135
+      ],
+      "a": [
+       136
+      ],
+      "list": [
+       137
+      ],
+      "everyday": [
+       139
+      ],
+      "offer": [
+       143
+      ],
+      "intriguing": [
+       144
+      ],
+      "promising": [
+       146
+      ],
+      "opportunities": [
+       147
+      ],
+      "study": [
+       149
+      ],
+      "synchronization": [
+       152
+      ],
+      "taxa.": [
+       154
+      ],
+      "Our": [
+       155
+      ],
+      "aim": [
+       156
+      ],
+      "invite": [
+       159
+      ],
+      "guide": [
+       161
+      ],
+      "renewed": [
+       162
+      ],
+      "efforts": [
+       163
+      ],
+      "towards": [
+       164
+      ],
+      "new": [
+       165
+      ],
+      "insights": [
+       166
+      ],
+      "about": [
+       167
+      ],
+      "world.": [
+       175
+      ]
+     },
+     "publication_date": "2026-07-21",
+     "type": "book-chapter",
+     "primary_location": {
+      "source": {
+       "display_name": "Fascinating Life Sciences"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.1080/0969725x.2026.2699006",
+     "title": "MAKING CREEPINESS: creative contributions",
+     "abstract_inverted_index": null,
+     "publication_date": "2026-07-04",
+     "type": "article",
+     "primary_location": {
+      "source": {
+       "display_name": "Angelaki"
+      }
+     }
+    },
+    {
+     "doi": null,
+     "title": "Queer (Re)Visions of Animality: The Becoming-Animal of Perception in Virginia Woolf",
+     "abstract_inverted_index": {
+      "This": [
+       0
+      ],
+      "thesis": [
+       1
+      ],
+      "explores": [
+       2
+      ],
+      "how": [
+       3,
+       72,
+       92
+      ],
+      "Virginia": [
+       4
+      ],
+      "Woolf": [
+       5,
+       177
+      ],
+      "rhetorically": [
+       6
+      ],
+      "troubles": [
+       7
+      ],
+      "and": [
+       8,
+       16,
+       39,
+       49,
+       65,
+       111,
+       144,
+       147,
+       166,
+       174,
+       197,
+       229
+      ],
+      "transforms": [
+       9,
+       230
+      ],
+      "the": [
+       10,
+       44,
+       73,
+       76,
+       123,
+       142,
+       148,
+       223,
+       231
+      ],
+      "distinction": [
+       11
+      ],
+      "between": [
+       12,
+       47
+      ],
+      "modes": [
+       13
+      ],
+      "of": [
+       14,
+       27,
+       54,
+       62,
+       71,
+       75,
+       87,
+       107,
+       116,
+       132,
+       137,
+       158
+      ],
+      "human": [
+       15,
+       101,
+       180
+      ],
+      "animal": [
+       17,
+       77,
+       114
+      ],
+      "perception": [
+       18,
+       55,
+       181
+      ],
+      "throughout": [
+       19
+      ],
+      "her": [
+       20,
+       202,
+       207
+      ],
+      "oeuvre.": [
+       21
+      ],
+      "Drawing": [
+       22
+      ],
+      "on": [
+       23,
+       172
+      ],
+      "Gilles": [
+       24
+      ],
+      "Deleuze’s": [
+       25
+      ],
+      "metaphysics": [
+       26
+      ],
+      "becoming-animal,": [
+       28
+      ],
+      "I": [
+       29,
+       90,
+       150,
+       186,
+       216
+      ],
+      "argue": [
+       30
+      ],
+      "that": [
+       31,
+       125,
+       152
+      ],
+      "Woolf’s": [
+       32,
+       93,
+       118,
+       138
+      ],
+      "attention": [
+       33
+      ],
+      "to": [
+       34,
+       100,
+       182,
+       199,
+       208
+      ],
+      "sense": [
+       35
+      ],
+      "perception,": [
+       36,
+       117
+      ],
+      "bodily": [
+       37
+      ],
+      "affect,": [
+       38
+      ],
+      "what": [
+       40
+      ],
+      "Debra": [
+       41
+      ],
+      "Hawhee": [
+       42
+      ],
+      "terms": [
+       43
+      ],
+      "Aristotelian": [
+       45
+      ],
+      "division": [
+       46
+      ],
+      "logos": [
+       48
+      ],
+      "alogos": [
+       50,
+       221
+      ],
+      "folds": [
+       51
+      ],
+      "these": [
+       52,
+       113
+      ],
+      "styles": [
+       53,
+       115
+      ],
+      "into": [
+       56
+      ],
+      "one": [
+       57
+      ],
+      "another,": [
+       58
+      ],
+      "blurring": [
+       59
+      ],
+      "anthropocentric": [
+       60,
+       133
+      ],
+      "categories": [
+       61
+      ],
+      "gender,": [
+       63
+      ],
+      "sexuality,": [
+       64
+      ],
+      "species.": [
+       66
+      ],
+      "Following": [
+       67
+      ],
+      "Carrie": [
+       68
+      ],
+      "Rohman’s": [
+       69
+      ],
+      "examination": [
+       70
+      ],
+      "figure": [
+       74
+      ],
+      "is": [
+       78,
+       154
+      ],
+      "often": [
+       79
+      ],
+      "either": [
+       80
+      ],
+      "abjected,": [
+       81
+      ],
+      "recouped,": [
+       82
+      ],
+      "or": [
+       83,
+       98
+      ],
+      "problematized": [
+       84
+      ],
+      "in": [
+       85,
+       141,
+       168
+      ],
+      "interpretations": [
+       86
+      ],
+      "modernist": [
+       88,
+       203
+      ],
+      "literature,": [
+       89
+      ],
+      "show": [
+       91
+      ],
+      "animals—often": [
+       94
+      ],
+      "seemingly": [
+       95
+      ],
+      "fleeting,": [
+       96
+      ],
+      "domestic,": [
+       97
+      ],
+      "background": [
+       99
+      ],
+      "characters—serve": [
+       102
+      ],
+      "as": [
+       103,
+       162,
+       190
+      ],
+      "ubiquitous,": [
+       104
+      ],
+      "queer": [
+       105
+      ],
+      "vectors": [
+       106
+      ],
+      "deterritorialization.": [
+       108
+      ],
+      "By": [
+       109
+      ],
+      "inhabiting": [
+       110
+      ],
+      "performing": [
+       112
+      ],
+      "impressionistic": [
+       119,
+       192
+      ],
+      "narratives,": [
+       120
+      ],
+      "along": [
+       121
+      ],
+      "with": [
+       122
+      ],
+      "characters": [
+       124,
+       232
+      ],
+      "populate": [
+       126
+      ],
+      "them,": [
+       127
+      ],
+      "become-animal,": [
+       128
+      ],
+      "making": [
+       129
+      ],
+      "nonsense": [
+       130
+      ],
+      "out": [
+       131
+      ],
+      "categories.": [
+       134
+      ],
+      "Through": [
+       135
+      ],
+      "readings": [
+       136
+      ],
+      "“The": [
+       139,
+       145
+      ],
+      "Lady": [
+       140
+      ],
+      "Looking-Glass”": [
+       143
+      ],
+      "Sun": [
+       146
+      ],
+      "Fish,”": [
+       149
+      ],
+      "demonstrate": [
+       151
+      ],
+      "perspective": [
+       153
+      ],
+      "always": [
+       155
+      ],
+      "a": [
+       156,
+       169,
+       210
+      ],
+      "dis/ordering": [
+       157
+      ],
+      "sensory": [
+       159
+      ],
+      "phenomena;": [
+       160
+      ],
+      "just": [
+       161
+      ],
+      "she": [
+       163
+      ],
+      "commingles": [
+       164
+      ],
+      "sun": [
+       165
+      ],
+      "fish": [
+       167
+      ],
+      "personal": [
+       170
+      ],
+      "meditation": [
+       171
+      ],
+      "memory": [
+       173
+      ],
+      "cognitive": [
+       175
+      ],
+      "association,": [
+       176
+      ],
+      "irrevocably": [
+       178
+      ],
+      "fuses": [
+       179
+      ],
+      "animalistic": [
+       183
+      ],
+      "alogos.": [
+       184
+      ],
+      "Additionally,": [
+       185
+      ],
+      "examine": [
+       187
+      ],
+      "“Kew": [
+       188
+      ],
+      "Gardens”": [
+       189
+      ],
+      "an": [
+       191
+      ],
+      "work": [
+       193
+      ],
+      "that,": [
+       194
+      ],
+      "both": [
+       195
+      ],
+      "intoxicating": [
+       196
+      ],
+      "healing": [
+       198
+      ],
+      "Woolf,": [
+       200
+      ],
+      "spurred": [
+       201
+      ],
+      "style": [
+       204
+      ],
+      "by": [
+       205
+      ],
+      "teaching": [
+       206
+      ],
+      "inhabit": [
+       209
+      ],
+      "snail’s": [
+       211,
+       224
+      ],
+      "patient": [
+       212,
+       220
+      ],
+      "perspective.": [
+       213
+      ],
+      "The": [
+       214
+      ],
+      "text,": [
+       215
+      ],
+      "argue,": [
+       217
+      ],
+      "performs": [
+       218
+      ],
+      "such": [
+       219
+      ],
+      "through": [
+       222
+      ],
+      "deterritorializing": [
+       225
+      ],
+      "perspective,": [
+       226
+      ],
+      "which": [
+       227
+      ],
+      "infects": [
+       228
+      ],
+      "who": [
+       233
+      ],
+      "walk": [
+       234
+      ],
+      "alongside": [
+       235
+      ],
+      "it.": [
+       236
+      ]
+     },
+     "publication_date": "2026-07-21",
+     "type": "dissertation",
+     "primary_location": {
+      "source": {
+       "display_name": "Spectrum Research Repository (Concordia University)"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.31185/wjfh.vol22.iss3/pt1.1907",
+     "title": "Binary Opposites in Yangsze Choo’s The Ghost Bride (2013)",
+     "abstract_inverted_index": {
+      "تعد": [
+       0
+      ],
+      "الاضداد": [
+       1,
+       24,
+       44,
+       58,
+       82,
+       87,
+       104,
+       115
+      ],
+      "الثنائية": [
+       2,
+       25,
+       59,
+       83,
+       116
+      ],
+      "التي": [
+       3
+      ],
+      "جاء": [
+       4
+      ],
+      "بها": [
+       5
+      ],
+      "العالم": [
+       6
+      ],
+      "الانثربولوجي": [
+       7
+      ],
+      "كلود": [
+       8
+      ],
+      "ليفي": [
+       9
+      ],
+      "سترواس": [
+       10
+      ],
+      "اساسا": [
+       11
+      ],
+      "للتحليل": [
+       12,
+       125
+      ],
+      "والنقد": [
+       13
+      ],
+      "الادبي": [
+       14,
+       28,
+       62,
+       121,
+       141
+      ],
+      "للاساطير": [
+       15
+      ],
+      "العالمية.": [
+       16
+      ],
+      "مشكلة": [
+       17
+      ],
+      "البحث": [
+       18,
+       52
+      ],
+      "تكمن": [
+       19
+      ],
+      "في": [
+       20,
+       26,
+       60
+      ],
+      "عدم": [
+       21,
+       37
+      ],
+      "استثمار": [
+       22
+      ],
+      "هذه": [
+       23,
+       43,
+       86
+      ],
+      "التحليل": [
+       27,
+       127
+      ],
+      "لروايات": [
+       29
+      ],
+      "حديثة": [
+       30
+      ],
+      "مقتبسة": [
+       31
+      ],
+      "عن": [
+       32,
+       36
+      ],
+      "اساطير": [
+       33,
+       78,
+       146
+      ],
+      "عالمية": [
+       34
+      ],
+      "فضلا": [
+       35
+      ],
+      "اتباع": [
+       38,
+       108
+      ],
+      "منهجية": [
+       39
+      ],
+      "واضحة": [
+       40
+      ],
+      "للتعرف": [
+       41,
+       56,
+       80
+      ],
+      "على": [
+       42,
+       57,
+       77,
+       81,
+       114,
+       122
+      ],
+      "او": [
+       45,
+       97
+      ],
+      "حتى": [
+       46
+      ],
+      "وجود": [
+       47,
+       92
+      ],
+      "تصنيف": [
+       48
+      ],
+      "معتمد": [
+       49
+      ],
+      "لها.": [
+       50
+      ],
+      "يهدف": [
+       51
+      ],
+      "الى": [
+       53,
+       88
+      ],
+      "ايجاد": [
+       54
+      ],
+      "طريقة": [
+       55
+      ],
+      "العمل": [
+       61
+      ],
+      "وتصنيفها": [
+       63
+      ],
+      "حسب": [
+       64
+      ],
+      "منهج": [
+       65
+      ],
+      "واضح.": [
+       66
+      ],
+      "اختارت": [
+       67
+      ],
+      "الباحثتان": [
+       68
+      ],
+      "رواية": [
+       69
+      ],
+      "العروس": [
+       70
+      ],
+      "الشبح": [
+       71
+      ],
+      "لكاتبتها": [
+       72
+      ],
+      "يانكشي": [
+       73
+      ],
+      "شو": [
+       74
+      ],
+      "كونها": [
+       75
+      ],
+      "تستند": [
+       76
+      ],
+      "صينية": [
+       79
+      ],
+      "فيها": [
+       84
+      ],
+      "وتصنيف": [
+       85
+      ],
+      "ثلاثة": [
+       89
+      ],
+      "انواع": [
+       90
+      ],
+      "وهي": [
+       91
+      ],
+      "مقابل": [
+       93
+      ],
+      "العدم": [
+       94
+      ],
+      "والتواجد": [
+       95
+      ],
+      "التكميلي": [
+       96
+      ],
+      "التعريفي": [
+       98
+      ],
+      "و": [
+       99
+      ],
+      "اخيرا": [
+       100
+      ],
+      "النوع": [
+       101
+      ],
+      "الثالث": [
+       102
+      ],
+      "هو": [
+       103
+      ],
+      "الارتباطية": [
+       105
+      ],
+      ".": [
+       106
+      ],
+      "لباحثتان": [
+       107
+      ],
+      "هذا": [
+       109,
+       136
+      ],
+      "التصنيف": [
+       110,
+       137
+      ],
+      "يسهل": [
+       111
+      ],
+      "عملية": [
+       112
+      ],
+      "التعرف": [
+       113
+      ],
+      "كما": [
+       117
+      ],
+      "انها": [
+       118
+      ],
+      "تضع": [
+       119
+      ],
+      "الناقد": [
+       120
+      ],
+      "الطريق": [
+       123
+      ],
+      "الصحيح": [
+       124
+      ],
+      "جاعلا": [
+       126
+      ],
+      "اكثر": [
+       128
+      ],
+      "عمقا.": [
+       129
+      ],
+      "من": [
+       130,
+       145
+      ],
+      "اهم": [
+       131
+      ],
+      "التوصيات": [
+       132
+      ],
+      "ان": [
+       133
+      ],
+      "يتم": [
+       134
+      ],
+      "اعتماد": [
+       135
+      ],
+      "وتعميمه": [
+       138
+      ],
+      "عند": [
+       139
+      ],
+      "النقد": [
+       140
+      ],
+      "للروايات": [
+       142
+      ],
+      "المعاصرة": [
+       143
+      ],
+      "المقتبسة": [
+       144
+      ],
+      "عالمية.": [
+       147
+      ]
+     },
+     "publication_date": "2026-08-01",
+     "type": "article",
+     "primary_location": {
+      "source": {
+       "display_name": "مجلة واسط للعلوم الانسانية"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.5281/zenodo.21461324",
+     "title": "English Translation of Tractado de las Drogas y Medicinas de las Indias Orientales",
+     "abstract_inverted_index": {
+      "English": [
+       0
+      ],
+      "translation": [
+       1
+      ],
+      "of": [
+       2
+      ],
+      "Tractado": [
+       3,
+       22
+      ],
+      "de": [
+       4,
+       9,
+       23,
+       28,
+       46
+      ],
+      "las": [
+       5,
+       10,
+       24,
+       29
+      ],
+      "Drogas": [
+       6,
+       25
+      ],
+      "y": [
+       7,
+       26
+      ],
+      "Medicinas": [
+       8,
+       27
+      ],
+      "Indias": [
+       11,
+       30
+      ],
+      "Orientales": [
+       12,
+       31
+      ],
+      "by": [
+       13,
+       54
+      ],
+      "Cristóvão": [
+       14,
+       33
+      ],
+      "da": [
+       15,
+       34
+      ],
+      "Costa": [
+       16,
+       35
+      ],
+      "(1578)": [
+       17
+      ],
+      ".": [
+       18
+      ],
+      "Original": [
+       19
+      ],
+      "work:": [
+       20
+      ],
+      "Title:": [
+       21
+      ],
+      "Author:": [
+       32
+      ],
+      "Language:": [
+       36
+      ],
+      "Spanish": [
+       37
+      ],
+      "Published:": [
+       38
+      ],
+      "1578": [
+       39
+      ],
+      "Publisher:": [
+       40
+      ],
+      "En": [
+       41
+      ],
+      "Burgos.": [
+       42
+      ],
+      ":": [
+       43
+      ],
+      "Por": [
+       44
+      ],
+      "Martin": [
+       45
+      ],
+      "Victoria": [
+       47
+      ],
+      "...": [
+       48
+      ],
+      "Translation:": [
+       49
+      ],
+      "513": [
+       50
+      ],
+      "pages": [
+       51
+      ],
+      "translated.": [
+       52
+      ],
+      "Generated": [
+       53
+      ],
+      "Source": [
+       55
+      ],
+      "Library.": [
+       56
+      ],
+      "Content": [
+       57
+      ],
+      "hash:": [
+       58
+      ],
+      "26abc0e3b5bc35414800812ec18a3e86b748e9c2501ec84796b6dbf8d5898899": [
+       59
+      ]
+     },
+     "publication_date": "2026-07-20",
+     "type": "book",
+     "primary_location": {
+      "source": {
+       "display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.5281/zenodo.21472080",
+     "title": "English Translation of Mythologiae christianae sive virtutum & vitiorum vitae humanae imaginum libri tres",
+     "abstract_inverted_index": {
+      "English": [
+       0
+      ],
+      "translation": [
+       1
+      ],
+      "of": [
+       2,
+       47
+      ],
+      "Mythologiae": [
+       3,
+       23
+      ],
+      "christianae": [
+       4,
+       24
+      ],
+      "sive": [
+       5,
+       25
+      ],
+      "virtutum": [
+       6,
+       26
+      ],
+      "&": [
+       7,
+       27
+      ],
+      "vitiorum": [
+       8,
+       28
+      ],
+      "vitae": [
+       9,
+       29
+      ],
+      "humanae": [
+       10,
+       30
+      ],
+      "imaginum": [
+       11,
+       31
+      ],
+      "libri": [
+       12,
+       32
+      ],
+      "tres": [
+       13,
+       33
+      ],
+      "by": [
+       14,
+       54
+      ],
+      "[Andreae,": [
+       15,
+       35
+      ],
+      "Johann": [
+       16,
+       36
+      ],
+      "Valentin]": [
+       17,
+       37
+      ],
+      "([1619])": [
+       18
+      ],
+      ".": [
+       19
+      ],
+      "Original": [
+       20
+      ],
+      "work:": [
+       21
+      ],
+      "Title:": [
+       22
+      ],
+      "Author:": [
+       34
+      ],
+      "Language:": [
+       38
+      ],
+      "Latin": [
+       39
+      ],
+      "Published:": [
+       40
+      ],
+      "[1619]": [
+       41
+      ],
+      "Place:": [
+       42
+      ],
+      "Strassburg|": [
+       43
+      ],
+      "Publisher:": [
+       44
+      ],
+      "Zetzner,": [
+       45
+      ],
+      "heirs": [
+       46
+      ],
+      "Lazarus": [
+       48
+      ],
+      "Translation:": [
+       49
+      ],
+      "578": [
+       50
+      ],
+      "pages": [
+       51
+      ],
+      "translated.": [
+       52
+      ],
+      "Generated": [
+       53
+      ],
+      "Source": [
+       55
+      ],
+      "Library.": [
+       56
+      ],
+      "Content": [
+       57
+      ],
+      "hash:": [
+       58
+      ],
+      "4bc6b48cbd30b0d69edd9f2d8da03ca79a73f9877492062357ac19aaa9bcd07f": [
+       59
+      ]
+     },
+     "publication_date": "2026-07-21",
+     "type": "book",
+     "primary_location": {
+      "source": {
+       "display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.5281/zenodo.21460050",
+     "title": "English Translation of Atalanta Fleeing",
+     "abstract_inverted_index": {
+      "English": [
+       0
+      ],
+      "translation": [
+       1
+      ],
+      "of": [
+       2
+      ],
+      "Atalanta": [
+       3,
+       19
+      ],
+      "fugiens:": [
+       4,
+       20
+      ],
+      "Emblemata": [
+       5,
+       21
+      ],
+      "nova": [
+       6,
+       22
+      ],
+      "de": [
+       7,
+       23,
+       39
+      ],
+      "secretis": [
+       8,
+       24
+      ],
+      "naturae": [
+       9,
+       25
+      ],
+      "chymica": [
+       10,
+       26
+      ],
+      "by": [
+       11,
+       48
+      ],
+      "Michael": [
+       12,
+       28
+      ],
+      "Maier": [
+       13,
+       29
+      ],
+      "(1618)": [
+       14
+      ],
+      ".": [
+       15
+      ],
+      "Original": [
+       16
+      ],
+      "work:": [
+       17
+      ],
+      "Title:": [
+       18
+      ],
+      "Author:": [
+       27
+      ],
+      "Language:": [
+       30
+      ],
+      "Latin": [
+       31
+      ],
+      "Published:": [
+       32
+      ],
+      "1618": [
+       33
+      ],
+      "Place:": [
+       34
+      ],
+      "Oppenheim": [
+       35
+      ],
+      "Publisher:": [
+       36
+      ],
+      "Johann": [
+       37
+      ],
+      "Theodor": [
+       38
+      ],
+      "Bry": [
+       40
+      ],
+      "USTC:": [
+       41
+      ],
+      "2531722": [
+       42
+      ],
+      "Translation:": [
+       43
+      ],
+      "229": [
+       44
+      ],
+      "pages": [
+       45
+      ],
+      "translated.": [
+       46
+      ],
+      "Generated": [
+       47
+      ],
+      "Source": [
+       49
+      ],
+      "Library.": [
+       50
+      ],
+      "Content": [
+       51
+      ],
+      "hash:": [
+       52
+      ],
+      "8c9596b0c7bee19f248a29891286edf947b3eb24cabfebe9263feecf55cbf088": [
+       53
+      ]
+     },
+     "publication_date": "2026-07-20",
+     "type": "book",
+     "primary_location": {
+      "source": {
+       "display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.5281/zenodo.21461306",
+     "title": "English Translation of The Splendour of the Sun",
+     "abstract_inverted_index": {
+      "English": [
+       0
+      ],
+      "translation": [
+       1
+      ],
+      "of": [
+       2
+      ],
+      "Splendor": [
+       3,
+       13
+      ],
+      "Solis": [
+       4,
+       14
+      ],
+      "by": [
+       5,
+       36
+      ],
+      "Solomon": [
+       6,
+       16
+      ],
+      "Trismosin": [
+       7,
+       17
+      ],
+      "(1582)": [
+       8
+      ],
+      ".": [
+       9
+      ],
+      "Original": [
+       10
+      ],
+      "work:": [
+       11
+      ],
+      "Title:": [
+       12
+      ],
+      "Author:": [
+       15
+      ],
+      "Language:": [
+       18
+      ],
+      "German": [
+       19
+      ],
+      "Published:": [
+       20
+      ],
+      "1582": [
+       21
+      ],
+      "Publisher:": [
+       22
+      ],
+      "London,": [
+       23
+      ],
+      "K.": [
+       24
+      ],
+      "Paul,": [
+       25
+      ],
+      "Trench,": [
+       26
+      ],
+      "Trubner": [
+       27
+      ],
+      "&": [
+       28
+      ],
+      "co.,": [
+       29
+      ],
+      "ltd": [
+       30
+      ],
+      "Translation:": [
+       31
+      ],
+      "156": [
+       32
+      ],
+      "pages": [
+       33
+      ],
+      "translated.": [
+       34
+      ],
+      "Generated": [
+       35
+      ],
+      "Source": [
+       37
+      ],
+      "Library.": [
+       38
+      ],
+      "Content": [
+       39
+      ],
+      "hash:": [
+       40
+      ],
+      "4bc57ac32f97c80fe4b43132e290f6f32b3007decf4414dad73d5bb7890f9422": [
+       41
+      ]
+     },
+     "publication_date": "2026-07-20",
+     "type": "book",
+     "primary_location": {
+      "source": {
+       "display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.5281/zenodo.21460147",
+     "title": "English Translation of Three Books on Life",
+     "abstract_inverted_index": {
+      "English": [
+       0
+      ],
+      "translation": [
+       1
+      ],
+      "of": [
+       2
+      ],
+      "De": [
+       3,
+       20
+      ],
+      "vita": [
+       4,
+       21
+      ],
+      "libri": [
+       5,
+       22
+      ],
+      "tres": [
+       6,
+       23
+      ],
+      "(Three": [
+       7,
+       24
+      ],
+      "Books": [
+       8,
+       25
+      ],
+      "on": [
+       9,
+       26
+      ],
+      "Life,": [
+       10,
+       27
+      ],
+      "1529)": [
+       11,
+       28
+      ],
+      "by": [
+       12,
+       44
+      ],
+      "Marsilio": [
+       13,
+       30
+      ],
+      "Ficino": [
+       14,
+       31
+      ],
+      "(1529)": [
+       15
+      ],
+      ".": [
+       16
+      ],
+      "Original": [
+       17
+      ],
+      "work:": [
+       18
+      ],
+      "Title:": [
+       19
+      ],
+      "Author:": [
+       29
+      ],
+      "Language:": [
+       32
+      ],
+      "Latin": [
+       33
+      ],
+      "Published:": [
+       34
+      ],
+      "1529": [
+       35
+      ],
+      "Publisher:": [
+       36
+      ],
+      "Io.": [
+       37
+      ],
+      "Beb.": [
+       38
+      ],
+      "Translation:": [
+       39
+      ],
+      "400": [
+       40
+      ],
+      "pages": [
+       41
+      ],
+      "translated.": [
+       42
+      ],
+      "Generated": [
+       43
+      ],
+      "Source": [
+       45
+      ],
+      "Library.": [
+       46
+      ],
+      "Content": [
+       47
+      ],
+      "hash:": [
+       48
+      ],
+      "ad36f10aa359912dbe8e5abf1c8fa7284fc68601732ac04619144947ad00d502": [
+       49
+      ]
+     },
+     "publication_date": "2026-07-20",
+     "type": "book",
+     "primary_location": {
+      "source": {
+       "display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.5281/zenodo.21461364",
+     "title": "English Translation of Three Faculties & Magical Invention — Suchten & Paracelsus, 16th C.",
+     "abstract_inverted_index": {
+      "English": [
+       0
+      ],
+      "translation": [
+       1
+      ],
+      "of": [
+       2
+      ],
+      "Liber": [
+       3,
+       24
+      ],
+      "de": [
+       4,
+       25
+      ],
+      "tribus": [
+       5,
+       26
+      ],
+      "facultatibus": [
+       6,
+       27
+      ],
+      "—": [
+       7,
+       28
+      ],
+      "Alexander": [
+       8,
+       15,
+       29,
+       36
+      ],
+      "von": [
+       9,
+       16,
+       30,
+       37
+      ],
+      "Suchten": [
+       10,
+       31
+      ],
+      "&": [
+       11,
+       32
+      ],
+      "Paracelsus": [
+       12,
+       18,
+       33,
+       39
+      ],
+      "(PH449)": [
+       13,
+       34
+      ],
+      "by": [
+       14,
+       51
+      ],
+      "Suchten;": [
+       17,
+       38
+      ],
+      "(1570)": [
+       19
+      ],
+      ".": [
+       20
+      ],
+      "Original": [
+       21
+      ],
+      "work:": [
+       22
+      ],
+      "Title:": [
+       23
+      ],
+      "Author:": [
+       35
+      ],
+      "Language:": [
+       40
+      ],
+      "German": [
+       41
+      ],
+      "Published:": [
+       42
+      ],
+      "1570": [
+       43
+      ],
+      "USTC:": [
+       44
+      ],
+      "604944": [
+       45
+      ],
+      "Translation:": [
+       46
+      ],
+      "188": [
+       47
+      ],
+      "pages": [
+       48
+      ],
+      "translated.": [
+       49
+      ],
+      "Generated": [
+       50
+      ],
+      "Source": [
+       52
+      ],
+      "Library.": [
+       53
+      ],
+      "Content": [
+       54
+      ],
+      "hash:": [
+       55
+      ],
+      "ede3435cdc9a4148285c62bf7e7b012a5a7903b6cf35a5d2fa314e47dcf83607": [
+       56
+      ]
+     },
+     "publication_date": "2026-07-20",
+     "type": "book",
+     "primary_location": {
+      "source": {
+       "display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.31234/osf.io/3462s_v1",
+     "title": "Historical Stereotype Change is Tied to the Entry and Exit of Distributed Group Concepts",
+     "abstract_inverted_index": {
+      "Stereotype": [
+       0
+      ],
+      "change": [
+       1,
+       83
+      ],
+      "is": [
+       2
+      ],
+      "usually": [
+       3
+      ],
+      "characterized": [
+       4
+      ],
+      "using": [
+       5
+      ],
+      "broad": [
+       6
+      ],
+      "dimensions": [
+       7
+      ],
+      "such": [
+       8
+      ],
+      "as": [
+       9,
+       85
+      ],
+      "warmth": [
+       10
+      ],
+      "and": [
+       11,
+       62,
+       89,
+       138
+      ],
+      "competence.": [
+       12
+      ],
+      "We": [
+       13
+      ],
+      "argue": [
+       14
+      ],
+      "that": [
+       15,
+       27,
+       74,
+       136
+      ],
+      "these": [
+       16
+      ],
+      "evaluative": [
+       17,
+       63,
+       75,
+       116
+      ],
+      "stereotypes": [
+       18,
+       49,
+       64,
+       69,
+       76,
+       82,
+       106,
+       117
+      ],
+      "rest": [
+       19
+      ],
+      "on": [
+       20,
+       37
+      ],
+      "a": [
+       21,
+       55
+      ],
+      "richer": [
+       22
+      ],
+      "web": [
+       23
+      ],
+      "of": [
+       24,
+       41,
+       50,
+       132
+      ],
+      "group-related": [
+       25,
+       86
+      ],
+      "associations": [
+       26
+      ],
+      "we": [
+       28,
+       45
+      ],
+      "call": [
+       29
+      ],
+      "distributional": [
+       30,
+       48,
+       61,
+       68,
+       81,
+       105
+      ],
+      "stereotypes.": [
+       31
+      ],
+      "Using": [
+       32
+      ],
+      "decade-specific": [
+       33
+      ],
+      "word": [
+       34
+      ],
+      "embeddings": [
+       35
+      ],
+      "trained": [
+       36
+      ],
+      "385": [
+       38
+      ],
+      "million": [
+       39
+      ],
+      "words": [
+       40
+      ],
+      "historical": [
+       42,
+       141
+      ],
+      "American": [
+       43
+      ],
+      "English,": [
+       44
+      ],
+      "trace": [
+       46
+      ],
+      "the": [
+       47,
+       91
+      ],
+      "12": [
+       51
+      ],
+      "national": [
+       52
+      ],
+      "groups": [
+       53
+      ],
+      "across": [
+       54
+      ],
+      "century.": [
+       56
+      ],
+      "Three": [
+       57
+      ],
+      "findings": [
+       58
+      ],
+      "emerge.": [
+       59
+      ],
+      "First,": [
+       60
+      ],
+      "are": [
+       65,
+       107,
+       118,
+       129
+      ],
+      "correlated,": [
+       66
+      ],
+      "but": [
+       67
+      ],
+      "preserve": [
+       70
+      ],
+      "historically": [
+       71
+      ],
+      "specific": [
+       72
+      ],
+      "content": [
+       73
+      ],
+      "do": [
+       77
+      ],
+      "not": [
+       78
+      ],
+      "capture.": [
+       79
+      ],
+      "Second,": [
+       80
+      ],
+      "primarily": [
+       84
+      ],
+      "concepts": [
+       87,
+       98
+      ],
+      "enter": [
+       88
+      ],
+      "exit": [
+       90
+      ],
+      "cultural": [
+       92
+      ],
+      "record,": [
+       93
+      ],
+      "rather": [
+       94
+      ],
+      "than": [
+       95
+      ],
+      "because": [
+       96
+      ],
+      "persistent": [
+       97
+      ],
+      "become": [
+       99
+      ],
+      "more": [
+       100,
+       108,
+       119
+      ],
+      "positive": [
+       101
+      ],
+      "or": [
+       102
+      ],
+      "negative.": [
+       103
+      ],
+      "Third,": [
+       104
+      ],
+      "strongly": [
+       109,
+       120
+      ],
+      "associated": [
+       110,
+       121
+      ],
+      "with": [
+       111,
+       122,
+       140
+      ],
+      "groups’": [
+       112
+      ],
+      "occupational": [
+       113
+      ],
+      "outcomes,": [
+       114
+      ],
+      "whereas": [
+       115
+      ],
+      "their": [
+       123
+      ],
+      "treatment": [
+       124
+      ],
+      "in": [
+       125
+      ],
+      "political": [
+       126
+      ],
+      "discourse.": [
+       127
+      ],
+      "Stereotypes": [
+       128
+      ],
+      "evolving": [
+       130
+      ],
+      "networks": [
+       131
+      ],
+      "culturally": [
+       133
+      ],
+      "available": [
+       134
+      ],
+      "ideas": [
+       135
+      ],
+      "ebb": [
+       137
+      ],
+      "flow": [
+       139
+      ],
+      "events.": [
+       142
+      ]
+     },
+     "publication_date": "2026-08-06",
+     "type": "preprint",
+     "primary_location": {
+      "source": {
+       "display_name": "PsyArXiv (OSF Preprints)"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.1017/9781009615327",
+     "title": "Vegetarian Gothic",
+     "abstract_inverted_index": {
+      "Vegetarian": [
+       0,
+       24
+      ],
+      "Gothic": [
+       1,
+       69,
+       102
+      ],
+      "analyses": [
+       2
+      ],
+      "the": [
+       3,
+       12,
+       39,
+       64,
+       88,
+       108
+      ],
+      "representation": [
+       4
+      ],
+      "of": [
+       5,
+       17,
+       41,
+       50,
+       87,
+       93,
+       111
+      ],
+      "vegetarianism": [
+       6
+      ],
+      "in": [
+       7,
+       57,
+       81
+      ],
+      "Mary": [
+       8
+      ],
+      "Shelley's": [
+       9
+      ],
+      "Frankenstein": [
+       10
+      ],
+      "(1818),": [
+       11
+      ],
+      "World": [
+       13
+      ],
+      "War": [
+       14
+      ],
+      "I": [
+       15
+      ],
+      "writings": [
+       16
+      ],
+      "Arthur": [
+       18
+      ],
+      "Machen,": [
+       19
+      ],
+      "and": [
+       20,
+       48,
+       79
+      ],
+      "Han": [
+       21
+      ],
+      "Kang's": [
+       22
+      ],
+      "The": [
+       23,
+       53
+      ],
+      "(2007).": [
+       25
+      ],
+      "These": [
+       26
+      ],
+      "texts": [
+       27
+      ],
+      "from": [
+       28,
+       44
+      ],
+      "different": [
+       29
+      ],
+      "eras": [
+       30
+      ],
+      "(and": [
+       31
+      ],
+      "nations)": [
+       32
+      ],
+      "are": [
+       33
+      ],
+      "placed": [
+       34
+      ],
+      "into": [
+       35
+      ],
+      "critical": [
+       36
+      ],
+      "dialogue": [
+       37
+      ],
+      "through": [
+       38
+      ],
+      "application": [
+       40
+      ],
+      "ideas": [
+       42
+      ],
+      "drawn": [
+       43
+      ],
+      "object-oriented": [
+       45
+      ],
+      "ontology": [
+       46
+      ],
+      "(OOO),": [
+       47
+      ],
+      "theories": [
+       49
+      ],
+      "ecological": [
+       51
+      ],
+      "awareness.": [
+       52
+      ],
+      "vegetarian": [
+       54,
+       65
+      ],
+      "is": [
+       55,
+       66,
+       97
+      ],
+      "represented": [
+       56,
+       73
+      ],
+      "highly": [
+       58
+      ],
+      "ambivalent": [
+       59
+      ],
+      "ways.": [
+       60
+      ],
+      "At": [
+       61
+      ],
+      "one": [
+       62
+      ],
+      "level": [
+       63
+      ],
+      "associated": [
+       67
+      ],
+      "with": [
+       68,
+       100
+      ],
+      "otherness": [
+       70
+      ],
+      "but": [
+       71
+      ],
+      "also": [
+       72
+      ],
+      "as": [
+       74
+      ],
+      "potentially": [
+       75
+      ],
+      "bringing": [
+       76
+      ],
+      "together": [
+       77
+      ],
+      "humans": [
+       78
+      ],
+      "animals": [
+       80
+      ],
+      "a": [
+       82,
+       101
+      ],
+      "complex": [
+       83
+      ],
+      "holistic,": [
+       84
+      ],
+      "utopian": [
+       85
+      ],
+      "understanding": [
+       86
+      ],
+      "natural": [
+       89
+      ],
+      "world.": [
+       90
+      ],
+      "This": [
+       91
+      ],
+      "model": [
+       92
+      ],
+      "belonging": [
+       94
+      ],
+      "to": [
+       95,
+       106
+      ],
+      "nature": [
+       96
+      ],
+      "at": [
+       98
+      ],
+      "odds": [
+       99
+      ],
+      "dystopia": [
+       103
+      ],
+      "which": [
+       104
+      ],
+      "seeks": [
+       105
+      ],
+      "demonise": [
+       107
+      ],
+      "radical": [
+       109
+      ],
+      "potential": [
+       110
+      ],
+      "vegetarianism.": [
+       112
+      ]
+     },
+     "publication_date": "2026-07-15",
+     "type": "book",
+     "primary_location": {
+      "source": {
+       "display_name": "Cambridge University Press eBooks"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.25602/gold.00040691",
+     "title": "Truthiness, and Mongrel: Edited",
+     "abstract_inverted_index": {
+      "Truthiness,": [
+       0
+      ],
+      "a": [
+       1,
+       12,
+       21,
+       26,
+       54,
+       91,
+       133,
+       155,
+       181,
+       193,
+       207,
+       212
+      ],
+      "concept": [
+       2
+      ],
+      "I": [
+       3,
+       46
+      ],
+      "present": [
+       4
+      ],
+      "and": [
+       5,
+       30,
+       69,
+       85,
+       102,
+       115,
+       121,
+       137,
+       152,
+       170,
+       176,
+       203
+      ],
+      "develop": [
+       6
+      ],
+      "in": [
+       7,
+       40,
+       49,
+       60,
+       76,
+       113
+      ],
+      "this": [
+       8
+      ],
+      "thesis,": [
+       9
+      ],
+      "is": [
+       10,
+       44,
+       106,
+       142,
+       154
+      ],
+      "itself": [
+       11
+      ],
+      "hybrid.": [
+       13
+      ],
+      "It": [
+       14,
+       43,
+       179
+      ],
+      "emerges": [
+       15
+      ],
+      "from": [
+       16,
+       195
+      ],
+      "my": [
+       17,
+       50
+      ],
+      "creative": [
+       18,
+       41,
+       103,
+       140,
+       151,
+       197
+      ],
+      "process": [
+       19
+      ],
+      "as": [
+       20,
+       81,
+       96,
+       132,
+       160,
+       211
+      ],
+      "poet-academic,": [
+       22
+      ],
+      "while": [
+       23
+      ],
+      "also": [
+       24,
+       53
+      ],
+      "offering": [
+       25,
+       90
+      ],
+      "discursive,": [
+       27
+      ],
+      "inherently": [
+       28
+      ],
+      "queer,": [
+       29,
+       168
+      ],
+      "necessarily": [
+       31
+      ],
+      "contingent": [
+       32
+      ],
+      "approach": [
+       33,
+       93,
+       99,
+       162
+      ],
+      "to": [
+       34,
+       57,
+       94,
+       100,
+       187
+      ],
+      "how": [
+       35,
+       45
+      ],
+      "meaning": [
+       36,
+       48,
+       59
+      ],
+      "can": [
+       37,
+       216
+      ],
+      "be": [
+       38
+      ],
+      "read": [
+       39
+      ],
+      "work.": [
+       42
+      ],
+      "pursue": [
+       47
+      ],
+      "writing,": [
+       51
+      ],
+      "but": [
+       52,
+       199
+      ],
+      "valid": [
+       55
+      ],
+      "way": [
+       56
+      ],
+      "consider": [
+       58
+      ],
+      "others'": [
+       61
+      ],
+      "work": [
+       62,
+       141,
+       191
+      ],
+      "through": [
+       63
+      ],
+      "the": [
+       64,
+       125,
+       128,
+       148,
+       165,
+       189,
+       201,
+       220
+      ],
+      "influence": [
+       65,
+       86
+      ],
+      "of": [
+       66,
+       111,
+       130,
+       167,
+       192,
+       205,
+       222
+      ],
+      "discourse,": [
+       67
+      ],
+      "perspective,": [
+       68
+      ],
+      "context.": [
+       70
+      ],
+      "The": [
+       71,
+       144
+      ],
+      "introductory": [
+       72
+      ],
+      "chapter": [
+       73
+      ],
+      "positions": [
+       74
+      ],
+      "truthiness": [
+       75,
+       95,
+       112,
+       131,
+       159
+      ],
+      "parallel": [
+       77
+      ],
+      "with": [
+       78
+      ],
+      "Mongrel:": [
+       79
+      ],
+      "Edited,": [
+       80
+      ],
+      "both": [
+       82,
+       97
+      ],
+      "influenced": [
+       83
+      ],
+      "by": [
+       84,
+       108,
+       118
+      ],
+      "on": [
+       87
+      ],
+      "each": [
+       88
+      ],
+      "other,": [
+       89
+      ],
+      "non-prescriptive": [
+       92
+      ],
+      "an": [
+       98,
+       109,
+       161
+      ],
+      "criticism": [
+       101
+      ],
+      "praxis.": [
+       104
+      ],
+      "This": [
+       105
+      ],
+      "followed": [
+       107
+      ],
+      "exploration": [
+       110
+      ],
+      "collections": [
+       114
+      ],
+      "individual": [
+       116
+      ],
+      "poems": [
+       117
+      ],
+      "Anne": [
+       119
+      ],
+      "Carson": [
+       120
+      ],
+      "TC": [
+       122
+      ],
+      "Tolbert.": [
+       123
+      ],
+      "In": [
+       124
+      ],
+      "final": [
+       126
+      ],
+      "chapter,": [
+       127
+      ],
+      "notion": [
+       129
+      ],
+      "method": [
+       134
+      ],
+      "for": [
+       135
+      ],
+      "evaluating": [
+       136
+      ],
+      "assessing": [
+       138
+      ],
+      "personal": [
+       139,
+       177
+      ],
+      "interrogated.": [
+       143
+      ],
+      "thesis": [
+       145
+      ],
+      "concludes": [
+       146
+      ],
+      "that": [
+       147,
+       163,
+       173,
+       184,
+       215
+      ],
+      "distinction": [
+       149
+      ],
+      "between": [
+       150
+      ],
+      "critical": [
+       153,
+       190
+      ],
+      "false": [
+       156
+      ],
+      "binary,": [
+       157
+      ],
+      "positioning": [
+       158
+      ],
+      "explores": [
+       164
+      ],
+      "potential": [
+       166
+      ],
+      "non-hierarchical,": [
+       169
+      ],
+      "mongrel": [
+       171
+      ],
+      "approaches": [
+       172
+      ],
+      "celebrate": [
+       174
+      ],
+      "subjectivity": [
+       175
+      ],
+      "engagement.": [
+       178
+      ],
+      "offers": [
+       180
+      ],
+      "hybrid": [
+       182
+      ],
+      "discourse": [
+       183
+      ],
+      "doesn’t": [
+       185
+      ],
+      "seek": [
+       186
+      ],
+      "separate": [
+       188
+      ],
+      "writer": [
+       194
+      ],
+      "their": [
+       196
+      ],
+      "output,": [
+       198
+      ],
+      "considers": [
+       200
+      ],
+      "merits": [
+       202
+      ],
+      "limitations": [
+       204
+      ],
+      "seeing": [
+       206
+      ],
+      "Creative": [
+       208
+      ],
+      "Writing": [
+       209
+      ],
+      "dissertation": [
+       210
+      ],
+      "holistic": [
+       213
+      ],
+      "effort": [
+       214
+      ],
+      "deliver": [
+       217
+      ],
+      "more": [
+       218
+      ],
+      "than": [
+       219
+      ],
+      "sum": [
+       221
+      ],
+      "its": [
+       223
+      ],
+      "parts.": [
+       224
+      ]
+     },
+     "publication_date": "2026-07-10",
+     "type": "dissertation",
+     "primary_location": {
+      "source": {
+       "display_name": "Goldsmiths (University of London)"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.17639/12623",
+     "title": "The influence of the Benedictine Reform in the Exeter Book riddles",
+     "abstract_inverted_index": {
+      "The": [
+       0,
+       34
+      ],
+      "Old": [
+       1
+      ],
+      "English": [
+       2
+      ],
+      "riddles": [
+       3,
+       78,
+       101
+      ],
+      "of": [
+       4,
+       14,
+       25,
+       68,
+       91,
+       109
+      ],
+      "the": [
+       5,
+       26,
+       54,
+       66,
+       77,
+       100,
+       107
+      ],
+      "Exeter": [
+       6
+      ],
+      "Book": [
+       7
+      ],
+      "have": [
+       8,
+       73
+      ],
+      "been": [
+       9
+      ],
+      "approached": [
+       10
+      ],
+      "in": [
+       11,
+       29,
+       61,
+       79
+      ],
+      "a": [
+       12,
+       23,
+       38,
+       110
+      ],
+      "variety": [
+       13
+      ],
+      "different": [
+       15
+      ],
+      "ways.": [
+       16
+      ],
+      "This": [
+       17
+      ],
+      "thesis": [
+       18
+      ],
+      "will": [
+       19,
+       96
+      ],
+      "see": [
+       20
+      ],
+      "them": [
+       21
+      ],
+      "as": [
+       22
+      ],
+      "product": [
+       24
+      ],
+      "tenth-century": [
+       27,
+       87,
+       111
+      ],
+      "reform": [
+       28
+      ],
+      "which": [
+       30,
+       50,
+       64
+      ],
+      "they": [
+       31
+      ],
+      "were": [
+       32
+      ],
+      "compiled.": [
+       33
+      ],
+      "Benedictine": [
+       35
+      ],
+      "Reform": [
+       36
+      ],
+      "was": [
+       37
+      ],
+      "collaboration": [
+       39
+      ],
+      "between": [
+       40
+      ],
+      "King": [
+       41
+      ],
+      "Edgar": [
+       42
+      ],
+      "and": [
+       43,
+       48,
+       58,
+       94
+      ],
+      "senior": [
+       44
+      ],
+      "bishops": [
+       45
+      ],
+      "Æthelwold,": [
+       46
+      ],
+      "Dunstan": [
+       47
+      ],
+      "Oswald": [
+       49
+      ],
+      "sought": [
+       51
+      ],
+      "to": [
+       52,
+       75,
+       105
+      ],
+      "standardise": [
+       53
+      ],
+      "liturgy,": [
+       55
+      ],
+      "improve": [
+       56
+      ],
+      "discipline,": [
+       57
+      ],
+      "increase": [
+       59
+      ],
+      "literacy": [
+       60,
+       95
+      ],
+      "monastic": [
+       62
+      ],
+      "institutions": [
+       63
+      ],
+      "followed": [
+       65
+      ],
+      "Rule": [
+       67
+      ],
+      "Saint": [
+       69
+      ],
+      "Benedict.": [
+       70
+      ],
+      "Few": [
+       71
+      ],
+      "studies": [
+       72
+      ],
+      "attempted": [
+       74
+      ],
+      "contextualise": [
+       76
+      ],
+      "this": [
+       80
+      ],
+      "way.": [
+       81
+      ],
+      "Through": [
+       82
+      ],
+      "comparative": [
+       83
+      ],
+      "study": [
+       84
+      ],
+      "with": [
+       85
+      ],
+      "wider": [
+       86
+      ],
+      "literature,": [
+       88
+      ],
+      "three": [
+       89
+      ],
+      "themes": [
+       90
+      ],
+      "cosmology,": [
+       92
+      ],
+      "birds": [
+       93
+      ],
+      "ascertain": [
+       97
+      ],
+      "how": [
+       98
+      ],
+      "far": [
+       99
+      ],
+      "can": [
+       102
+      ],
+      "be": [
+       103
+      ],
+      "said": [
+       104
+      ],
+      "reflect": [
+       106
+      ],
+      "interests": [
+       108
+      ],
+      "audience.": [
+       112
+      ]
+     },
+     "publication_date": "2026-07-31",
+     "type": "dissertation",
+     "primary_location": {
+      "source": {
+       "display_name": "Nottingham ePrints (University of Nottingham)"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.5281/zenodo.21461152",
+     "title": "English Translation of Three Books of Occult Philosophy",
+     "abstract_inverted_index": {
+      "English": [
+       0
+      ],
+      "translation": [
+       1
+      ],
+      "of": [
+       2
+      ],
+      "De": [
+       3,
+       19
+      ],
+      "Occulta": [
+       4,
+       20
+      ],
+      "Philosophia": [
+       5,
+       21
+      ],
+      "Libri": [
+       6,
+       22
+      ],
+      "Tres": [
+       7,
+       23
+      ],
+      "by": [
+       8,
+       46
+      ],
+      "Heinrich": [
+       9,
+       25
+      ],
+      "Cornelius": [
+       10,
+       26
+      ],
+      "Agrippa": [
+       11,
+       27
+      ],
+      "von": [
+       12,
+       28
+      ],
+      "Nettesheim": [
+       13,
+       29
+      ],
+      "(1533)": [
+       14
+      ],
+      ".": [
+       15
+      ],
+      "Original": [
+       16
+      ],
+      "work:": [
+       17
+      ],
+      "Title:": [
+       18
+      ],
+      "Author:": [
+       24
+      ],
+      "Language:": [
+       30
+      ],
+      "Latin": [
+       31
+      ],
+      "Published:": [
+       32
+      ],
+      "1533": [
+       33
+      ],
+      "Place:": [
+       34
+      ],
+      "Cologne": [
+       35
+      ],
+      "Publisher:": [
+       36
+      ],
+      "Johann": [
+       37
+      ],
+      "Soter": [
+       38
+      ],
+      "USTC:": [
+       39
+      ],
+      "661981": [
+       40
+      ],
+      "Translation:": [
+       41
+      ],
+      "370": [
+       42
+      ],
+      "pages": [
+       43
+      ],
+      "translated.": [
+       44
+      ],
+      "Generated": [
+       45
+      ],
+      "Source": [
+       47
+      ],
+      "Library.": [
+       48
+      ],
+      "Content": [
+       49
+      ],
+      "hash:": [
+       50
+      ],
+      "93dedad5d364053ffa96edee6320d21046c9cb859aba3e789cb8404bd9fdd18c": [
+       51
+      ]
+     },
+     "publication_date": "2026-07-20",
+     "type": "book",
+     "primary_location": {
+      "source": {
+       "display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+      }
+     }
+    }
+   ]
+  },
+  "crossref 10.1242/jeb.253062": {
+   "message": {
+    "abstract": null
+   }
+  },
+  "europepmc 10.1242/jeb.253062": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.1242/jeb.253062": {
+   "abstract": null
+  }
+ }
+}

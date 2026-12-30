@@ -1,0 +1,532 @@
+{
+ "captured_at": "2026-12-30T20:09:38+00:00",
+ "item": {
+  "id": "science_news:27b84570d0a6e93f",
+  "source_id": "science_news",
+  "title": "NSF initiative seeks tech fixes for Colorado River water crisis",
+  "link": "https://www.science.org/content/article/nsf-looks-technology-fixes-ease-water-crisis-along-colorado-river",
+  "summary": "$100 million program to ensure water for industry overlooks shortage’s root causes, critics say",
+  "doi": "10.1126/science.z3nt95v",
+  "author": "Jeffrey Mervis",
+  "published_at": "2026-09-04T09:00:00+00:00",
+  "fetched_at": "2026-09-06T11:34:12+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.z3nt95v",
+  "title": "NSF initiative seeks tech fixes for Colorado River water crisis",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-09-04",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "NSF launched an initiative seeking technology fixes for the Colorado River water crisis",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "The program is worth $100 million",
+   "type": "quantity",
+   "numbers": [
+    "100"
+   ]
+  },
+  {
+   "text": "The program is intended to ensure water for industry",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "Critics say the program overlooks the root causes of the water shortage",
+   "type": "attribution",
+   "numbers": []
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": []
+  },
+  "crossref search": {
+   "message": {
+    "items": [
+     {
+      "DOI": "10.1126/science.z3nt95v",
+      "title": [
+       "NSF initiative seeks tech fixes for Colorado River water crisis"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         4
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1126/science.aem2419",
+      "title": [
+       "NSF looks for technology fixes to ease water crisis along Colorado River"
+      ],
+      "abstract": "<jats:p>$100 million program to ensure water for industry overlooks shortage’s root causes, critics say</jats:p>",
+      "container-title": [
+       "Science"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         10
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1515/9798855807448-008",
+      "title": [
+       "Chapter Five. Timescapes amid a Water Crisis: The Enduring Legacy of the Law of the River Within the Colorado River Basin"
+      ],
+      "container-title": [
+       "Undermining Risk and Technical Communication"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.66709/news-335064",
+      "title": [
+       "Kenya launches $160 million conservation initiative to support communities and biodiversity"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         6
+        ]
+       ]
+      },
+      "type": "posted-content",
+      "abstract": null
+     },
+     {
+      "DOI": "10.3389/fphar.2026.1981611",
+      "title": [
+       "Commentary: Drug shortage: causes, impact, and mitigation strategies"
+      ],
+      "container-title": [
+       "Frontiers in Pharmacology"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         24
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.14488/enegep2026_tn_wpg_443_2194_54020",
+      "title": [
+       "SKILLED LABOR SHORTAGE IN BRAZILIAN INDUSTRY: A SYSTEMIC ANALYSIS OF STRUCTURAL CAUSES"
+      ],
+      "container-title": [
+       "Anais do Encontro Nacional de Engenharia de Produção"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         1
+        ]
+       ]
+      },
+      "type": "proceedings-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.66709/news-329729",
+      "title": [
+       "Since US intervention, Venezuela’s illegal mining crisis has only worsened, critics say"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         15
+        ]
+       ]
+      },
+      "type": "posted-content",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1016/s0262-4079(26)01602-7",
+      "title": [
+       "Rocket shortage is creating a crisis"
+      ],
+      "container-title": [
+       "New Scientist"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.66709/news-332808",
+      "title": [
+       "Plastic industry bookkeeping plans hide chemical recycling harms, critics say"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         16
+        ]
+       ]
+      },
+      "type": "posted-content",
+      "abstract": null
+     },
+     {
+      "DOI": "10.64628/aai.tgjv3mppf",
+      "title": [
+       "Oil and gas industry expected surplus – but war brought shortage instead"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         29
+        ]
+       ]
+      },
+      "type": "posted-content",
+      "abstract": null
+     },
+     {
+      "DOI": "10.64628/aai.m4wqy6qgu",
+      "title": [
+       "Colorado is facing a housing shortage - building more duplexes and townhomes could be part of the solution"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         20
+        ]
+       ]
+      },
+      "type": "posted-content",
+      "abstract": null
+     },
+     {
+      "DOI": "10.4324/9781042017638-2",
+      "title": [
+       "The Gierek Question and the Causes of the 1980 Crisis"
+      ],
+      "container-title": [
+       "Polish Communism in Crisis"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         14
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.4160/cip.2026.11.017",
+      "title": [
+       "Dynamic Learning Plans: One Million Ha Vietnam"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11
+        ]
+       ]
+      },
+      "type": "report",
+      "abstract": null
+     },
+     {
+      "DOI": "10.4160/cip.2026.11.016",
+      "title": [
+       "Dynamic Learning Plans: One Million Ha Morocco"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11
+        ]
+       ]
+      },
+      "type": "report",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1136/bmj-2026-101179",
+      "title": [
+       "Africa has nearly a million unemployed health workers despite workforce crisis"
+      ],
+      "container-title": [
+       "BMJ"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         19
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1108/jsm-09-2025-0594",
+      "title": [
+       "Customer satisfaction in crisis: how novel solutions outperform familiar fixes"
+      ],
+      "abstract": "a a a a acting actionable advantage after aims analysis and and and and and and are as as as assimilation assimilation belief best. between challenging compare compared compensation conducted contexts. conventional customer customer customer customer customer customer demonstrates design Design/methodology/approach determine different differentiation diminishes distinct Distinct distinct distinct effect effect effects experimental factorial factors failure failure failure failures Findings firms for Four high. higher identical identical identical identical improves in including insights introduces investigation is like mediation mediator mediator; mixed moderating of of of on one online optimize or Originality/value outcome-related participation participation. product provides providing Purpose recovery recovery recovery recovery recovery recovery, same satisfaction satisfaction satisfaction, satisfaction, scenarios service service service service service severity severity significantly studies study study tangible that the the the the the the the This This to to to to types types, using various versus were when whether with yields",
+      "container-title": [
+       "Journal of Services Marketing"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         14
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.25078/ijoss.v4i2.7574",
+      "title": [
+       "Crisis Communication Management in Fuel Shortage Reporting in Bali: An Analysis of Digital Media Narratives",
+       "Crisis Communication Management In Fuel Shortage Reporting In Bali: An Analysis Of Digital Media Narratives"
+      ],
+      "abstract": "(SCCT) 2026 [insert a A accountability. actions, activities, actual adjusting alongside analysis analysis and and and and and and and and and and and and and and and approach, articles assurances at at Bali Bali Bali, Bali, between both by caused causes, central challenges communication communication Communication communication communicative comprising concern, consequences consistent, constructs content context-specific Coombs’ corrective coverage coverage: crisis crisis Crisis crisis define delayed descriptive DetikBali, diagnose discrepancy disrupted disruption disruption, distribution distribution distribution documents. effective elements: Employing encompass energy Entman’s escalation evaluation exact examine examines experiences finding findings five for four framework, framing framing from fuel fuel fuel fuel gap gas gas government highlighting highlights how importance in in in information information, information, initial institutional institutional instructing integrates is judgment, Kompas.com, localized long make management. media media media media model, moral N. narratives narratives national-level news number] Nusa October of of of of of of of of official outlets: Pertamina. phases policies. Post, problems problems, public public published qualitative qualitative queues queues rebuilding recommendation. recovery relevant reported represents reserves responses responses. reveal Robert SCCT shift shortage shortages Situational socioeconomic stations stations. strategies. study study sufficient supplies supplies The the the the The The the the the The the the the the the their Theory This This three Through timely, to to transparent, treatment Tribun uses",
+      "container-title": [
+       "Samā Jiva Jnānam (International Journal of Social Studies)"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         22
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.64628/aaj.3fhhjxwxn",
+      "title": [
+       "Food garden or swimming pool? South Africa’s water crisis isn’t just about a shortage. It’s about equality"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         30
+        ]
+       ]
+      },
+      "type": "posted-content",
+      "abstract": null
+     },
+     {
+      "DOI": "10.31679/adamakademi.1576460",
+      "title": [
+       "Skilled Manpower Shortage in Ethiopia's Interest-Free Banking: Causes, Impacts, and Solutions"
+      ],
+      "abstract": "a a AbstractThis actionable address affects alliances, also and and and and and and and and approach, are article as banking banking banking banks both but case causes, central certifications, changes. collecting combination concentrating consequences, data demands. development development. discusses drivers economic education, educational educational, efficiency Ethiopia's Ethiopia's experience, financial financial findings formal four from give growth. how identify improve in in in in Individuals industrial information institutional, intends interviews investigates is Islamic Islamic Islamic issues issues, key managers manpower market-related meet of of of officers on order organizational overall paper policy potential practical professional proposes qualitative reducing reforms, remedies. require resilience sector sector, sector. semi-structured senior shortage shortage shortage, shortage. show six skilled solutions stability stakeholders strengthened struggling study study study study succeed such sustainable takes targeted that the the the the the The The the the these these This this This through to to to to To to to ultimately underlying unit various want who with with workers workforce",
+      "container-title": [
+       "ADAM AKADEMİ Sosyal Bilimler Dergisi"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         7
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1163/15685152-bja10086",
+      "title": [
+       "Criticism, Crisis, and Krisis: Reading Questions for Critics of the Bible Today"
+      ],
+      "abstract": "(1) (2) (3) 1987 a a a about Abstract acknowledge address Address, After also and and and and and attributing Bible biblical brings but by by change change, commit connecting critics describe disillusionment Elisabeth emphasize epistemology ethics ethos. fields Fiorenza Fiorenza’s for Forty from hermeneutics.” I ideology ideology in in influence interdisciplinary mentioned must neoliberal neoliberal not number of of only philosophical pleasure pleasure; potential present Presidential prominent propose reading reading reading reality; recognize recommendation retreat SBL scholars scholarship’s Schüssler Schüssler see since social specifically studies studies: that that the the the the this to to to to today turn we with with years “literary",
+      "container-title": [
+       "Biblical Interpretation"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         28
+        ]
+       ]
+      },
+      "type": "journal-article"
+     }
+    ]
+   }
+  },
+  "openalex 10.1126/science.aem2419": {
+   "abstract_inverted_index": {
+    "$100": [
+     0
+    ],
+    "million": [
+     1
+    ],
+    "program": [
+     2
+    ],
+    "to": [
+     3
+    ],
+    "ensure": [
+     4
+    ],
+    "water": [
+     5
+    ],
+    "for": [
+     6
+    ],
+    "industry": [
+     7
+    ],
+    "overlooks": [
+     8
+    ],
+    "shortage's": [
+     9
+    ],
+    "root": [
+     10
+    ],
+    "causes,": [
+     11
+    ],
+    "critics": [
+     12
+    ],
+    "say.": [
+     13
+    ]
+   }
+  },
+  "europepmc 10.1126/science.aem2419": {
+   "resultList": {
+    "result": [
+     {
+      "doi": "10.1126/science.aem2419",
+      "abstractText": "$100 million program to ensure water for industry overlooks shortage's root causes, critics say."
+     }
+    ]
+   }
+  },
+  "semanticscholar 10.1126/science.aem2419": {
+   "abstract": "$100 million program to ensure water for industry overlooks shortage's root causes, critics say."
+  },
+  "openalex 10.64628/aaj.3fhhjxwxn": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.64628/aaj.3fhhjxwxn": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.64628/aaj.3fhhjxwxn": {},
+  "openalex 10.66709/news-329729": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.66709/news-329729": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.66709/news-329729": {},
+  "openalex 10.4324/9781042017638-2": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.4324/9781042017638-2": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.4324/9781042017638-2": {},
+  "openalex 10.1016/s0262-4079(26)01602-7": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1016/s0262-4079(26)01602-7": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.1016/s0262-4079(26)01602-7": {
+   "abstract": null
+  }
+ }
+}

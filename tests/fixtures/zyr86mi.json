@@ -1,0 +1,2155 @@
+{
+ "captured_at": "2026-12-30T20:02:57+00:00",
+ "item": {
+  "id": "science_news:1b1591b47d7159eb",
+  "source_id": "science_news",
+  "title": "EXCLUSIVE: Congo’s Ebola epidemic started at least 4 months before it was detected",
+  "link": "https://www.science.org/doi/10.1126/science.zyr86mi",
+  "summary": "",
+  "doi": "10.1126/science.zyr86mi",
+  "author": null,
+  "published_at": "2026-07-30T00:00:00+00:00",
+  "fetched_at": "2026-12-30T20:00:33+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.zyr86mi",
+  "title": "EXCLUSIVE: Congo’s Ebola epidemic started at least 4 months before it was detected",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-07-30",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "The Democratic Republic of Congo is experiencing an Ebola epidemic.",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "The Ebola epidemic in Congo started at least 4 months before it was detected.",
+   "type": "quantity",
+   "numbers": [
+    "4"
+   ]
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": [
+    {
+     "doi": "https://doi.org/10.1126/science.zyr86mi",
+     "title": "EXCLUSIVE: Congo’s Ebola epidemic started at least 4 months before it was detected",
+     "abstract_inverted_index": null,
+     "publication_date": "2026-07-30",
+     "type": "dataset",
+     "primary_location": {
+      "source": {
+       "display_name": "AAAS Articles DO Group"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.1111/exsy.70360",
+     "title": "From Past Outbreaks to Future Threats: Detecting Medical Conspiracy Theories With LLMs and Limited Labels",
+     "abstract_inverted_index": {
+      "Online": [
+       0
+      ],
+      "dissemination": [
+       1
+      ],
+      "of": [
+       2,
+       19,
+       37,
+       46,
+       72,
+       101,
+       122,
+       134,
+       170,
+       186,
+       232,
+       240,
+       247
+      ],
+      "conspiracy": [
+       3
+      ],
+      "theories": [
+       4
+      ],
+      "(CTs)": [
+       5
+      ],
+      "during": [
+       6
+      ],
+      "epidemics": [
+       7,
+       80,
+       115,
+       157
+      ],
+      "poses": [
+       8
+      ],
+      "significant": [
+       9
+      ],
+      "risks": [
+       10
+      ],
+      "to": [
+       11,
+       110,
+       116,
+       203,
+       236
+      ],
+      "public": [
+       12
+      ],
+      "health.": [
+       13
+      ],
+      "This": [
+       14
+      ],
+      "paper": [
+       15
+      ],
+      "addresses": [
+       16
+      ],
+      "the": [
+       17,
+       30,
+       35,
+       44,
+       82,
+       99,
+       108,
+       120,
+       132,
+       168,
+       204,
+       237,
+       244
+      ],
+      "problem": [
+       18
+      ],
+      "detecting": [
+       20
+      ],
+      "CTs": [
+       21
+      ],
+      "in": [
+       22
+      ],
+      "social": [
+       23,
+       74
+      ],
+      "media": [
+       24,
+       75
+      ],
+      "posts": [
+       25,
+       76
+      ],
+      "with": [
+       26,
+       167
+      ],
+      "an": [
+       27
+      ],
+      "emphasis": [
+       28
+      ],
+      "on": [
+       29,
+       104,
+       138,
+       197,
+       207
+      ],
+      "resource‐constrained": [
+       31
+      ],
+      "scenarios": [
+       32
+      ],
+      "characterized": [
+       33
+      ],
+      "by": [
+       34
+      ],
+      "scarcity": [
+       36
+      ],
+      "labelled": [
+       38
+      ],
+      "datasets": [
+       39,
+       199
+      ],
+      "and": [
+       40,
+       43,
+       88,
+       130,
+       161,
+       243
+      ],
+      "expert": [
+       41,
+       215
+      ],
+      "annotations,": [
+       42
+      ],
+      "lack": [
+       45
+      ],
+      "computational": [
+       47
+      ],
+      "budget": [
+       48
+      ],
+      "for": [
+       49,
+       61,
+       225
+      ],
+      "large‐scale": [
+       50
+      ],
+      "LLM": [
+       51,
+       174
+      ],
+      "inference.": [
+       52
+      ],
+      "To": [
+       53
+      ],
+      "address": [
+       54
+      ],
+      "these": [
+       55
+      ],
+      "challenges,": [
+       56
+      ],
+      "we": [
+       57,
+       191,
+       228
+      ],
+      "investigate": [
+       58
+      ],
+      "resource‐efficient": [
+       59
+      ],
+      "methods": [
+       60,
+       221
+      ],
+      "CT": [
+       62,
+       241
+      ],
+      "detection": [
+       63,
+       242
+      ],
+      "across": [
+       64,
+       151
+      ],
+      "multiple": [
+       65
+      ],
+      "epidemics.": [
+       66,
+       152
+      ],
+      "We": [
+       67,
+       90
+      ],
+      "construct": [
+       68
+      ],
+      "a": [
+       69,
+       211
+      ],
+      "novel": [
+       70
+      ],
+      "dataset": [
+       71
+      ],
+      "CT‐labelled": [
+       73
+      ],
+      "covering": [
+       77
+      ],
+      "four": [
+       78,
+       95
+      ],
+      "major": [
+       79
+      ],
+      "from": [
+       81,
+       113,
+       155
+      ],
+      "past": [
+       83,
+       114
+      ],
+      "decade:": [
+       84
+      ],
+      "Ebola,": [
+       85
+      ],
+      "Zika,": [
+       86
+      ],
+      "COVID‐19": [
+       87
+      ],
+      "Monkeypox.": [
+       89
+      ],
+      "conduct": [
+       91
+      ],
+      "extensive": [
+       92
+      ],
+      "experiments": [
+       93
+      ],
+      "addressing": [
+       94
+      ],
+      "research": [
+       96
+      ],
+      "questions:": [
+       97
+      ],
+      "(1)": [
+       98
+      ],
+      "performance": [
+       100,
+       150,
+       163,
+       180
+      ],
+      "BERT‐like": [
+       102,
+       136,
+       145,
+       188,
+       194
+      ],
+      "models": [
+       103,
+       137,
+       146,
+       195,
+       205
+      ],
+      "individual": [
+       105
+      ],
+      "epidemics,": [
+       106
+      ],
+      "(2)": [
+       107
+      ],
+      "ability": [
+       109
+      ],
+      "transfer": [
+       111
+      ],
+      "knowledge": [
+       112
+      ],
+      "new": [
+       117
+      ],
+      "ones,": [
+       118
+      ],
+      "(3)": [
+       119
+      ],
+      "efficacy": [
+       121
+      ],
+      "zero‐shot": [
+       123
+      ],
+      "classification": [
+       124
+      ],
+      "using": [
+       125
+      ],
+      "Large": [
+       126
+      ],
+      "Language": [
+       127
+      ],
+      "Models": [
+       128
+      ],
+      "(LLMs)": [
+       129
+      ],
+      "(4)": [
+       131
+      ],
+      "feasibility": [
+       133
+      ],
+      "training": [
+       135
+      ],
+      "LLM‐labelled": [
+       139,
+       198
+      ],
+      "datasets.": [
+       140,
+       172
+      ],
+      "Our": [
+       141
+      ],
+      "findings": [
+       142
+      ],
+      "indicate": [
+       143
+      ],
+      "that": [
+       144,
+       181,
+       185,
+       193
+      ],
+      "exhibit": [
+       147
+      ],
+      "highly": [
+       148
+      ],
+      "variable": [
+       149
+      ],
+      "Transfer": [
+       153
+      ],
+      "learning": [
+       154
+      ],
+      "prior": [
+       156,
+       171
+      ],
+      "can": [
+       158,
+       164,
+       222
+      ],
+      "be": [
+       159,
+       165,
+       223
+      ],
+      "effective": [
+       160
+      ],
+      "their": [
+       162
+      ],
+      "improved": [
+       166
+      ],
+      "number": [
+       169
+      ],
+      "Zero‐shot": [
+       173
+      ],
+      "classifiers,": [
+       175
+      ],
+      "including": [
+       176
+      ],
+      "ensemble": [
+       177
+      ],
+      "methods,": [
+       178
+      ],
+      "achieve": [
+       179,
+       200
+      ],
+      "matches": [
+       182
+      ],
+      "or": [
+       183
+      ],
+      "surpasses": [
+       184
+      ],
+      "fine‐tuned": [
+       187
+      ],
+      "models.": [
+       189,
+       249
+      ],
+      "Finally,": [
+       190
+      ],
+      "demonstrate": [
+       192
+      ],
+      "trained": [
+       196,
+       206
+      ],
+      "results": [
+       201
+      ],
+      "close": [
+       202
+      ],
+      "expert‐annotated": [
+       208
+      ],
+      "data,": [
+       209
+      ],
+      "offering": [
+       210
+      ],
+      "practical": [
+       212
+      ],
+      "alternative": [
+       213
+      ],
+      "when": [
+       214
+      ],
+      "labelling": [
+       216
+      ],
+      "is": [
+       217
+      ],
+      "infeasible.": [
+       218
+      ],
+      "While": [
+       219
+      ],
+      "automated": [
+       220
+      ],
+      "useful": [
+       224
+      ],
+      "data": [
+       226
+      ],
+      "analysis,": [
+       227
+      ],
+      "caution": [
+       229
+      ],
+      "against": [
+       230
+      ],
+      "automatization": [
+       231
+      ],
+      "content": [
+       233
+      ],
+      "filtering": [
+       234
+      ],
+      "due": [
+       235
+      ],
+      "inherent": [
+       238
+      ],
+      "difficulty": [
+       239
+      ],
+      "potential": [
+       245
+      ],
+      "biases": [
+       246
+      ],
+      "language": [
+       248
+      ]
+     },
+     "publication_date": "2026-07-17",
+     "type": "article",
+     "primary_location": {
+      "source": {
+       "display_name": "Expert Systems"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.3390/v18070775",
+     "title": "Bundibugyo Virus Disease: Diagnostics and Medical Countermeasures for a Neglected Ebolavirus",
+     "abstract_inverted_index": {
+      "Bundibugyo": [
+       0,
+       5,
+       59,
+       103,
+       150,
+       171,
+       194
+      ],
+      "virus": [
+       1,
+       6,
+       151,
+       168,
+       172,
+       195
+      ],
+      "disease,": [
+       2
+      ],
+      "caused": [
+       3
+      ],
+      "by": [
+       4
+      ],
+      "(Orthoebolavirus": [
+       7
+      ],
+      "bundibugyoense),": [
+       8
+      ],
+      "is": [
+       9,
+       97
+      ],
+      "a": [
+       10,
+       55
+      ],
+      "severe": [
+       11
+      ],
+      "human": [
+       12
+      ],
+      "Ebola": [
+       13,
+       88,
+       157
+      ],
+      "disease": [
+       14
+      ],
+      "with": [
+       15
+      ],
+      "substantial": [
+       16
+      ],
+      "mortality,": [
+       17
+      ],
+      "unresolved": [
+       18
+      ],
+      "reservoir": [
+       19
+      ],
+      "ecology,": [
+       20
+      ],
+      "limited": [
+       21
+      ],
+      "diagnostic": [
+       22,
+       134
+      ],
+      "implementation,": [
+       23
+      ],
+      "and": [
+       24,
+       49,
+       62,
+       72,
+       81,
+       94,
+       141,
+       145,
+       183,
+       188
+      ],
+      "no": [
+       25
+      ],
+      "licensed": [
+       26
+      ],
+      "vaccines": [
+       27,
+       169
+      ],
+      "or": [
+       28,
+       109
+      ],
+      "therapeutics": [
+       29
+      ],
+      "specifically": [
+       30
+      ],
+      "approved": [
+       31
+      ],
+      "for": [
+       32,
+       54,
+       120
+      ],
+      "this": [
+       33
+      ],
+      "Orthoebolavirus": [
+       34
+      ],
+      "species.": [
+       35
+      ],
+      "The": [
+       36,
+       113
+      ],
+      "May": [
+       37
+      ],
+      "2026": [
+       38,
+       128
+      ],
+      "public": [
+       39
+      ],
+      "health": [
+       40
+      ],
+      "emergency": [
+       41
+      ],
+      "in": [
+       42
+      ],
+      "the": [
+       43,
+       47,
+       52,
+       68,
+       87,
+       127,
+       131,
+       175
+      ],
+      "Democratic": [
+       44
+      ],
+      "Republic": [
+       45
+      ],
+      "of": [
+       46,
+       58,
+       133,
+       192
+      ],
+      "Congo": [
+       48
+      ],
+      "Uganda": [
+       50
+      ],
+      "renewed": [
+       51
+      ],
+      "need": [
+       53
+      ],
+      "focused": [
+       56
+      ],
+      "synthesis": [
+       57
+      ],
+      "virus-specific": [
+       60,
+       104
+      ],
+      "diagnostics": [
+       61
+      ],
+      "medical": [
+       63
+      ],
+      "countermeasures.": [
+       64
+      ],
+      "This": [
+       65
+      ],
+      "review": [
+       66
+      ],
+      "synthesizes": [
+       67
+      ],
+      "peer-reviewed": [
+       69
+      ],
+      "literature,": [
+       70
+      ],
+      "preprints,": [
+       71
+      ],
+      "official": [
+       73
+      ],
+      "public-health": [
+       74
+      ],
+      "documents": [
+       75
+      ],
+      "on": [
+       76
+      ],
+      "diagnostics,": [
+       77
+      ],
+      "antivirals,": [
+       78
+      ],
+      "therapeutics,": [
+       79
+      ],
+      "vaccines,": [
+       80
+      ],
+      "post-exposure": [
+       82
+      ],
+      "prophylaxis.": [
+       83
+      ],
+      "Comparative": [
+       84
+      ],
+      "evidence": [
+       85,
+       161,
+       185
+      ],
+      "from": [
+       86,
+       197
+      ],
+      "virus,": [
+       89,
+       91,
+       93
+      ],
+      "Sudan": [
+       90
+      ],
+      "Marburg": [
+       92
+      ],
+      "pan-filovirus": [
+       95
+      ],
+      "platforms": [
+       96
+      ],
+      "included": [
+       98
+      ],
+      "only": [
+       99
+      ],
+      "where": [
+       100
+      ],
+      "it": [
+       101
+      ],
+      "clarifies": [
+       102
+      ],
+      "evidence,": [
+       105
+      ],
+      "exposes": [
+       106
+      ],
+      "unsupported": [
+       107
+      ],
+      "extrapolation,": [
+       108
+      ],
+      "defines": [
+       110
+      ],
+      "preparedness": [
+       111
+      ],
+      "gaps.": [
+       112
+      ],
+      "2007-2008": [
+       114
+      ],
+      "outbreak": [
+       115,
+       129
+      ],
+      "showed": [
+       116
+      ],
+      "that": [
+       117,
+       149
+      ],
+      "assays": [
+       118
+      ],
+      "optimized": [
+       119
+      ],
+      "known": [
+       121
+      ],
+      "filoviruses": [
+       122
+      ],
+      "can": [
+       123
+      ],
+      "miss": [
+       124
+      ],
+      "divergent": [
+       125
+      ],
+      "ebolaviruses;": [
+       126
+      ],
+      "underscored": [
+       130
+      ],
+      "importance": [
+       132
+      ],
+      "breadth,": [
+       135
+      ],
+      "sequencing-based": [
+       136
+      ],
+      "confirmation,": [
+       137
+      ],
+      "decentralized": [
+       138
+      ],
+      "laboratory": [
+       139
+      ],
+      "capacity,": [
+       140
+      ],
+      "regional": [
+       142
+      ],
+      "coordination.": [
+       143
+      ],
+      "Clinical": [
+       144
+      ],
+      "immunological": [
+       146
+      ],
+      "data": [
+       147,
+       196
+      ],
+      "indicate": [
+       148
+      ],
+      "cannot": [
+       152
+      ],
+      "be": [
+       153
+      ],
+      "reduced": [
+       154
+      ],
+      "to": [
+       155
+      ],
+      "an": [
+       156
+      ],
+      "virus-like": [
+       158
+      ],
+      "model.": [
+       159
+      ],
+      "Countermeasure": [
+       160
+      ],
+      "remains": [
+       162
+      ],
+      "largely": [
+       163
+      ],
+      "preclinical:": [
+       164
+      ],
+      "recombinant": [
+       165
+      ],
+      "vesicular": [
+       166
+      ],
+      "stomatitis": [
+       167
+      ],
+      "expressing": [
+       170
+      ],
+      "glycoprotein": [
+       173
+      ],
+      "provide": [
+       174
+      ],
+      "strongest": [
+       176
+      ],
+      "direct": [
+       177,
+       193
+      ],
+      "animal": [
+       178
+      ],
+      "protection": [
+       179
+      ],
+      "data,": [
+       180
+      ],
+      "whereas": [
+       181
+      ],
+      "antiviral": [
+       182
+      ],
+      "antibody-based": [
+       184
+      ],
+      "varies": [
+       186
+      ],
+      "widely": [
+       187
+      ],
+      "requires": [
+       189
+      ],
+      "careful": [
+       190
+      ],
+      "separation": [
+       191
+      ],
+      "platform-based": [
+       198
+      ],
+      "extrapolation.": [
+       199
+      ]
+     },
+     "publication_date": "2026-07-15",
+     "type": "review",
+     "primary_location": {
+      "source": {
+       "display_name": "Viruses"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.64898/2026.08.02.26359503",
+     "title": "ONE CHAIN, REPEATED SPILLOVER, OR AN UNRELATED EARLY SIGNAL?",
+     "abstract_inverted_index": {
+      "Background": [
+       0
+      ],
+      "A": [
+       1,
+       104
+      ],
+      "retrospective": [
+       2,
+       96,
+       154
+      ],
+      "field": [
+       3
+      ],
+      "investigation": [
+       4
+      ],
+      "described": [
+       5
+      ],
+      "substantial": [
+       6,
+       51,
+       386
+      ],
+      "illness": [
+       7
+      ],
+      "and": [
+       8,
+       11,
+       50,
+       98,
+       121,
+       149,
+       178,
+       183,
+       196,
+       210,
+       214,
+       224,
+       262,
+       288,
+       371,
+       396,
+       398,
+       407,
+       414
+      ],
+      "mortality": [
+       9,
+       155
+      ],
+      "in": [
+       10,
+       27,
+       146,
+       274,
+       333
+      ],
+      "around": [
+       12
+      ],
+      "Mongbwalu": [
+       13,
+       59,
+       323
+      ],
+      "from": [
+       14,
+       143,
+       338,
+       349
+      ],
+      "January": [
+       15
+      ],
+      "2026,": [
+       16
+      ],
+      "several": [
+       17
+      ],
+      "months": [
+       18
+      ],
+      "before": [
+       19
+      ],
+      "Bundibugyo": [
+       20
+      ],
+      "virus": [
+       21,
+       145
+      ],
+      "disease": [
+       22
+      ],
+      "(BVD)": [
+       23
+      ],
+      "was": [
+       24,
+       61,
+       243,
+       271,
+       325
+      ],
+      "formally": [
+       25
+      ],
+      "recognised": [
+       26
+      ],
+      "May.": [
+       28
+      ],
+      "Historical": [
+       29
+      ],
+      "BDBV": [
+       30,
+       264,
+       377
+      ],
+      "evidence": [
+       31,
+       241,
+       308
+      ],
+      "includes": [
+       32
+      ],
+      "a": [
+       33,
+       68,
+       79,
+       90,
+       99,
+       231,
+       235,
+       310,
+       318,
+       339,
+       385
+      ],
+      "genomic": [
+       34,
+       101
+      ],
+      "reconstruction": [
+       35
+      ],
+      "compatible": [
+       36,
+       63
+      ],
+      "with": [
+       37,
+       64,
+       86,
+       281
+      ],
+      "multiple": [
+       38
+      ],
+      "spillovers,": [
+       39
+      ],
+      "while": [
+       40,
+       375
+      ],
+      "other": [
+       41
+      ],
+      "orthoebolavirus": [
+       42
+      ],
+      "outbreaks": [
+       43
+      ],
+      "have": [
+       44
+      ],
+      "involved": [
+       45
+      ],
+      "survivor-associated": [
+       46
+      ],
+      "resurgence,": [
+       47
+      ],
+      "concurrent": [
+       48
+      ],
+      "lineages": [
+       49
+      ],
+      "syndromic": [
+       52
+      ],
+      "misclassification.": [
+       53
+      ],
+      "We": [
+       54,
+       77
+      ],
+      "evaluated": [
+       55
+      ],
+      "whether": [
+       56
+      ],
+      "the": [
+       57,
+       200,
+       221,
+       254,
+       268,
+       301,
+       306,
+       321,
+       329,
+       356,
+       364,
+       380,
+       389,
+       418
+      ],
+      "early": [
+       58,
+       366,
+       390
+      ],
+      "signal": [
+       60,
+       324
+      ],
+      "most": [
+       62,
+       335
+      ],
+      "continuous": [
+       65,
+       127
+      ],
+      "acute": [
+       66,
+       128,
+       352
+      ],
+      "transmission,": [
+       67
+      ],
+      "later": [
+       69,
+       311,
+       340
+      ],
+      "introduction,": [
+       70
+      ],
+      "survivor-mediated": [
+       71,
+       140
+      ],
+      "reseeding,": [
+       72
+      ],
+      "or": [
+       73,
+       134,
+       151,
+       343
+      ],
+      "mixed/non-ancestral": [
+       74
+      ],
+      "mortality.": [
+       75
+      ],
+      "Methods": [
+       76
+      ],
+      "combined": [
+       78
+      ],
+      "structured": [
+       80,
+       365
+      ],
+      "rapid": [
+       81,
+       302,
+       372
+      ],
+      "review": [
+       82
+      ],
+      "of": [
+       83,
+       93,
+       160,
+       276
+      ],
+      "35": [
+       84
+      ],
+      "sources": [
+       85
+      ],
+      "official": [
+       87
+      ],
+      "confirmed": [
+       88,
+       293,
+       395
+      ],
+      "surveillance,": [
+       89
+      ],
+      "published": [
+       91
+      ],
+      "report": [
+       92
+      ],
+      "an": [
+       94
+      ],
+      "unpublished": [
+       95
+      ],
+      "investigation,": [
+       97
+      ],
+      "soft": [
+       100
+      ],
+      "timing": [
+       102
+      ],
+      "constraint.": [
+       103
+      ],
+      "resample-move": [
+       105
+      ],
+      "approximate": [
+       106,
+       240
+      ],
+      "Bayesian": [
+       107
+      ],
+      "computation": [
+       108
+      ],
+      "sequential": [
+       109
+      ],
+      "Monte": [
+       110
+      ],
+      "Carlo": [
+       111
+      ],
+      "model": [
+       112
+      ],
+      "simulated": [
+       113
+      ],
+      "20": [
+       114
+      ],
+      "weekly": [
+       115
+      ],
+      "periods": [
+       116
+      ],
+      "across": [
+       117,
+       226
+      ],
+      "Mongbwalu,": [
+       118
+      ],
+      "Bunia,": [
+       119
+      ],
+      "Rwampara": [
+       120
+      ],
+      "Nizi.": [
+       122
+      ],
+      "Four": [
+       123
+      ],
+      "hypotheses": [
+       124
+      ],
+      "were": [
+       125,
+       163,
+       392
+      ],
+      "compared:": [
+       126
+      ],
+      "transmission": [
+       129,
+       142
+      ],
+      "(H1),": [
+       130
+      ],
+      "repeated": [
+       131
+      ],
+      "zoonotic": [
+       132
+      ],
+      "introduction": [
+       133,
+       342
+      ],
+      "temporarily": [
+       135
+      ],
+      "elevated": [
+       136
+      ],
+      "shared": [
+       137
+      ],
+      "exposure": [
+       138,
+       346
+      ],
+      "(H2),": [
+       139
+      ],
+      "sexual": [
+       141
+      ],
+      "persistent": [
+       144
+      ],
+      "semen": [
+       147
+      ],
+      "(H3),": [
+       148
+      ],
+      "mixed": [
+       150
+      ],
+      "substantially": [
+       152
+      ],
+      "non-ancestral": [
+       153
+      ],
+      "(H4).": [
+       156
+      ],
+      "Three": [
+       157
+      ],
+      "independent": [
+       158
+      ],
+      "chains": [
+       159
+      ],
+      "450": [
+       161
+      ],
+      "particles": [
+       162
+      ],
+      "run": [
+       164
+      ],
+      "for": [
+       165,
+       218,
+       234,
+       246,
+       283,
+       286,
+       290,
+       309
+      ],
+      "each": [
+       166
+      ],
+      "hypothesis": [
+       167
+      ],
+      "over": [
+       168,
+       248
+      ],
+      "seven": [
+       169
+      ],
+      "decreasing": [
+       170
+      ],
+      "tolerances.": [
+       171
+      ],
+      "Model": [
+       172
+      ],
+      "recovery,": [
+       173
+      ],
+      "prior": [
+       174,
+       223,
+       228,
+       424
+      ],
+      "sensitivity,": [
+       175
+      ],
+      "posterior-predictive": [
+       176
+      ],
+      "checks": [
+       177
+      ],
+      "leave-one-component-out": [
+       179
+      ],
+      "analyses": [
+       180
+      ],
+      "assessed": [
+       181
+      ],
+      "identifiability": [
+       182
+      ],
+      "robustness.": [
+       184
+      ],
+      "Results": [
+       185
+      ],
+      "Under": [
+       186,
+       199
+      ],
+      "equal": [
+       187
+      ],
+      "priors,": [
+       188
+      ],
+      "H4": [
+       189,
+       206,
+       215,
+       247,
+       383,
+       399
+      ],
+      "received": [
+       190,
+       204
+      ],
+      "36.2%,": [
+       191
+      ],
+      "H2": [
+       192,
+       203,
+       213,
+       354,
+       397
+      ],
+      "32.6%,": [
+       193
+      ],
+      "H3": [
+       194,
+       211,
+       287,
+       404
+      ],
+      "21.6%": [
+       195
+      ],
+      "H1": [
+       197,
+       208,
+       270,
+       415
+      ],
+      "9.6%.": [
+       198
+      ],
+      "literature-neutral": [
+       201
+      ],
+      "prior,": [
+       202
+      ],
+      "50.0%,": [
+       205
+      ],
+      "34.7%,": [
+       207
+      ],
+      "11.1%": [
+       209
+      ],
+      "4.2%.": [
+       212
+      ],
+      "jointly": [
+       216
+      ],
+      "accounted": [
+       217
+      ],
+      "84.8%": [
+       219
+      ],
+      "under": [
+       220,
+       253,
+       421
+      ],
+      "main": [
+       222,
+       255
+      ],
+      "68.7%-89.3%": [
+       225
+      ],
+      "all": [
+       227
+      ],
+      "families,": [
+       229
+      ],
+      "demonstrating": [
+       230
+      ],
+      "robust": [
+       232
+      ],
+      "preference": [
+       233
+      ],
+      "discontinuous": [
+       236,
+       319
+      ],
+      "origin": [
+       237
+      ],
+      "history.": [
+       238
+      ],
+      "The": [
+       239,
+       315
+      ],
+      "ratio": [
+       242
+      ],
+      "only": [
+       244,
+       401
+      ],
+      "1.11:1": [
+       245
+      ],
+      "H2,": [
+       249,
+       284
+      ],
+      "so": [
+       250
+      ],
+      "H2’s": [
+       251,
+       297
+      ],
+      "lead": [
+       252
+      ],
+      "analysis": [
+       256
+      ],
+      "reflected": [
+       257
+      ],
+      "both": [
+       258
+      ],
+      "close": [
+       259
+      ],
+      "empirical": [
+       260
+      ],
+      "fit": [
+       261
+      ],
+      "direct": [
+       263,
+       376
+      ],
+      "precedent": [
+       265,
+       378
+      ],
+      "incorporated": [
+       266
+      ],
+      "into": [
+       267
+      ],
+      "prior.": [
+       269
+      ],
+      "correctly": [
+       272
+      ],
+      "recovered": [
+       273
+      ],
+      "92%": [
+       275
+      ],
+      "equal-prior": [
+       277
+      ],
+      "synthetic": [
+       278
+      ],
+      "datasets,": [
+       279
+      ],
+      "compared": [
+       280
+      ],
+      "52%": [
+       282
+      ],
+      "42%": [
+       285
+      ],
+      "24%": [
+       289
+      ],
+      "H4.": [
+       291
+      ],
+      "Removing": [
+       292
+      ],
+      "May": [
+       294,
+       303,
+       334,
+       373
+      ],
+      "counts": [
+       295
+      ],
+      "eliminated": [
+       296
+      ],
+      "clear": [
+       298
+      ],
+      "advantage,": [
+       299
+      ],
+      "identifying": [
+       300
+      ],
+      "expansion": [
+       304
+      ],
+      "as": [
+       305
+      ],
+      "principal": [
+       307
+      ],
+      "successful": [
+       312,
+       341
+      ],
+      "seed.": [
+       313
+      ],
+      "Interpretation:": [
+       314
+      ],
+      "findings": [
+       316
+      ],
+      "favour": [
+       317
+      ],
+      "origin:": [
+       320
+      ],
+      "January/February": [
+       322
+      ],
+      "epidemiologically": [
+       326
+      ],
+      "meaningful,": [
+       327
+      ],
+      "but": [
+       328,
+       410
+      ],
+      "lineage": [
+       330
+      ],
+      "that": [
+       331
+      ],
+      "expanded": [
+       332
+      ],
+      "probably": [
+       336
+      ],
+      "arose": [
+       337
+      ],
+      "renewed": [
+       344
+      ],
+      "primary": [
+       345
+      ],
+      "rather": [
+       347
+      ],
+      "than": [
+       348
+      ],
+      "one": [
+       350
+      ],
+      "uninterrupted": [
+       351
+      ],
+      "chain.": [
+       353
+      ],
+      "is": [
+       355,
+       405,
+       416
+      ],
+      "preferred": [
+       357
+      ],
+      "literature-informed": [
+       358
+      ],
+      "explanation": [
+       359,
+       420
+      ],
+      "because": [
+       360,
+       388
+      ],
+      "it": [
+       361
+      ],
+      "best": [
+       362
+      ],
+      "reconciles": [
+       363
+      ],
+      "signal,": [
+       367
+      ],
+      "March-centred": [
+       368
+      ],
+      "sampled": [
+       369
+      ],
+      "ancestry": [
+       370
+      ],
+      "growth,": [
+       374
+      ],
+      "makes": [
+       379
+      ],
+      "mechanism": [
+       381
+      ],
+      "credible.": [
+       382
+      ],
+      "remains": [
+       384
+      ],
+      "alternative": [
+       387
+      ],
+      "events": [
+       391
+      ],
+      "not": [
+       393,
+       417
+      ],
+      "laboratory": [
+       394
+      ],
+      "are": [
+       400
+      ],
+      "partly": [
+       402
+      ],
+      "identifiable.": [
+       403
+      ],
+      "temporally": [
+       406
+      ],
+      "biologically": [
+       408
+      ],
+      "possible": [
+       409
+      ],
+      "lacks": [
+       411
+      ],
+      "survivor-specific": [
+       412
+      ],
+      "evidence,": [
+       413
+      ],
+      "leading": [
+       419
+      ],
+      "any": [
+       422
+      ],
+      "tested": [
+       423
+      ],
+      "family.": [
+       425
+      ]
+     },
+     "publication_date": "2026-08-03",
+     "type": "preprint",
+     "primary_location": {
+      "source": {
+       "display_name": "medRxiv"
+      }
+     }
+    }
+   ]
+  }
+ }
+}

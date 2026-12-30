@@ -1,0 +1,510 @@
+{
+ "captured_at": "2026-12-30T20:09:59+00:00",
+ "item": {
+  "id": "science_news:ebdc85e4bf6acb34",
+  "source_id": "science_news",
+  "title": "Massive herbarium merger rescues century-old plant collection",
+  "link": "https://www.science.org/content/article/massive-herbarium-merger-rescues-century-old-plant-collection",
+  "summary": "Duke University’s 825,000 specimens will move to the University of North Carolina at Chapel Hill",
+  "doi": "10.1126/science.z8ul66d",
+  "author": "Erik Stokstad",
+  "published_at": "2026-09-04T05:25:00+00:00",
+  "fetched_at": "2026-09-06T11:34:12+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.z8ul66d",
+  "title": "Massive herbarium merger rescues century-old plant collection",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-09-04",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "Duke University's herbarium holds 825,000 specimens",
+   "type": "quantity",
+   "numbers": [
+    "825,000"
+   ]
+  },
+  {
+   "text": "Duke University's specimens will move to the University of North Carolina at Chapel Hill",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "A merger of herbaria is rescuing a plant collection",
+   "type": "causal",
+   "numbers": []
+  },
+  {
+   "text": "The herbarium merger is massive in scale",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "The plant collection is a century old",
+   "type": "quantity",
+   "numbers": []
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": []
+  },
+  "crossref search": {
+   "message": {
+    "items": [
+     {
+      "DOI": "10.1126/science.z8ul66d",
+      "title": [
+       "Massive herbarium merger rescues century-old plant collection"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         4
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1080/01419870.2026.2734282",
+      "title": [
+       "White power: policing American slavery"
+      ],
+      "container-title": [
+       "Ethnic and Racial Studies"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         23
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1111/ruso.70083",
+      "title": [
+       "The Case for Rural America. By J. TomMueller, Chapel Hill, North Carolina: University of North Carolina Press, 2025. 182 pp. $27.95 (paperback).\n                    <scp>ISBN</scp>\n                    : 978‐1‐46‐969152‐7"
+      ],
+      "container-title": [
+       "Rural Sociology"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         10
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1111/amet.70150",
+      "title": [
+       "Ongoing return: Mapping memory and storytelling in Palestine By RanaBarakat. Chapel Hill, NC: University of North Carolina Press, 2026. 283 pp."
+      ],
+      "container-title": [
+       "American Ethnologist"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         25
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1111/1467-9809.70134",
+      "title": [
+       "TisaWenger: Spirits of Empire: How Settler Colonialism Made American Religion. Chapel Hill, NC: University of North Carolina Press, 2026; pp. 368."
+      ],
+      "container-title": [
+       "Journal of Religious History"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         26
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.18043/001c.169240",
+      "title": [
+       "Measuring Rural in North Carolina: Impacts on Data Collection, Program Design, and Service Provision"
+      ],
+      "abstract": "a an and and and appropriate binary. both by captured clean considerations continuous, definition definition. definitions. determine eligibility for is is limitations multidimensional no not offer policy programs require rural/urban Rurality rurality selecting singularly some to using we well While Yet “best,”",
+      "container-title": [
+       "North Carolina Medical Journal"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         30
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1080/09592296.2026.2753454",
+      "title": [
+       "Catastrophic Diplomacy: US Foreign Disaster Assistance in the American Century"
+      ],
+      "container-title": [
+       "Diplomacy &amp; Statecraft"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         2
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1080/13576275.2026.2776136",
+      "title": [
+       "Saltwater: grief in early America"
+      ],
+      "container-title": [
+       "Mortality"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         11
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1111/amet.70120",
+      "title": [
+       "Irreconcilable: Indigeneity and the violence of colonial erasure in contemporary Canada By JosephWeiss. Chapel Hill: University of North Carolina Press, 2026. 242 pp."
+      ],
+      "container-title": [
+       "American Ethnologist"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         18
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1080/02665433.2026.2747567",
+      "title": [
+       "Folk engineering. Planning southern regionalism"
+      ],
+      "container-title": [
+       "Planning Perspectives"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         2
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.3897/bdj.14.e211502",
+      "title": [
+       "Calendula L. (Asteraceae) specimens held at AVE (Herbarium of the University of Aveiro)"
+      ],
+      "abstract": "(Herbarium (Italy) (specimen , . 32 406 44 77 a a a a abbreviated achene addition, adopted adopted, adopted, al. al. al., Algeria all alongside already also amongst amongst and and and and and and and and and and and and and and and annual approach approach are as at AVE Aveiro). because been been being between between BH but but but but by by by by by by by by by C. C. C. Calendula Calendula Calendula Canary chromosome chromosomes chromosomes: cited clear closer collected collected collected completeness comprises concept considered consistent consolidated contains content Core covering Darwin Data dataset dataset disclosed diversity. DNA donated duplicates during Ecklerlein, eight estimates et et et evidence expanded facilitates first flower/capitula for for for for for form, format found from from from Furthermore, genome genus genus genus' gradient groups. H. H. H. H. H. H. had had HAL have held her herbarium herbarium, here here, Heyn his his Iberian images In in in in in in In in in incana included includes Islands It K.H. knowledge lacking leaf Lebanon, life like many markers, metadata), Meusel, mixed molecular more Morocco, morphological morphology morphology most most Most no not not number, numerous O. O. observed occurrence of of of of of of of of of of of of of Ohle Ohle Ohle Ohle other our Overall, P. P. P. P. papers, partial particularly Peninsula, perennial perennial PhD phylogenetic placed plants plants plants Plume Plume, preferred preferred previous previously proposed publications. published published purposes, rather rather received recent recent Recently, Rechinger recognised records regions relationships relevant research. researchers. revisions revisions revisions revisions sampled separation Sicily Silveira Silveira Silveira Silveira, size some span. species, species. specimens specimens specimens specimens specimens, specimens. split studied studies, subspecies such suffruticosa taxa taxa taxa taxon taxonomic taxonomic taxonomic taxonomic taxonomic taxonomic taxonomy team, than than that that the the the The the the the the the the the the the The the the the the the the the the the these these these these this This those those time, together Tunisia. two two two type under University use used used used using variation was was was was were were were were were were were which which which which which who with with with within",
+      "container-title": [
+       "Biodiversity Data Journal"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         2
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1111/1467-9809.70118",
+      "title": [
+       "Susan B.Ridgely: One True Church: An American Story of Race, Family and Religion. Chapel Hill: University of North Carolina Press, 2026; pp. 210."
+      ],
+      "container-title": [
+       "Journal of Religious History"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         30
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1111/jacc.70095",
+      "title": [
+       "Against Heritage: The Reinvention of Traditional Foods. By LilyKelting, Chapel Hill: The University of North Carolina Press, 2026. 229 pp. ISBN: 978‐1‐46‐969454‐2"
+      ],
+      "container-title": [
+       "The Journal of American Culture"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         19
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1080/00947679.2026.2737087",
+      "title": [
+       "Rolling Stone and the Rise of Hip Capitalism"
+      ],
+      "container-title": [
+       "Journalism History"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         25
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1177/00943061261489689z",
+      "title": [
+       "Folk Engineering: Planning Southern Regionalism RamosStephen J. 2025. Folk Engineering: Planning Southern Regionalism. Chapel Hill: University of North Carolina Press. 296 pp. ISBN: 9781469690117."
+      ],
+      "container-title": [
+       "Contemporary Sociology: A Journal of Reviews"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         29
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1086/745082",
+      "title": [
+       "Megan VanGorder. A Mother's Work: Mary Bickerdyke, Civil War–Era Nurse. 260 pp., illus., tables, notes, bibl., index. Chapel Hill: University of North Carolina Press, 2026. $29.95 (paper); ISBN 9781469692326. Cloth and e-book available."
+      ],
+      "container-title": [
+       "Isis"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         19
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1086/745070",
+      "title": [
+       "Anthony E. Carlson. Perilous Waters: Settlers, Swamps, and the State, 1775–1920. 282 pp., illus., maps, notes, bibl. index. Chapel Hill: University of North Carolina Press, 2026. $29.95 (paper); ISBN 9781469694801. Cloth and e-book available."
+      ],
+      "container-title": [
+       "Isis"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         19
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.32855/3069-1052.1078",
+      "title": [
+       "The Age of the Borderlands, Indians, Slaves, and the Limits of Manifest Destiny, 1790–1850. By Andrew C. Isenberg. (Chapel Hill: University of North Carolina Press, 2025. Pp. 304.)"
+      ],
+      "container-title": [
+       "Journal of Texas History"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         13
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1086/745075",
+      "title": [
+       "Joshua Mentanko. The Power to Harm and Heal: Intercultural Medicine in Modern Mexico. 250 pp. illus., notes, bibl., index. Chapel Hill: University of North Carolina Press, 2026. $37.5 (paper); ISBN 9781469692432. Cloth and e-book available."
+      ],
+      "container-title": [
+       "Isis"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         19
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1080/15295036.2026.2710431",
+      "title": [
+       "Archie Bunker for president: how one television show remade American politics"
+      ],
+      "container-title": [
+       "Critical Studies in Media Communication"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         17
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     }
+    ]
+   }
+  },
+  "openalex 10.1111/amet.70120": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1111/amet.70120": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.1111/amet.70120": {
+   "abstract": null
+  },
+  "openalex 10.1111/amet.70150": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1111/amet.70150": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.1111/amet.70150": {
+   "abstract": null
+  },
+  "openalex 10.1111/ruso.70083": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1111/ruso.70083": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.1111/ruso.70083": {
+   "abstract": null
+  },
+  "openalex 10.1111/1467-9809.70134": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1111/1467-9809.70134": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.1111/1467-9809.70134": {
+   "abstract": null
+  }
+ }
+}
