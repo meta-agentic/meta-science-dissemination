@@ -1,0 +1,1790 @@
+{
+ "captured_at": "2026-12-30T20:12:58+00:00",
+ "item": {
+  "id": "science_news:b1d671b939831a62",
+  "source_id": "science_news",
+  "title": "Can cells genetically engineered in the body fight autoimmune diseases?",
+  "link": "https://www.science.org/content/article/can-cells-genetically-engineered-body-fight-autoimmune-diseases",
+  "summary": "New approach that induces patients to make their own CAR-T cells could be faster and cheaper than existing methods",
+  "doi": "10.1126/science.zppekgo",
+  "author": "Mitch Leslie",
+  "published_at": "2026-09-03T01:50:00+00:00",
+  "fetched_at": "2026-09-06T11:34:12+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.zppekgo",
+  "title": "Can cells genetically engineered in the body fight autoimmune diseases?",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-09-03",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "A new approach induces patients to make their own CAR-T cells.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "This new approach could be faster than existing methods.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "This new approach could be cheaper than existing methods.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "Cells can be genetically engineered in the body.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "Cells genetically engineered in the body could fight autoimmune diseases.",
+   "type": "causal",
+   "numbers": []
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": [
+    {
+     "doi": "https://doi.org/10.7150/jca.134677",
+     "title": "Advances in CAR-T Cell Therapy: From Structural Design Innovations to Clinical Translation Challenges",
+     "abstract_inverted_index": {
+      "Chimeric": [
+       0
+      ],
+      "Antigen": [
+       1
+      ],
+      "Receptor": [
+       2
+      ],
+      "T": [
+       3,
+       25
+      ],
+      "cells": [
+       4,
+       26
+      ],
+      "(CAR-T)": [
+       5
+      ],
+      "therapy": [
+       6,
+       93
+      ],
+      "represents": [
+       7
+      ],
+      "a": [
+       8,
+       50
+      ],
+      "groundbreaking": [
+       9
+      ],
+      "technology": [
+       10,
+       160
+      ],
+      "in": [
+       11,
+       43,
+       57,
+       76,
+       121
+      ],
+      "the": [
+       12,
+       21,
+       54,
+       61,
+       64,
+       73,
+       103,
+       111,
+       142,
+       155
+      ],
+      "field": [
+       13
+      ],
+      "of": [
+       14,
+       24,
+       53,
+       63,
+       67,
+       84,
+       91,
+       105,
+       113,
+       147,
+       158
+      ],
+      "tumor": [
+       15,
+       32
+      ],
+      "immunotherapy.": [
+       16
+      ],
+      "This": [
+       17,
+       47,
+       150
+      ],
+      "innovative": [
+       18,
+       120
+      ],
+      "approach": [
+       19
+      ],
+      "involves": [
+       20
+      ],
+      "genetic": [
+       22,
+       123
+      ],
+      "engineering": [
+       23
+      ],
+      "to": [
+       27,
+       39,
+       96,
+       131,
+       140,
+       153
+      ],
+      "specifically": [
+       28
+      ],
+      "identify": [
+       29
+      ],
+      "and": [
+       30,
+       34,
+       81,
+       86,
+       115,
+       126,
+       145,
+       168
+      ],
+      "eradicate": [
+       31
+      ],
+      "cells,": [
+       33
+      ],
+      "it": [
+       35,
+       71
+      ],
+      "has": [
+       36
+      ],
+      "been": [
+       37
+      ],
+      "shown": [
+       38
+      ],
+      "yield": [
+       40
+      ],
+      "remarkable": [
+       41
+      ],
+      "efficacy": [
+       42
+      ],
+      "treating": [
+       44
+      ],
+      "hematological": [
+       45
+      ],
+      "malignancies.": [
+       46
+      ],
+      "article": [
+       48,
+       151
+      ],
+      "provides": [
+       49
+      ],
+      "comprehensive": [
+       51
+      ],
+      "overview": [
+       52
+      ],
+      "core": [
+       55
+      ],
+      "advancements": [
+       56,
+       138
+      ],
+      "CAR-T": [
+       58,
+       92,
+       108,
+       148,
+       159
+      ],
+      "technology,": [
+       59
+      ],
+      "emphasizing": [
+       60
+      ],
+      "evolution": [
+       62
+      ],
+      "five": [
+       65
+      ],
+      "generations": [
+       66
+      ],
+      "CAR": [
+       68,
+       118
+      ],
+      "structures.": [
+       69
+      ],
+      "Furthermore,": [
+       70
+      ],
+      "explores": [
+       72
+      ],
+      "latest": [
+       74
+      ],
+      "innovations": [
+       75
+      ],
+      "transfection": [
+       77
+      ],
+      "techniques,": [
+       78
+      ],
+      "highlighting": [
+       79
+      ],
+      "optimizations": [
+       80
+      ],
+      "comparative": [
+       82
+      ],
+      "advantages": [
+       83
+      ],
+      "viral": [
+       85
+      ],
+      "non-viral": [
+       87
+      ],
+      "vectors.": [
+       88
+      ],
+      "The": [
+       89
+      ],
+      "future": [
+       90,
+       173
+      ],
+      "is": [
+       94
+      ],
+      "poised": [
+       95
+      ],
+      "focus": [
+       97
+      ],
+      "on": [
+       98
+      ],
+      "several": [
+       99
+      ],
+      "validated": [
+       100
+      ],
+      "translational": [
+       101
+      ],
+      "directions:": [
+       102
+      ],
+      "development": [
+       104
+      ],
+      "universal": [
+       106
+      ],
+      "off-the-shelf": [
+       107
+      ],
+      "cell": [
+       109
+      ],
+      "products,": [
+       110
+      ],
+      "design": [
+       112
+      ],
+      "multi-target": [
+       114
+      ],
+      "logic-gated": [
+       116
+      ],
+      "intelligent": [
+       117
+      ],
+      "architectures,": [
+       119
+      ],
+      "vivo": [
+       122
+      ],
+      "reprogramming": [
+       124
+      ],
+      "platforms,": [
+       125
+      ],
+      "synergistic": [
+       127
+      ],
+      "combinatorial": [
+       128
+      ],
+      "therapeutic": [
+       129
+      ],
+      "regimens": [
+       130
+      ],
+      "overcome": [
+       132
+      ],
+      "solid": [
+       133
+      ],
+      "tumour": [
+       134
+      ],
+      "immune": [
+       135
+      ],
+      "suppression.": [
+       136
+      ],
+      "These": [
+       137
+      ],
+      "aim": [
+       139
+      ],
+      "enhance": [
+       141
+      ],
+      "specificity,": [
+       143
+      ],
+      "safety,": [
+       144
+      ],
+      "accessibility": [
+       146
+      ],
+      "therapies.": [
+       149
+      ],
+      "seeks": [
+       152
+      ],
+      "outline": [
+       154
+      ],
+      "current": [
+       156
+      ],
+      "state": [
+       157
+      ],
+      "while": [
+       161
+      ],
+      "providing": [
+       162
+      ],
+      "insights": [
+       163
+      ],
+      "into": [
+       164
+      ],
+      "potential": [
+       165
+      ],
+      "theoretical": [
+       166
+      ],
+      "frameworks": [
+       167
+      ],
+      "technical": [
+       169
+      ],
+      "pathways": [
+       170
+      ],
+      "for": [
+       171
+      ],
+      "its": [
+       172
+      ],
+      "evolution.": [
+       174
+      ]
+     },
+     "publication_date": "2026-09-05",
+     "type": "review",
+     "primary_location": {
+      "source": {
+       "display_name": "Journal of Cancer"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.62441/actainnovations.v62i1s.1809",
+     "title": "RECENT ADVANCES IN DRUG DISCOVERY AND DEVELOPMENT: CHALLENGES AND OPPORTUNITIES",
+     "abstract_inverted_index": {
+      "Background:": [
+       0
+      ],
+      "Drug": [
+       1
+      ],
+      "discovery": [
+       2,
+       43,
+       78
+      ],
+      "has": [
+       3
+      ],
+      "evolved": [
+       4
+      ],
+      "from": [
+       5
+      ],
+      "largely": [
+       6
+      ],
+      "serendipitous": [
+       7
+      ],
+      "approaches": [
+       8
+      ],
+      "toward": [
+       9
+      ],
+      "rational,": [
+       10
+      ],
+      "data-driven,": [
+       11
+      ],
+      "and": [
+       12,
+       23,
+       44,
+       66,
+       76,
+       83,
+       90,
+       105,
+       114,
+       123,
+       130,
+       137,
+       155,
+       166,
+       177,
+       183
+      ],
+      "precision-oriented": [
+       13
+      ],
+      "strategies.": [
+       14,
+       69
+      ],
+      "However,": [
+       15
+      ],
+      "high": [
+       16
+      ],
+      "development": [
+       17,
+       149,
+       180
+      ],
+      "costs,": [
+       18
+      ],
+      "prolonged": [
+       19
+      ],
+      "timelines,": [
+       20
+      ],
+      "clinical": [
+       21,
+       124
+      ],
+      "attrition,": [
+       22,
+       176
+      ],
+      "limitations": [
+       24
+      ],
+      "of": [
+       25,
+       147,
+       181
+      ],
+      "conventional": [
+       26
+      ],
+      "preclinical": [
+       27,
+       122
+      ],
+      "models": [
+       28,
+       113
+      ],
+      "continue": [
+       29
+      ],
+      "to": [
+       30
+      ],
+      "restrict": [
+       31
+      ],
+      "therapeutic": [
+       32,
+       59,
+       110
+      ],
+      "innovation.": [
+       33
+      ],
+      "Methods:": [
+       34
+      ],
+      "This": [
+       35
+      ],
+      "narrative": [
+       36
+      ],
+      "review": [
+       37
+      ],
+      "synthesizes": [
+       38
+      ],
+      "recent": [
+       39
+      ],
+      "advances": [
+       40
+      ],
+      "in": [
+       41
+      ],
+      "drug": [
+       42,
+       148
+      ],
+      "development,": [
+       45
+      ],
+      "focusing": [
+       46
+      ],
+      "on": [
+       47,
+       152
+      ],
+      "artificial": [
+       48
+      ],
+      "intelligence,": [
+       49
+      ],
+      "multi-omics,": [
+       50
+      ],
+      "network": [
+       51
+      ],
+      "pharmacology,": [
+       52
+      ],
+      "generative": [
+       53
+      ],
+      "molecular": [
+       54
+      ],
+      "design,": [
+       55
+      ],
+      "real-world": [
+       56
+      ],
+      "evidence,": [
+       57
+      ],
+      "novel": [
+       58
+      ],
+      "modalities,": [
+       60,
+       95
+      ],
+      "targeted": [
+       61,
+       100
+      ],
+      "protein": [
+       62,
+       101
+      ],
+      "degradation,": [
+       63
+      ],
+      "humanized": [
+       64
+      ],
+      "models,": [
+       65,
+       160
+      ],
+      "biomarker-driven": [
+       67
+      ],
+      "translational": [
+       68,
+       164
+      ],
+      "Results:": [
+       70
+      ],
+      "Emerging": [
+       71
+      ],
+      "technologies": [
+       72
+      ],
+      "are": [
+       73,
+       108
+      ],
+      "expanding": [
+       74,
+       109
+      ],
+      "chemical": [
+       75
+      ],
+      "biological": [
+       77,
+       127
+      ],
+      "space,": [
+       79
+      ],
+      "improving": [
+       80
+      ],
+      "target": [
+       81
+      ],
+      "identification": [
+       82
+      ],
+      "lead": [
+       84
+      ],
+      "optimization,": [
+       85
+      ],
+      "enabling": [
+       86
+      ],
+      "earlier": [
+       87
+      ],
+      "safety": [
+       88
+      ],
+      "assessment,": [
+       89
+      ],
+      "supporting": [
+       91
+      ],
+      "patient": [
+       92
+      ],
+      "stratification.": [
+       93
+      ],
+      "Novel": [
+       94
+      ],
+      "including": [
+       96
+      ],
+      "monoclonal": [
+       97
+      ],
+      "antibodies,": [
+       98
+      ],
+      "peptides,": [
+       99
+      ],
+      "degraders,": [
+       102
+      ],
+      "RNA-based": [
+       103
+      ],
+      "therapies,": [
+       104,
+       107
+      ],
+      "cell": [
+       106
+      ],
+      "possibilities.": [
+       111
+      ],
+      "Human-relevant": [
+       112
+      ],
+      "biomarker-guided": [
+       115
+      ],
+      "decision-making": [
+       116
+      ],
+      "may": [
+       117,
+       172
+      ],
+      "also": [
+       118
+      ],
+      "improve": [
+       119,
+       173
+      ],
+      "translation": [
+       120
+      ],
+      "between": [
+       121
+      ],
+      "development.": [
+       125
+      ],
+      "Nevertheless,": [
+       126
+      ],
+      "complexity,": [
+       128
+      ],
+      "delivery": [
+       129
+      ],
+      "manufacturing": [
+       131
+      ],
+      "barriers,": [
+       132
+      ],
+      "regulatory": [
+       133,
+       168
+      ],
+      "requirements,": [
+       134
+      ],
+      "data": [
+       135
+      ],
+      "fragmentation,": [
+       136
+      ],
+      "limited": [
+       138
+      ],
+      "predictive": [
+       139
+      ],
+      "validity": [
+       140
+      ],
+      "remain": [
+       141
+      ],
+      "important": [
+       142
+      ],
+      "challenges.": [
+       143
+      ],
+      "Conclusions:": [
+       144
+      ],
+      "The": [
+       145
+      ],
+      "future": [
+       146
+      ],
+      "will": [
+       150
+      ],
+      "depend": [
+       151
+      ],
+      "integrating": [
+       153
+      ],
+      "AI": [
+       154
+      ],
+      "experimental": [
+       156
+      ],
+      "science": [
+       157
+      ],
+      "with": [
+       158
+      ],
+      "human-relevant": [
+       159
+      ],
+      "precision": [
+       161
+      ],
+      "medicine,": [
+       162
+      ],
+      "robust": [
+       163
+      ],
+      "frameworks,": [
+       165
+      ],
+      "innovative": [
+       167
+      ],
+      "approaches.": [
+       169
+      ],
+      "Such": [
+       170
+      ],
+      "integration": [
+       171
+      ],
+      "efficiency,": [
+       174
+      ],
+      "reduce": [
+       175
+      ],
+      "accelerate": [
+       178
+      ],
+      "the": [
+       179
+      ],
+      "safer": [
+       182
+      ],
+      "more": [
+       184
+      ],
+      "effective": [
+       185
+      ],
+      "therapies.": [
+       186
+      ]
+     },
+     "publication_date": "2026-08-05",
+     "type": "article",
+     "primary_location": {
+      "source": {
+       "display_name": "Acta Innovations"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.5281/zenodo.21888016",
+     "title": "Securing Earth First. The Case for Terrestrial Resilience Before Space Colonisation",
+     "abstract_inverted_index": {
+      "The": [
+       0,
+       295
+      ],
+      "authors": [
+       1
+      ],
+      "welcome": [
+       2
+      ],
+      "correspondence": [
+       3
+      ],
+      "from": [
+       4,
+       137
+      ],
+      "researchers": [
+       5
+      ],
+      "interested": [
+       6
+      ],
+      "in": [
+       7,
+       15
+      ],
+      "peer": [
+       8
+      ],
+      "review,": [
+       9
+      ],
+      "collaborative": [
+       10
+      ],
+      "validation,": [
+       11
+      ],
+      "or": [
+       12,
+       21,
+       43,
+       91,
+       285
+      ],
+      "arXiv": [
+       13
+      ],
+      "endorsement": [
+       14
+      ],
+      "the": [
+       16,
+       33,
+       41,
+       67,
+       97,
+       107,
+       116,
+       125,
+       134,
+       151,
+       155,
+       159,
+       167,
+       180,
+       200,
+       206,
+       227,
+       238,
+       292,
+       298,
+       303
+      ],
+      "fields": [
+       17
+      ],
+      "of": [
+       18,
+       32,
+       39,
+       110,
+       124,
+       161,
+       170,
+       283,
+       297,
+       302,
+       307
+      ],
+      "cosmology,": [
+       19
+      ],
+      "astrophysics,": [
+       20
+      ],
+      "theoretical": [
+       22
+      ],
+      "physics.": [
+       23
+      ],
+      "founder@humansp.org.": [
+       24
+      ],
+      "This": [
+       25
+      ],
+      "paper": [
+       26
+      ],
+      "presents": [
+       27
+      ],
+      "a": [
+       28,
+       48,
+       62,
+       121,
+       145,
+       189,
+       212,
+       222,
+       252,
+       267,
+       271
+      ],
+      "systematic,": [
+       29
+      ],
+      "quantitative": [
+       30
+      ],
+      "critique": [
+       31
+      ],
+      "argument": [
+       34
+      ],
+      "that": [
+       35,
+       82,
+       133,
+       205,
+       259,
+       290
+      ],
+      "extraterrestrial": [
+       36,
+       104
+      ],
+      "colonisation": [
+       37
+      ],
+      "—": [
+       38,
+       46,
+       119,
+       149,
+       226
+      ],
+      "Mars,": [
+       40
+      ],
+      "Moon,": [
+       42
+      ],
+      "orbital": [
+       44
+      ],
+      "stations": [
+       45
+      ],
+      "constitutes": [
+       47
+      ],
+      "viable": [
+       49
+      ],
+      "\"backup": [
+       50
+      ],
+      "plan\"": [
+       51
+      ],
+      "against": [
+       52
+      ],
+      "terrestrial": [
+       53,
+       174,
+       260
+      ],
+      "existential": [
+       54
+      ],
+      "risk.": [
+       55
+      ],
+      "Across": [
+       56
+      ],
+      "five": [
+       57
+      ],
+      "substantive": [
+       58
+      ],
+      "sections,": [
+       59
+      ],
+      "followed": [
+       60
+      ],
+      "by": [
+       61,
+       211,
+       221
+      ],
+      "concluding": [
+       63,
+       242
+      ],
+      "chapter,": [
+       64
+      ],
+      "it": [
+       65
+      ],
+      "examines": [
+       66
+      ],
+      "technological,": [
+       68
+      ],
+      "economic,": [
+       69
+      ],
+      "temporal,": [
+       70
+      ],
+      "biological,": [
+       71
+      ],
+      "psychological,": [
+       72
+      ],
+      "and": [
+       73,
+       80,
+       102,
+       106,
+       128,
+       158,
+       192,
+       248,
+       255
+      ],
+      "logistical": [
+       74
+      ],
+      "barriers": [
+       75
+      ],
+      "to": [
+       76,
+       147,
+       231
+      ],
+      "self-sufficient": [
+       77
+      ],
+      "space": [
+       78,
+       217,
+       277
+      ],
+      "settlement,": [
+       79
+      ],
+      "shows": [
+       81
+      ],
+      "each": [
+       83
+      ],
+      "barrier": [
+       84
+      ],
+      "compounds": [
+       85
+      ],
+      "rather": [
+       86
+      ],
+      "than": [
+       87
+      ],
+      "resolves": [
+       88
+      ],
+      "with": [
+       89,
+       287
+      ],
+      "current": [
+       90
+      ],
+      "near-term": [
+       92
+      ],
+      "technology.": [
+       93
+      ],
+      "Section": [
+       94,
+       113,
+       164,
+       182,
+       197
+      ],
+      "1": [
+       95
+      ],
+      "establishes": [
+       96
+      ],
+      "baseline": [
+       98
+      ],
+      "gap": [
+       99
+      ],
+      "between": [
+       100
+      ],
+      "Earth": [
+       101
+      ],
+      "any": [
+       103,
+       274
+      ],
+      "habitat": [
+       105
+      ],
+      "true": [
+       108
+      ],
+      "cost": [
+       109
+      ],
+      "\"backup\"": [
+       111
+      ],
+      "infrastructure.": [
+       112
+      ],
+      "2": [
+       114
+      ],
+      "addresses": [
+       115
+      ],
+      "manufacturing-scale": [
+       117
+      ],
+      "problem": [
+       118
+      ],
+      "including": [
+       120
+      ],
+      "dedicated": [
+       122
+      ],
+      "treatment": [
+       123
+      ],
+      "rocket": [
+       126
+      ],
+      "equation": [
+       127
+      ],
+      "in-situ": [
+       129
+      ],
+      "propellant": [
+       130
+      ],
+      "production,": [
+       131
+      ],
+      "showing": [
+       132
+      ],
+      "return": [
+       135
+      ],
+      "trip": [
+       136
+      ],
+      "Mars": [
+       138
+      ],
+      "is": [
+       139,
+       266
+      ],
+      "an": [
+       140
+      ],
+      "independent": [
+       141
+      ],
+      "engineering": [
+       142
+      ],
+      "problem,": [
+       143
+      ],
+      "not": [
+       144,
+       270
+      ],
+      "footnote": [
+       146
+      ],
+      "arrival": [
+       148
+      ],
+      "alongside": [
+       150
+      ],
+      "hidden": [
+       152
+      ],
+      "per-person": [
+       153
+      ],
+      "cost,": [
+       154
+      ],
+      "irreplaceable-talent": [
+       156
+      ],
+      "bottleneck,": [
+       157
+      ],
+      "ceiling": [
+       160
+      ],
+      "chemical": [
+       162
+      ],
+      "propulsion.": [
+       163
+      ],
+      "3": [
+       165
+      ],
+      "quantifies": [
+       166
+      ],
+      "psychological": [
+       168
+      ],
+      "unsustainability": [
+       169
+      ],
+      "long-term": [
+       171,
+       276
+      ],
+      "confinement": [
+       172
+      ],
+      "using": [
+       173
+      ],
+      "analogue": [
+       175
+      ],
+      "data": [
+       176
+      ],
+      "(Antarctic": [
+       177
+      ],
+      "stations,": [
+       178
+      ],
+      "submarines,": [
+       179
+      ],
+      "ISS).": [
+       181
+      ],
+      "4": [
+       183
+      ],
+      "evaluates": [
+       184
+      ],
+      "deep": [
+       185
+      ],
+      "underground": [
+       186
+      ],
+      "cities": [
+       187
+      ],
+      "as": [
+       188
+      ],
+      "proposed": [
+       190
+      ],
+      "alternative": [
+       191
+      ],
+      "finds": [
+       193
+      ],
+      "comparable": [
+       194
+      ],
+      "failure": [
+       195
+      ],
+      "modes.": [
+       196
+      ],
+      "5": [
+       198
+      ],
+      "introduces": [
+       199
+      ],
+      "\"Eyjafjallajökull": [
+       201
+      ],
+      "argument\":": [
+       202
+      ],
+      "empirical": [
+       203
+      ],
+      "evidence": [
+       204
+      ],
+      "same": [
+       207
+      ],
+      "atmospheric": [
+       208
+      ],
+      "conditions": [
+       209
+      ],
+      "produced": [
+       210
+      ],
+      "mass-extinction": [
+       213
+      ],
+      "event": [
+       214
+      ],
+      "would": [
+       215
+      ],
+      "ground": [
+       216
+      ],
+      "operations": [
+       218
+      ],
+      "entirely,": [
+       219
+      ],
+      "reinforced": [
+       220
+      ],
+      "contemporary": [
+       223
+      ],
+      "case": [
+       224
+      ],
+      "study": [
+       225
+      ],
+      "decades-long,": [
+       228
+      ],
+      "still-incomplete": [
+       229
+      ],
+      "effort": [
+       230
+      ],
+      "restore": [
+       232
+      ],
+      "Apollo-era": [
+       233
+      ],
+      "crewed": [
+       234
+      ],
+      "lunar": [
+       235
+      ],
+      "capability": [
+       236
+      ],
+      "through": [
+       237
+      ],
+      "Artemis": [
+       239
+      ],
+      "program.": [
+       240,
+       278
+      ],
+      "A": [
+       241,
+       313
+      ],
+      "chapter": [
+       243,
+       314
+      ],
+      "(6)": [
+       244
+      ],
+      "synthesises": [
+       245
+      ],
+      "these": [
+       246
+      ],
+      "findings": [
+       247
+      ],
+      "situates": [
+       249
+      ],
+      "them": [
+       250
+      ],
+      "within": [
+       251
+      ],
+      "broader": [
+       253
+      ],
+      "evolutionary": [
+       254
+      ],
+      "philosophical": [
+       256
+      ],
+      "framing,": [
+       257
+      ],
+      "arguing": [
+       258
+      ],
+      "resilience": [
+       261
+      ],
+      "investment": [
+       262
+      ],
+      "(the": [
+       263
+      ],
+      "A.D.A.": [
+       264,
+       305
+      ],
+      "Project)": [
+       265
+      ],
+      "prerequisite": [
+       268
+      ],
+      "for,": [
+       269
+      ],
+      "rival": [
+       272
+      ],
+      "to,": [
+       273
+      ],
+      "credible": [
+       275
+      ],
+      "Suplemento": [
+       279
+      ],
+      "to:": [
+       280
+      ],
+      "Deep": [
+       281
+      ],
+      "Impacts": [
+       282
+      ],
+      "Asteroids": [
+       284
+      ],
+      "Comets": [
+       286
+      ],
+      "Metallic": [
+       288
+      ],
+      "Cores": [
+       289
+      ],
+      "Penetrate": [
+       291
+      ],
+      "Earth:": [
+       293
+      ],
+      "https://doi.org/10.5281/zenodo.18204600": [
+       294
+      ],
+      "Origin": [
+       296
+      ],
+      "Universe:": [
+       299
+      ],
+      "https://doi.org/10.5281/zenodo.20715550": [
+       300
+      ],
+      "Part": [
+       301
+      ],
+      "Proyecto": [
+       304
+      ],
+      "(Architecture": [
+       306
+      ],
+      "Survival)": [
+       308
+      ],
+      "series": [
+       309
+      ],
+      "-": [
+       310
+      ],
+      "Preprint": [
+       311
+      ],
+      "20.": [
+       312
+      ],
+      "of:": [
+       315
+      ],
+      "Survival": [
+       316
+      ],
+      "Architecture:": [
+       317
+      ],
+      "https://play.google.com/store/books/details?id=epWgEQAAQBAJ": [
+       318
+      ],
+      "Arquitectura": [
+       319
+      ],
+      "de": [
+       320
+      ],
+      "la": [
+       321
+      ],
+      "supervivencia:": [
+       322
+      ],
+      "https://play.google.com/store/books/details/Alejandro_D%C3%ADaz_Aldana_Arquitectura_de_la_Supervive?id=DpCgEQAAQBAJ": [
+       323
+      ]
+     },
+     "publication_date": "2026-08-11",
+     "type": "article",
+     "primary_location": {
+      "source": {
+       "display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+      }
+     }
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,521 @@
+{
+ "captured_at": "2026-12-30T20:06:54+00:00",
+ "item": {
+  "id": "science_news:b2bc6c9ed829ce3a",
+  "source_id": "science_news",
+  "title": "The closest known relative of dinosaurs was a fierce nighttime hunter",
+  "link": "https://www.science.org/content/article/closest-known-relative-dinosaurs-was-fierce-nighttime-hunter",
+  "summary": "New fossils out of Argentina shed light on the origin of dinos",
+  "doi": "10.1126/science.ze6ipml",
+  "author": "Rodrigo Pérez Ortega",
+  "published_at": "2026-12-24T01:15:00+00:00",
+  "fetched_at": "2026-12-30T20:00:33+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.ze6ipml",
+  "title": "The closest known relative of dinosaurs was a fierce nighttime hunter",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-12-24",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "An animal was the closest known relative of dinosaurs.",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "This animal was a fierce hunter.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "This animal hunted at night.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "New fossils were found in Argentina.",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "The new fossils shed light on the origin of dinosaurs.",
+   "type": "causal",
+   "numbers": []
+  },
+  {
+   "text": "The study develops a geospatial framework that estimates electricity consumption in Gansu Province, China, from NPP-VIIRS nighttime light imagery and socio-economic covariates.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "In a sample of fourteen prefecture-level units, the regionally calibrated ridge regression attains a higher test R² than ensemble and deep-learning specifications.",
+   "type": "quantity",
+   "numbers": [
+    "fourteen"
+   ]
+  },
+  {
+   "text": "Using panel data from 14 prefecture-level units (2013–2023), the regionally calibrated ridge regression attains a test R² of 0.975.",
+   "type": "quantity",
+   "numbers": [
+    "14",
+    "2013",
+    "2023",
+    "0.975"
+   ]
+  },
+  {
+   "text": "The model has a mean absolute percentage error of 12.21%.",
+   "type": "quantity",
+   "numbers": [
+    "12.21"
+   ]
+  },
+  {
+   "text": "The same specification fitted province-wide has a mean absolute percentage error of 21.37%.",
+   "type": "quantity",
+   "numbers": [
+    "21.37"
+   ]
+  },
+  {
+   "text": "The county-level comparison against a published gridded benchmark gives an R² of 0.70.",
+   "type": "quantity",
+   "numbers": [
+    "0.70"
+   ]
+  },
+  {
+   "text": "The electricity consumption centroid moved 8.9 km over the period 2013–2023.",
+   "type": "quantity",
+   "numbers": [
+    "8.9",
+    "2013",
+    "2023"
+   ]
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": []
+  },
+  "crossref search": {
+   "message": {
+    "items": [
+     {
+      "DOI": "10.1126/science.ze6ipml",
+      "title": [
+       "The closest known relative of dinosaurs was a fierce nighttime hunter"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         24
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.7312/prot21830-006",
+      "title": [
+       "AMPHITHERIUM"
+      ],
+      "container-title": [
+       "The Story of the Mammals in 25 Discoveries"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1117/12.3123528",
+      "title": [
+       "Long-term time-series study of nighttime-light distribution across Japan using the Suomi NPP/VNP46 multiple nighttime-light products"
+      ],
+      "abstract": "(NTL) 2012 accurate across activities activities. analysis analyzed and and and are as as because Black change changes complementing correlation COVID-19 data dataset development. distinct enables events, findings for GDP in in including indicators infrastructure intensity investigating it Japan light long-term major Marble more multiple NASA Nighttime NTL NTL NTL of of of other pandemic, patterns primary products products. reflected regional regional results revealed showed since social socio-economic structures study such suggest temporal that that The the The the their This urban urban used using using variations. VNP46 VNP46 VNP46A4 were while widely with with",
+      "container-title": [
+       "Land Surface and Cryosphere Remote Sensing VI"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         17
+        ]
+       ]
+      },
+      "type": "proceedings-article"
+     },
+     {
+      "DOI": "10.5710/peapa.09.11.2026.576",
+      "title": [
+       "BODY MASS PREDICTION IN BIPED DINOSAURS USING SUPERVISED LEARNING"
+      ],
+      "abstract": "(ML) (random a a a accuracy achieve across across across advocating against algorithmic algorithmic algorithms algorithms aligned all allometric analysis analytical and and and and and and and and and are arises As as as as as becomes behavior benchmarking Beyond biologically biped bird-line body body body both breaking broad capturing case circumference circumference clustering collapse compare complement composition. configurations. configurations. consistently curve data. dataset datasets demonstrate diagnostics, different dinosaurs distribution diverges dominant emerging ensure equations essential establishing explicit extract Feature femoral femoral femoral for for for forests formulaic fossil from from Furthermore, giant gradients guidelines Here high highlights However, hybrid hyperparameter illustrated implement importance in in increasingly independent independently inference-based insights instability. interactions interpretability, is learning learning learning learning length machine machine machine mass mass meaningful measurements methods ML models morphological morphospace necessity networks) neural non-linear of on on optimization, or other paleobiological paleontological paleontological performance, prediction, predictive predictive predictive predictor predictors, predictors. present preserving prevalent provide rather recovers regimes. regression reproducibility, reproducible research, research. restriction. results, reveals rigor, rigorous, scalable scientific sharply size size structure structured, study supervised targets tautologies taxonomic than that that the the theropods through to to traditional trained training training transparent, truncation two under Unsupervised used using using validate variance, volumetric we We We we when when while with with workflow workflows",
+      "container-title": [
+       "Publicación Electrónica de la Asociación Paleontológica Argentina"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         24
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.21203/rs.3.rs-11881393/v1",
+      "title": [
+       "Genes of known origin calibrate the ancestry of the first eukaryote"
+      ],
+      "abstract": "(95% (LECA) 10.4% 13.6–27.3% 18.4–38.1%) 2026 21.1% 3.28% 406 50.5% a about Abstract an an analyses ancestor ancestry and and and archaea archaeal archaeal archaeal archaeal, are arose around as Asgard assignments assignments At bacterial bacterial bacterial be became became before both both built by Calibrated, can common conserved consistent. core core. counting credited datasets diagnostic donor error error. Eukaryotes eukaryotic families families families. for from from from from further genes genes genes half Here host host host, in in in informational interval its last LECA LECA’s lengths like mainly measured mitochondrial; mitochondrion. mitochondrion. more most narrowly need Non-Asgard of of of of of of of of on one one or origin, partners, place prokaryote-derived proteome, receive. rest retained rose settled several, share signal single-gene source, stem test. than that the the the the The the the the themselves to trees Two universally unknown was was were what which with with",
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         30
+        ]
+       ]
+      },
+      "type": "posted-content"
+     },
+     {
+      "DOI": "10.1016/j.infgeo.2026.100060",
+      "title": [
+       "Corrigendum to “A novel nighttime light downscaling index approach for generating annual high-definition nighttime light products” [Inf. Geogr. 2 (2026) 100053]"
+      ],
+      "container-title": [
+       "Information Geography"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.7312/ture22015-004",
+      "title": [
+       "2. Making Sense of Dinosaurs and Humans: Technology and the Origin of the Civil"
+      ],
+      "container-title": [
+       "Connection"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.31223/x5952p",
+      "title": [
+       "Can Nighttime Light Trajectories Indicate Electrical Infrastructure Development? ​"
+      ],
+      "abstract": "(39%). (47%) (82%), (NTL) 67%, 78% 86%, a a above-ground above-ground above-ground accuracy accuracy accuracy accuracy accuracy accuracy achieved across Across Africa Africa. alarms, also also Among and and and and and Asia Asia, assessments associated at based based be because buildings but but by by capture captured changes changes class, classification classification comparable consistent could criteria. demonstrate detectability detectable detected detecting development. development. differences electrical electrical electrical enabling estimated Europe Europe Europe, Europe, Europe, Europe. even evident exceeded extent false false-alarm followed for forms four frequently from generally Google growth growth growth growth: high high-confidence high-confidence High-confidence high-resolution highest highest highlighting However, imagery imagery in in in in in in in in inclusive increase increase increases indicating indicator infrastructure infrastructure infrastructure infrastructure infrastructure infrastructure infrastructure infrastructure, integrates large-scale largely lighting lighting lights limitations low low low-confidence lower lower-intensity means Mediterranean more most new nighttime non-illuminated North North not not NTL NTL NTL NTL NTL-based NTL-predicted observed of of of of of on on or or Overall Overall, overhead performance producer’s producer’s provide provide ranged rates, region, Regional regions, relatively reliability reliable reliable remains results samples, samples. Satellite satellite similarly sites some Southern Southern spanning Street Street streetlights strict study systems, temporally that that that the the the the the the the the the This time-series to to to tracking trajectories trajectories trajectories. type unavailable. unclear. under upgraded User’s user’s utilities validate validation View View was was was was were were were West West Western Western Western Western which while while with with with with",
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         9
+        ]
+       ]
+      },
+      "type": "posted-content"
+     },
+     {
+      "DOI": "10.21203/rs.3.rs-11699505/v1",
+      "title": [
+       "Integrating Geospatial Intelligence into Urban Planning through Nighttime Light-Based Assessment of Metropolitan Growth in Malaysia"
+      ],
+      "abstract": "(NTL) 2000 2005 2010 2020 2025. A a about Abstract across across after agricultural aligned and and and and and and and Annual approach area areas, as assessment, based based beams Bernam, between between beyond built-up but centred comparison composites concentric consistent constrained converted core. COVID-19 cut-off decisions development development. differences direct direction direction directional DMSP-OLS during each efforts Even expanded expansion Expansion fastest first from from from full gradient grew growth growth growth growth has heading. identified imagery in in in industrial into is is is Klang Klang Klang known Kuala Kuala Kuala land land-use Landsat Langat, light Lighted limit little low-cost, Lumpur mainly Malaysia Malaysia, map monitor nighttime north-northwest offers on on pandemic. period. planners rail ran range Rapid record, Resolution rings Sabak samples satellite Selangor sensor sensors separate services set slowest so, south, southeast. spread steadily step study support sustainable taking. the the the the the the the the the the the then this This This thresholded through Titiwangsa to to to to to to to to Towers, training Twin two unbuilt urban urban urban urbanisation used uses uses, Valley Valley, Valley, values. VIIRS-SNPP was were west-northwest where while with with with within",
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         8
+        ]
+       ]
+      },
+      "type": "posted-content"
+     },
+     {
+      "DOI": "10.31055/1851.2372.v42.n1-2.55686",
+      "title": [
+       "Ampliación de las distribuciones de especies de Parmeliaceae (Ascomycota Liquenizados) en la República Argentina",
+       "Extension of the known distribution of species in the Parmeliaceae (Lichenized Ascomycota) inside Argentina"
+      ],
+      "abstract": "(1), (1), (1), (2), (2). (3), (4) (4), (Vain.) (Vain.) 18 a a a Ach. and Argentina. brevemente. cada cada continuación, corresponden de de de de de del del dentro dentro describen distribuciones distribución el en entre enumeran especies especies especies especies Essl. Everniastrum ex extiende familia Flavoparmelia flora geográfica geográficas géneros Hale Hale Hale Hale Hypotrachyna incluyen indicando Krog la la la la Las las Las liquénica los Mass. Melanelia mundial número Parmelia Parmeliaceae Parmotrema paréntesis país país pertenecientes Punctelia que que República Se se Se se se Sipman tratan una. uno: Xanthoparmelia y",
+      "container-title": [
+       "Boletín de la Sociedad Argentina de Botánica"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         2
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.31223/x5wr6b",
+      "title": [
+       "Spatial Disaggregation of Nighttime Light-Derived Economic Intensity Using Sentinel-1 and Sentinel-2: A Multi-Temporal and Cross-City Assessment"
+      ],
+      "abstract": "(EII), (GHSL) (NDBI) (OSM)-derived (POI) (VIIRS) 0.241 0.377 0.377–0.448 0.452 0.519–0.586, 0.550 0.552–0.609 0.590–0.662, 10 106.6%. 2018 2018 2026, 2026, 50 50 72.1% 75th a a a a a a a a across across Across across across activity activity. analysis analysis analysis. and and and and and and and and and and and and and and aperture application are are areas Asian assess assessment associations associations available backscatter. basis between both both Built-up built-up but by by centres centres, change cities cities coarse coefficients coefficients coefficients combining compared compared Comparisons comparisons complementary concentrated consistently contexts. correlation correlations correspondence cross-sectional data data decreasing demonstrate density density. derived detailed develops Difference different differentiated difficult direct disaggregated disaggregation distribution economic Economic economic economic EII EII EII EII. epochs evaluated examining examining findings five five for for for for framework framework framework from from generate generate geographically GHSL GHSL, Global Human identified imagery Imaging in In increased increased increasing independently Index Index indicators indicators. Infrared integrating Intensity intensity intensity, intensity. intra-urban intra-urban is is is Layer lights limited. m Mean measurement median multi-sensor multi-temporal nighttime nighttime-light nighttime-light nighttime-light-derived nominal Normalized observations observations observed observed of of of of of of of of of of of OpenStreetMap optical, or OSM-derived OSM. output Pakistan, patterns Pearson Pearson percentile Peshawar, Peshawar, POI point-of-interest positive potential produced provide provides proxy proxy radar radar, Radiometer rather reference regions regions. regions. relatively representations resolution respectively. restricts same-year Satellite-derived Sentinel-1 Sentinel-2 Settlement socioeconomic spatial spatial spatial Spatial spatial spatially spatially Spearman Spearman strength study Suite surface surfaces synthetic than The the The the the the The The the The The their their their these This through to to to to to urban urban urban urban urban useful varied Visible were were where while while with with with with with with with within yielded",
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         13
+        ]
+       ]
+      },
+      "type": "posted-content"
+     },
+     {
+      "DOI": "10.3390/meteorology0004647174",
+      "title": [
+       "Timing of Daily Rainfall Maxima Relative to Tropical-Cyclone Closest Approach in Baja California Sur, Mexico (1949–2025)"
+      ],
+      "abstract": "(1.4% (1949–2025), (27.3%) (34.3%), (37.0%), (53 (5321 (65 (66.5% (BCS), (R2 (TC) 0.061); 1.13. 1.161 1.202 10,136 100 1000 1000 10–15 15.0 24 24 2608 45.8% 48 489 500 58.5% 84.8 a accumulation Among an and and and and and and and and and annual approach approach. arid arid-region associated association attribution Baja beyond but by Cabos), California cannot causation. closest closest coincide coincided competing coverage, Cyclone-center cyclone–rainfall daily daily daily declined design distance distance, elevation encounters encounters) encounters, encounters; established exploratory extends factor flagging followed for from gauge gave h h h h higher HURDAT2 identify in In in incomplete INIFAP insufficient interval intervals intervals introduced is km km, km. long-term Los maxima maxima maximum maximum maximum maximum-rainfall may mean Mexican Mexico min mm mm not observations. of Of of of of of or overlapped overlapping peak preceded principal proof quantifies rainfall rainfall, rather ratios reconstructed records records regression relationships resolve respectively revise rolling-to-fixed Same-station shorter SMN–CONAGUA station-years station-years), stations station–cyclone stronger study subdaily Sur TC TC TCs TCs), than the the the The the ties); timing timing. to to to to tracks tracks. tropical-cyclone uncertainty used using was We weakly widely windows, winds, with with with with within within ±48, ±72 ±72, ±96 ≈ ≥95%",
+      "container-title": [
+       "Meteorology"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         28
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.47191/ijsshr/v9-i12-04",
+      "title": [
+       "Knowers and the Known: Gendered Hierarchies of Botanical Knowledge in Janice Pariat's Everything the Light Touches"
+      ],
+      "abstract": "\"domestic\" \"real\" (2022) a a a a a a account acquired, agential Alaimo's alongside also analysis analysis and and and and and and and and and and animates are are argues as as as as asks attention attentive attentiveness authority, Barad's beings between bind: botanical botany, botany, boundary by can Carolyn claims. classifiable close colonial-era combines complicate contemporary contends, contributes converge. costs critical criticism critique critique cuts, distinction distinction division Donna double dramatises dualism, ecofeminist Edwardian enforced episodes, epistemic epistemology escape ethics Evelyn everyday Everything evidence. examines exposes. feminist finds finds forms Fox frameworks. from gender gendered Goethe, Goethean Haraway's hierarchies hierarchy hierarchy histories. how how in in inquiry, inseparable institution institutional institutional interweaves intuitive is is it It It itself Janice Karen Keller's knowers, knowledge knowledge knowledges, known, labour, language, legitimacy legitimated. Light local marginal mechanised Meghalaya Merchant's more-than-human narrative natural nature, not novel novel's novel's novel's of of of of of of of of of of of on one, outside paper paper paper Pariat Pariat Pariat's plant plants Plumwood's position posthumanist practice preoccupied presents produced ranked, rather read reading recuperation remains represents science, scientific selected site situated space, specimens Stacy strand study study textual than that that that that that the the the the the the the the The the the the the the the the The This This through Through through to Touches trans-corporeality. treated uncredited. Val where whether which while with with women women's women's",
+      "container-title": [
+       "International Journal of Social Science and Human Research"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         7
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.3390/horticulturae12121498",
+      "title": [
+       "Nighttime Blue Light Mitigates Leaf Tipburn in Fruiting Strawberry Plants Grown in Controlled Environments"
+      ],
+      "abstract": "(B (Ca) (CEA). (control) (Fragaria (TB), 16 26% 32% 8 8 a a agriculture airflow an an ananassa; and and and application area. as At B B B B B B be blue but but by by by Ca calcium canopy canopy CEA compared conditions conductance contribute control control controlled darkness daytime deficiency, delivery developing diameter, did diodes disorder during during during during effect effective either end environment experiment Floral followed for frequently from fruiting fruiting fruiting fruiting greater grown h h h had height, hypothesized in in in in in incidence increase indicates integrated is it leaf leaf leaf leaflet leaves LED LED LED LED LED LED) LED. length, light light-emitting lighting limits linked localized low lowered managing may mitigating narrowband new NFT nighttime nighttime Nighttime nighttime nighttime nighttime Nighttime nighttime no not of of of of of of on or Overall, particularly periods, persistence petiole physiological plants plants plants. production production production promote proportion reduce stage stage, stage. stages. standalone stomatal strategy strategy, strawberry Strawberry strawberry system TB TB TB TB TB TB. tested. that that the the the the the the the the this thus Tipburn tissues, to to to to transpiration unaffected under under under unlikely vegetative vegetative versus was was We were with with would × ‘Albion’)",
+      "container-title": [
+       "Horticulturae"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         28
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.22761/gd.2026.0077",
+      "title": [
+       "Construction of a Daily Nighttime Light Dataset for the Korean Peninsula in 2025 Using Suomi NPP VIIRS VNP46A2"
+      ],
+      "container-title": [
+       "GEO DATA"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         27
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.21428/1f9c83c6.e4cc34a4",
+      "title": [
+       "Time Is Relative to the Measured Speed of Light"
+      ],
+      "container-title": [
+       "General Relativity and quantum physics"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         25
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.3390/rs18234215",
+      "title": [
+       "From Coast to Outback: Spatial Disparities and Drivers of Nighttime-Light Intensity Across All Australian Towns"
+      ],
+      "abstract": "(adjusted (adjusted (adjusted (SEQ) (~40 (~500 0.347). 0.601 0.710), 0.837 3475 363 935 = = = a a a across Analysis analysis, analyzed and and and and and and and and areas assessing assessment associated association At Australia Australian average average average brightness, built-up but by capita capita) capita. centers. contexts. country cover, coverage data data density density density drivers empirical employed environmental evaluate evidence explained factors findings finer-scale for for for for form, further had high-income high-income higher-resolution highlighted imagery importance improved in in In in influence infrastructure, intensity is its land least light light light lighting local low m) m). model more national new nighttime nighttime nighttime non-residential observed of of of of of offer on only Ordinary per per per performance policies policy pollution pollution poorly population primarily provide proximity Queensland R2 R2 R2 radiance radiance radiance radiance radiance radiance. radiance; regional regression relatively remain remoteness, revealed road scale, SDGSAT-1 SDGSAT-1 SEQ socio-economic, Southeast spatial spatially squares streetlight strongly structure, study suggestions targeted that the the the the the The This to to towns towns towns underlit understanding understood. uneven urban urban use using using variation vegetation VIIRS/DNB was was was weak whereas with with with yet",
+      "container-title": [
+       "Remote Sensing"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         5
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.3389/feart.2026.2026280",
+      "title": [
+       "Downscaling electricity consumption estimation using NPP-VIIRS nighttime light data"
+      ],
+      "abstract": "(12.51% (2013–2023), (county-level (NPP-VIIRS) 0.70). 0.975 10 12.21% 14 146.6 153.6 2 2 2 2013–2023 2013–2023, 2013–2030 2023 2030, 21.37% 500 8.9 = a a a a a a a a a a a a a about absolute across adapts adds against against Analytically, and and and and and and and and and, anticipate assignment attains attains baseline baseline bases benchmark, between between brightness brightness calibrated calibrated calibrated calibrated capacity centroid centroid centroid-divergence centroid. China China, coarse comparable comparable comparison consumption consumption consumption consumption consumption consumption. contributes covariates. cumulative data dataset deep-learning demand demand, develops diagnostic displacement displacement distribution diverge. downscaled each electricity electricity electricity electricity emerges. energy energy ensemble error estimated estimates evidence expansion expected explicit fitted fold), for for for fourteen framework from from further Gansu geography geospatial giving gridded gridded gridded higher imagery Imaging in in in Infrared is is is is it it it It km km km, km. Lanzhou–Baiyin leave-one-city-out light light local locates m management mean measured Methodologically, model moved movement moves moves National near new nighttime nighttime nighttime-light–consumption observed observed of of of of of of of of official ongoing over Over panel Partnership–Visible percentage period planning, Polar-orbiting prefecture-level prefecture-level produce produces product projected projection provides Province, province-wide. published R R R Radiometer re-selected regional regionally regionally regions. regression regression relations remain remains renewable renewable-rich reshape resulting ridge ridge same sample scatter scenario, separation series. siting, socio-economic spatially Spatially, specification specifications. statistics study Suite surface surface test test than that that that that The the the the the The the the the the the the the the the The then This this to to to to to to too trajectory, Under under units units, Using western when where where widely widening within year-to-year yet zoned",
+      "container-title": [
+       "Frontiers in Earth Science"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         22
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1016/j.cities.2026.107460",
+      "title": [
+       "A spatiotemporal comparison of urban shrinkage in Chinese and American urban agglomerations: Evidence from nighttime light data (2012−2020)"
+      ],
+      "container-title": [
+       "Cities"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.3390/land15122447",
+      "title": [
+       "Measuring Late-Night Vitality in Chengdu Using NPP-VIIRS Nighttime Light Data: Spatiotemporal Patterns and Policy Responses"
+      ],
+      "abstract": "(CLCD). (LNV) (NPP-VIIRS) (NTL) (overpass (POIs) (UAR), 1:30 2018 2020, 2024 2024. 3:00 a a a a a.m. a.m.) across activity activity activity activity activity activity. after along an and and and and and and and and and approach approximately area areas as as as as as as associated axes, baseline, before between between by by Capturing case centers center–periphery central Chengdu, Chengdu’s China China, city City, city’s clusters commercial complete concentrated controlling Cover COVID-19 data Dataset declined designing development Development differentiated dispersed distinct district, districts, during economic Economic economy, effectiveness effects, efficiency empirical employment examines examining Finally, Financial fixed for for for for foundation gradient high high-LNV hubs. identifies Imaging in in in in in index Infrared insight integrating interest into introduced its its Land large late-night late-night late-night late-night late-night light LNV LNV LNV LNV Longquan major measuring midnight National new new nighttime nighttime nighttime nighttime of of of overlap pandemic, Park, Partnership period, persisted pixel points POIs, Polar-Orbiting policies policies. positively primary proposes proposes provides provides provision. proxy public Radiometer ratio rebounded recommendations regional remains research rose scales. service Software space spatial Spatially, spatiotemporal study study study study, subdistrict, such Suite Suomi support Taking Technological Temporally, the the The the the the the the the the the the this this this through throughout Tianfu time to to trajectory transportation types understudied. Urban urban urban use, Using validating values variations Visible vitality vitality was well which with with with year year, yet Zone,",
+      "container-title": [
+       "Land"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         13
+        ]
+       ]
+      },
+      "type": "journal-article"
+     }
+    ]
+   }
+  },
+  "openalex 10.21428/1f9c83c6.e4cc34a4": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.21428/1f9c83c6.e4cc34a4": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.21428/1f9c83c6.e4cc34a4": {},
+  "openalex 10.7312/ture22015-004": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.7312/ture22015-004": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.7312/ture22015-004": {}
+ }
+}

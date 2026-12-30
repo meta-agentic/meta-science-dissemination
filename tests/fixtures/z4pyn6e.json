@@ -1,0 +1,1951 @@
+{
+ "captured_at": "2026-12-30T20:08:22+00:00",
+ "item": {
+  "id": "science_news:5321e680963abf54",
+  "source_id": "science_news",
+  "title": "At world’s biggest AI conference, all eyes were on automated research",
+  "link": "https://www.science.org/content/article/world-s-biggest-ai-conference-all-eyes-were-automated-research",
+  "summary": "As “recursive self-improvement” in AI gains ground, researchers wonder whether other fields can follow",
+  "doi": "10.1126/science.z4pyn6e",
+  "author": "Celina Zhao",
+  "published_at": "2026-12-22T02:10:00+00:00",
+  "fetched_at": "2026-12-30T20:00:33+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.z4pyn6e",
+  "title": "At world’s biggest AI conference, all eyes were on automated research",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-12-22",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "A conference described as the world's biggest AI conference took place",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "At this conference, attention was focused on automated research",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "\"Recursive self-improvement\" in AI is gaining ground",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "Researchers wonder whether other fields can follow AI's lead on recursive self-improvement",
+   "type": "attribution",
+   "numbers": []
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": [
+    {
+     "doi": "https://doi.org/10.5281/zenodo.24520445",
+     "title": "Unf*ck the World for a Dollar",
+     "abstract_inverted_index": {
+      "The": [
+       0
+      ],
+      "book:": [
+       1
+      ],
+      "a": [
+       2
+      ],
+      "systems-level": [
+       3
+      ],
+      "diagnosis": [
+       4
+      ],
+      "of": [
+       5,
+       23
+      ],
+      "scarcity,": [
+       6
+      ],
+      "comfort": [
+       7
+      ],
+      "as": [
+       8
+      ],
+      "control,": [
+       9
+      ],
+      "and": [
+       10,
+       26
+      ],
+      "value": [
+       11,
+       25
+      ],
+      "mismeasurement,": [
+       12
+      ],
+      "followed": [
+       13
+      ],
+      "by": [
+       14
+      ],
+      "the": [
+       15,
+       21,
+       27
+      ],
+      "thesis": [
+       16
+      ],
+      "that": [
+       17,
+       30
+      ],
+      "entropy": [
+       18
+      ],
+      "reduction": [
+       19
+      ],
+      "is": [
+       20
+      ],
+      "unit": [
+       22
+      ],
+      "all": [
+       24
+      ],
+      "contribution": [
+       28
+      ],
+      "economy": [
+       29
+      ],
+      "tracks": [
+       31
+      ],
+      "what": [
+       32
+      ],
+      "actually": [
+       33
+      ],
+      "gets": [
+       34
+      ],
+      "done.": [
+       35
+      ],
+      "By": [
+       36
+      ],
+      "Randall": [
+       37
+      ],
+      "Gossett": [
+       38
+      ],
+      "with": [
+       39
+      ],
+      "Perplexity": [
+       40
+      ],
+      "Computer.": [
+       41
+      ]
+     },
+     "publication_date": "2026-11-25",
+     "type": "book",
+     "primary_location": {
+      "source": {
+       "display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.3389/feduc.2026.2004090",
+     "title": "Beyond written responses: multimodal artifacts as tools for deep reflection in preservice teacher learning",
+     "abstract_inverted_index": {
+      "Introduction": [
+       0
+      ],
+      "Reflective": [
+       1
+      ],
+      "practice": [
+       2
+      ],
+      "in": [
+       3,
+       41,
+       136,
+       198
+      ],
+      "teacher": [
+       4
+      ],
+      "preparation": [
+       5
+      ],
+      "has": [
+       6
+      ],
+      "typically": [
+       7
+      ],
+      "been": [
+       8
+      ],
+      "treated": [
+       9
+      ],
+      "as": [
+       10
+      ],
+      "a": [
+       11,
+       72
+      ],
+      "written": [
+       12,
+       42
+      ],
+      "act,": [
+       13
+      ],
+      "yet": [
+       14
+      ],
+      "multimodality": [
+       15
+      ],
+      "theory": [
+       16
+      ],
+      "suggests": [
+       17
+      ],
+      "that": [
+       18,
+       180
+      ],
+      "meaning": [
+       19
+      ],
+      "making": [
+       20
+      ],
+      "is": [
+       21
+      ],
+      "not": [
+       22,
+       148,
+       184
+      ],
+      "confined": [
+       23
+      ],
+      "to": [
+       24,
+       103,
+       150,
+       158,
+       175,
+       197
+      ],
+      "language": [
+       25
+      ],
+      "alone.": [
+       26
+      ],
+      "This": [
+       27
+      ],
+      "study": [
+       28
+      ],
+      "examined": [
+       29
+      ],
+      "whether,": [
+       30
+      ],
+      "and": [
+       31,
+       91,
+       97,
+       109,
+       126,
+       164
+      ],
+      "how,": [
+       32
+      ],
+      "preservice": [
+       33,
+       65,
+       187
+      ],
+      "teachers'": [
+       34
+      ],
+      "reflective": [
+       35,
+       81,
+       200
+      ],
+      "thinking": [
+       36,
+       166,
+       191
+      ],
+      "differs": [
+       37
+      ],
+      "when": [
+       38
+      ],
+      "they": [
+       39,
+       178,
+       195
+      ],
+      "reflect": [
+       40
+      ],
+      "(monomodal)": [
+       43
+      ],
+      "versus": [
+       44
+      ],
+      "multimodal": [
+       45,
+       113,
+       139,
+       145
+      ],
+      "formats.": [
+       46
+      ],
+      "Methods": [
+       47
+      ],
+      "In": [
+       48
+      ],
+      "an": [
+       49
+      ],
+      "exploratory": [
+       50
+      ],
+      "multiple": [
+       51
+      ],
+      "case": [
+       52
+      ],
+      "study,": [
+       53
+      ],
+      "we": [
+       54,
+       83
+      ],
+      "analyzed": [
+       55
+      ],
+      "24": [
+       56
+      ],
+      "reflections": [
+       57,
+       87,
+       101,
+       114
+      ],
+      "(14": [
+       58
+      ],
+      "written,": [
+       59
+      ],
+      "10": [
+       60
+      ],
+      "multimodal)": [
+       61
+      ],
+      "produced": [
+       62
+      ],
+      "by": [
+       63
+      ],
+      "two": [
+       64,
+       68
+      ],
+      "teachers": [
+       66,
+       188
+      ],
+      "across": [
+       67,
+       95
+      ],
+      "consecutive": [
+       69
+      ],
+      "semesters": [
+       70
+      ],
+      "of": [
+       71,
+       80,
+       162
+      ],
+      "practicum": [
+       73
+      ],
+      "course.": [
+       74
+      ],
+      "Using": [
+       75
+      ],
+      "Larrivee's": [
+       76
+      ],
+      "(2008)": [
+       77
+      ],
+      "four-level": [
+       78
+      ],
+      "framework": [
+       79
+      ],
+      "practice,": [
+       82
+      ],
+      "coded": [
+       84
+      ],
+      "each": [
+       85,
+       89
+      ],
+      "participant's": [
+       86,
+       138
+      ],
+      "within": [
+       88
+      ],
+      "mode": [
+       90,
+       176,
+       181
+      ],
+      "then": [
+       92
+      ],
+      "compared": [
+       93
+      ],
+      "patterns": [
+       94,
+       171
+      ],
+      "modes": [
+       96
+      ],
+      "cases.": [
+       98
+      ],
+      "Results": [
+       99
+      ],
+      "Written": [
+       100
+      ],
+      "tended": [
+       102
+      ],
+      "remain": [
+       104
+      ],
+      "oriented": [
+       105
+      ],
+      "toward": [
+       106,
+       120
+      ],
+      "personal": [
+       107
+      ],
+      "anxiety": [
+       108
+      ],
+      "logistical": [
+       110
+      ],
+      "description,": [
+       111
+      ],
+      "whereas": [
+       112
+      ],
+      "more": [
+       115,
+       155,
+       167
+      ],
+      "often": [
+       116
+      ],
+      "directed": [
+       117
+      ],
+      "attention": [
+       118
+      ],
+      "outward,": [
+       119
+      ],
+      "instructional": [
+       121
+      ],
+      "design,": [
+       122
+      ],
+      "the": [
+       123,
+       152
+      ],
+      "school": [
+       124
+      ],
+      "environment,": [
+       125
+      ],
+      "ethical": [
+       127
+      ],
+      "implications": [
+       128
+      ],
+      "for": [
+       129
+      ],
+      "students.": [
+       130
+      ],
+      "No": [
+       131
+      ],
+      "pre-reflective": [
+       132
+      ],
+      "units": [
+       133
+      ],
+      "were": [
+       134
+      ],
+      "identified": [
+       135
+      ],
+      "one": [
+       137
+      ],
+      "reflections.": [
+       140
+      ],
+      "Discussion": [
+       141
+      ],
+      "For": [
+       142
+      ],
+      "these": [
+       143,
+       170
+      ],
+      "participants,": [
+       144
+      ],
+      "reflection": [
+       146
+      ],
+      "appeared": [
+       147
+      ],
+      "simply": [
+       149
+      ],
+      "make": [
+       151,
+       159
+      ],
+      "same": [
+       153
+      ],
+      "insights": [
+       154
+      ],
+      "vivid": [
+       156
+      ],
+      "but": [
+       157,
+       192
+      ],
+      "certain": [
+       160
+      ],
+      "forms": [
+       161
+      ],
+      "pedagogical": [
+       163
+      ],
+      "critical": [
+       165
+      ],
+      "accessible.": [
+       168
+      ],
+      "Although": [
+       169
+      ],
+      "cannot": [
+       172
+      ],
+      "be": [
+       173
+      ],
+      "attributed": [
+       174
+      ],
+      "alone,": [
+       177
+      ],
+      "suggest": [
+       179
+      ],
+      "may": [
+       182
+      ],
+      "shape": [
+       183
+      ],
+      "only": [
+       185
+      ],
+      "how": [
+       186
+      ],
+      "express": [
+       189
+      ],
+      "their": [
+       190,
+       199
+      ],
+      "also": [
+       193
+      ],
+      "what": [
+       194
+      ],
+      "attend": [
+       196
+      ],
+      "process.": [
+       201
+      ]
+     },
+     "publication_date": "2026-12-28",
+     "type": "article",
+     "primary_location": {
+      "source": {
+       "display_name": "Frontiers in Education"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.83197/3",
+     "title": "Called to community: exploring relationship-oriented leadership and flourishing in the lived experiences of Ontario Christian school leaders through crisis and calm",
+     "abstract_inverted_index": {
+      "The": [
+       0,
+       20
+      ],
+      "COVID-19": [
+       1,
+       45
+      ],
+      "pandemic": [
+       2
+      ],
+      "disrupted": [
+       3
+      ],
+      "educational": [
+       4,
+       310,
+       328
+      ],
+      "systems": [
+       5
+      ],
+      "worldwide,": [
+       6
+      ],
+      "placing": [
+       7
+      ],
+      "unprecedented": [
+       8
+      ],
+      "demands": [
+       9
+      ],
+      "on": [
+       10
+      ],
+      "school": [
+       11,
+       37,
+       121,
+       238,
+       342
+      ],
+      "leaders": [
+       12,
+       55,
+       343
+      ],
+      "to": [
+       13,
+       29,
+       49,
+       85,
+       176,
+       327
+      ],
+      "navigate": [
+       14,
+       344
+      ],
+      "uncertainty": [
+       15
+      ],
+      "while": [
+       16
+      ],
+      "sustaining": [
+       17
+      ],
+      "community": [
+       18
+      ],
+      "flourishing.": [
+       19
+      ],
+      "purpose": [
+       21
+      ],
+      "of": [
+       22,
+       82,
+       154,
+       235,
+       286,
+       302,
+       308,
+       318
+      ],
+      "this": [
+       23,
+       124
+      ],
+      "narrative": [
+       24
+      ],
+      "inquiry": [
+       25
+      ],
+      "research": [
+       26
+      ],
+      "study": [
+       27,
+       313
+      ],
+      "was": [
+       28,
+       64,
+       128,
+       136,
+       162
+      ],
+      "examine": [
+       30
+      ],
+      "how": [
+       31,
+       340
+      ],
+      "relationship-oriented": [
+       32,
+       126,
+       241
+      ],
+      "leadership": [
+       33,
+       63,
+       127,
+       141,
+       195,
+       209,
+       242,
+       250,
+       261,
+       272,
+       323,
+       329
+      ],
+      "among": [
+       34
+      ],
+      "Ontario": [
+       35,
+       72,
+       119
+      ],
+      "Christian": [
+       36,
+       73,
+       120,
+       237,
+       309,
+       341
+      ],
+      "principals": [
+       38,
+       70,
+       122
+      ],
+      "fostered": [
+       39
+      ],
+      "flourishing": [
+       40,
+       278,
+       350
+      ],
+      "during": [
+       41
+      ],
+      "and": [
+       42,
+       57,
+       109,
+       151,
+       203,
+       214,
+       218,
+       257,
+       270,
+       295,
+       298,
+       321,
+       325,
+       346
+      ],
+      "after": [
+       43
+      ],
+      "the": [
+       44,
+       58,
+       80,
+       83,
+       117,
+       145,
+       185,
+       190,
+       233,
+       299,
+       306
+      ],
+      "pandemic,": [
+       46
+      ],
+      "with": [
+       47,
+       149
+      ],
+      "attention": [
+       48
+      ],
+      "both": [
+       50
+      ],
+      "virtue-based": [
+       51
+      ],
+      "formation": [
+       52
+      ],
+      "that": [
+       53,
+       156,
+       173,
+       193
+      ],
+      "shaped": [
+       54,
+       253
+      ],
+      "internally": [
+       56,
+       133
+      ],
+      "ecological": [
+       59
+      ],
+      "dynamics": [
+       60
+      ],
+      "through": [
+       61,
+       79,
+       200,
+       216,
+       254,
+       265
+      ],
+      "which": [
+       62,
+       92
+      ],
+      "relationally": [
+       65,
+       335
+      ],
+      "enacted.": [
+       66
+      ],
+      "I": [
+       67
+      ],
+      "interviewed": [
+       68
+      ],
+      "eleven": [
+       69,
+       118
+      ],
+      "from": [
+       71,
+       232
+      ],
+      "schools,": [
+       74
+      ],
+      "examining": [
+       75
+      ],
+      "their": [
+       76,
+       208
+      ],
+      "lived": [
+       77,
+       322
+      ],
+      "experiences": [
+       78
+      ],
+      "lens": [
+       81
+      ],
+      "Called": [
+       84
+      ],
+      "Community": [
+       86
+      ],
+      "Leadership": [
+       87,
+       94,
+       99,
+       104,
+       110
+      ],
+      "Framework—a": [
+       88
+      ],
+      "four-tier": [
+       89
+      ],
+      "theoretical": [
+       90
+      ],
+      "framework": [
+       91,
+       337
+      ],
+      "encompassed": [
+       93
+      ],
+      "Calling": [
+       95
+      ],
+      "–": [
+       96,
+       101,
+       106,
+       112
+      ],
+      "Soul": [
+       97
+      ],
+      "(Faith),": [
+       98
+      ],
+      "Identity": [
+       100
+      ],
+      "Heart": [
+       102
+      ],
+      "(Love),": [
+       103
+      ],
+      "Practices": [
+       105
+      ],
+      "Head": [
+       107
+      ],
+      "(Hope),": [
+       108
+      ],
+      "Outcomes": [
+       111
+      ],
+      "Hands": [
+       113
+      ],
+      "(Good": [
+       114
+      ],
+      "Works).": [
+       115
+      ],
+      "Among": [
+       116
+      ],
+      "in": [
+       123,
+       144,
+       147,
+       276
+      ],
+      "study,": [
+       125
+      ],
+      "consistently": [
+       129,
+       206
+      ],
+      "described": [
+       130,
+       140,
+       163,
+       207
+      ],
+      "as": [
+       131,
+       142,
+       165,
+       169,
+       189,
+       210,
+       288
+      ],
+      "formed": [
+       132,
+       244
+      ],
+      "before": [
+       134,
+       245
+      ],
+      "it": [
+       135,
+       182,
+       246
+      ],
+      "enacted": [
+       137
+      ],
+      "externally.": [
+       138
+      ],
+      "Participants": [
+       139,
+       205
+      ],
+      "beginning": [
+       143
+      ],
+      "soul,": [
+       146
+      ],
+      "communion": [
+       148
+      ],
+      "God": [
+       150
+      ],
+      "a": [
+       152,
+       170,
+       315,
+       333
+      ],
+      "sense": [
+       153
+      ],
+      "calling": [
+       155
+      ],
+      "anchored": [
+       157
+      ],
+      "them": [
+       158,
+       175
+      ],
+      "amid": [
+       159,
+       268
+      ],
+      "uncertainty.": [
+       160
+      ],
+      "Faith": [
+       161
+      ],
+      "not": [
+       164
+      ],
+      "eliminating": [
+       166
+      ],
+      "ambiguity": [
+       167
+      ],
+      "but": [
+       168
+      ],
+      "stabilizing": [
+       171
+      ],
+      "orientation": [
+       172
+      ],
+      "enabled": [
+       174,
+       194
+      ],
+      "absorb": [
+       177
+      ],
+      "communal": [
+       178,
+       219,
+       277
+      ],
+      "fear": [
+       179
+      ],
+      "without": [
+       180
+      ],
+      "transmitting": [
+       181
+      ],
+      "back": [
+       183
+      ],
+      "into": [
+       184
+      ],
+      "system.": [
+       186
+      ],
+      "Trust": [
+       187
+      ],
+      "emerged": [
+       188,
+       231
+      ],
+      "relational": [
+       191,
+       255,
+       289
+      ],
+      "currency": [
+       192
+      ],
+      "influence,": [
+       196
+      ],
+      "requiring": [
+       197
+      ],
+      "patient": [
+       198
+      ],
+      "development": [
+       199
+      ],
+      "presence,": [
+       201
+      ],
+      "consistency,": [
+       202
+      ],
+      "integrity.": [
+       204
+      ],
+      "relational,": [
+       211
+      ],
+      "morally": [
+       212
+      ],
+      "grounded,": [
+       213
+      ],
+      "sustained": [
+       215,
+       264
+      ],
+      "presence": [
+       217,
+       267
+      ],
+      "endurance": [
+       220
+      ],
+      "rather": [
+       221,
+       279
+      ],
+      "than": [
+       222,
+       280
+      ],
+      "technical": [
+       223
+      ],
+      "certainty": [
+       224
+      ],
+      "or": [
+       225
+      ],
+      "positional": [
+       226
+      ],
+      "authority.": [
+       227
+      ],
+      "Four": [
+       228
+      ],
+      "central": [
+       229
+      ],
+      "conclusions": [
+       230
+      ],
+      "perspectives": [
+       234
+      ],
+      "participating": [
+       236
+      ],
+      "leaders:": [
+       239
+      ],
+      "(1)": [
+       240
+      ],
+      "is": [
+       243,
+       247,
+       252
+      ],
+      "performed;": [
+       248
+      ],
+      "(2)": [
+       249
+      ],
+      "identity": [
+       251
+      ],
+      "trust": [
+       256,
+       287
+      ],
+      "emotional": [
+       258
+      ],
+      "attunement;": [
+       259
+      ],
+      "(3)": [
+       260
+      ],
+      "practices": [
+       262
+      ],
+      "are": [
+       263,
+       274
+      ],
+      "hope-filled": [
+       266
+      ],
+      "uncertainty;": [
+       269
+      ],
+      "(4)": [
+       271
+      ],
+      "outcomes": [
+       273
+      ],
+      "measured": [
+       275
+      ],
+      "institutional": [
+       281,
+       293
+      ],
+      "metrics": [
+       282
+      ],
+      "alone.": [
+       283
+      ],
+      "Cross-cutting": [
+       284
+      ],
+      "themes": [
+       285
+      ],
+      "currency,": [
+       290
+      ],
+      "tension": [
+       291
+      ],
+      "between": [
+       292
+      ],
+      "pressure": [
+       294
+      ],
+      "pastoral": [
+       296
+      ],
+      "care,": [
+       297
+      ],
+      "formative": [
+       300
+      ],
+      "role": [
+       301
+      ],
+      "crisis": [
+       303
+      ],
+      "further": [
+       304
+      ],
+      "revealed": [
+       305
+      ],
+      "complexity": [
+       307,
+       345
+      ],
+      "leadership.": [
+       311
+      ],
+      "This": [
+       312
+      ],
+      "represents": [
+       314
+      ],
+      "reflective": [
+       316
+      ],
+      "culmination": [
+       317
+      ],
+      "practice,": [
+       319
+      ],
+      "scholarship,": [
+       320
+      ],
+      "experience": [
+       324
+      ],
+      "contributes": [
+       326
+      ],
+      "scholarship": [
+       330
+      ],
+      "by": [
+       331
+      ],
+      "articulating": [
+       332
+      ],
+      "virtue-based,": [
+       334
+      ],
+      "grounded": [
+       336
+      ],
+      "for": [
+       338,
+       349
+      ],
+      "understanding": [
+       339
+      ],
+      "create": [
+       347
+      ],
+      "conditions": [
+       348
+      ],
+      "together.": [
+       351
+      ]
+     },
+     "publication_date": "2026-12-01",
+     "type": "dissertation",
+     "primary_location": {
+      "source": {
+       "display_name": "QSpace (Queen's University Library)"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.1145/3857972",
+     "title": "When Data Becomes Judgment: Misaligned Interpretations and Accountability in Food Delivery Platforms",
+     "abstract_inverted_index": {
+      "Food": [
+       0
+      ],
+      "delivery": [
+       1,
+       22,
+       59
+      ],
+      "platforms": [
+       2,
+       166
+      ],
+      "mediate": [
+       3
+      ],
+      "service": [
+       4
+      ],
+      "encounters": [
+       5
+      ],
+      "through": [
+       6
+      ],
+      "real-time": [
+       7,
+       40
+      ],
+      "tracking": [
+       8,
+       42,
+       134,
+       139
+      ],
+      "data.": [
+       9
+      ],
+      "While": [
+       10
+      ],
+      "presented": [
+       11
+      ],
+      "as": [
+       12
+      ],
+      "objective,": [
+       13
+      ],
+      "such": [
+       14
+      ],
+      "data": [
+       15,
+       90
+      ],
+      "often": [
+       16
+      ],
+      "obscures": [
+       17
+      ],
+      "the": [
+       18,
+       45,
+       121,
+       147,
+       165,
+       169
+      ],
+      "situational": [
+       19
+      ],
+      "constraints": [
+       20
+      ],
+      "shaping": [
+       21
+      ],
+      "work,": [
+       23
+      ],
+      "producing": [
+       24
+      ],
+      "systematic": [
+       25
+      ],
+      "misalignments": [
+       26
+      ],
+      "between": [
+       27
+      ],
+      "user": [
+       28
+      ],
+      "perception": [
+       29
+      ],
+      "and": [
+       30,
+       53,
+       76
+      ],
+      "courier": [
+       31,
+       83
+      ],
+      "experience.": [
+       32
+      ],
+      "This": [
+       33
+      ],
+      "study": [
+       34
+      ],
+      "presents": [
+       35
+      ],
+      "a": [
+       36,
+       70,
+       92,
+       118
+      ],
+      "socio-technical": [
+       37
+      ],
+      "analysis": [
+       38
+      ],
+      "of": [
+       39,
+       82,
+       94,
+       124,
+       146
+      ],
+      "mobile": [
+       41
+      ],
+      "systems": [
+       43
+      ],
+      "in": [
+       44,
+       88,
+       98
+      ],
+      "wild.": [
+       46
+      ],
+      "Through": [
+       47
+      ],
+      "semi-structured": [
+       48
+      ],
+      "interviews": [
+       49
+      ],
+      "with": [
+       50
+      ],
+      "23": [
+       51
+      ],
+      "users": [
+       52,
+       67
+      ],
+      "17": [
+       54
+      ],
+      "couriers": [
+       55,
+       86
+      ],
+      "on": [
+       56
+      ],
+      "Chinese": [
+       57
+      ],
+      "food": [
+       58
+      ],
+      "platforms,": [
+       60
+      ],
+      "we": [
+       61
+      ],
+      "identify": [
+       62
+      ],
+      "two": [
+       63
+      ],
+      "interrelated": [
+       64
+      ],
+      "dynamics.": [
+       65
+      ],
+      "First,": [
+       66
+      ],
+      "operate": [
+       68
+      ],
+      "within": [
+       69
+      ],
+      "data-as-behavior": [
+       71
+      ],
+      "interpretive": [
+       72
+      ],
+      "framework,": [
+       73
+      ],
+      "translating": [
+       74
+      ],
+      "spatial": [
+       75
+      ],
+      "temporal": [
+       77
+      ],
+      "anomalies": [
+       78
+      ],
+      "into": [
+       79
+      ],
+      "moralized": [
+       80
+      ],
+      "judgments": [
+       81
+      ],
+      "negligence.": [
+       84
+      ],
+      "Second,": [
+       85
+      ],
+      "engage": [
+       87
+      ],
+      "anticipatory": [
+       89
+      ],
+      "management,": [
+       91
+      ],
+      "form": [
+       93
+      ],
+      "hidden": [
+       95
+      ],
+      "digital": [
+       96
+      ],
+      "labor": [
+       97
+      ],
+      "which": [
+       99
+      ],
+      "they": [
+       100
+      ],
+      "reshape": [
+       101
+      ],
+      "their": [
+       102
+      ],
+      "physical": [
+       103
+      ],
+      "behavior": [
+       104
+      ],
+      "to": [
+       105,
+       164,
+       172
+      ],
+      "produce": [
+       106
+      ],
+      "interface-legible": [
+       107
+      ],
+      "trajectories": [
+       108
+      ],
+      "rather": [
+       109,
+       128
+      ],
+      "than": [
+       110,
+       129
+      ],
+      "physically": [
+       111
+      ],
+      "optimal": [
+       112
+      ],
+      "ones.": [
+       113
+      ],
+      "Together,": [
+       114
+      ],
+      "these": [
+       115
+      ],
+      "findings": [
+       116
+      ],
+      "expose": [
+       117
+      ],
+      "burden-shifting": [
+       119
+      ],
+      "mechanism—characterizing": [
+       120
+      ],
+      "systemic": [
+       122
+      ],
+      "outcomes": [
+       123
+      ],
+      "decontextualized": [
+       125
+      ],
+      "interface": [
+       126
+      ],
+      "design": [
+       127,
+       152
+      ],
+      "explicit": [
+       130
+      ],
+      "designer": [
+       131
+      ],
+      "intent—in": [
+       132
+      ],
+      "current": [
+       133,
+       138
+      ],
+      "architectures,": [
+       135
+      ],
+      "demonstrating": [
+       136
+      ],
+      "how": [
+       137
+      ],
+      "architectures": [
+       140
+      ],
+      "leave": [
+       141
+      ],
+      "gig": [
+       142
+      ],
+      "workers": [
+       143,
+       163
+      ],
+      "bearing": [
+       144
+      ],
+      "much": [
+       145
+      ],
+      "explanatory": [
+       148,
+       159
+      ],
+      "burden.": [
+       149
+      ],
+      "We": [
+       150
+      ],
+      "propose": [
+       151
+      ],
+      "directions": [
+       153
+      ],
+      "toward": [
+       154
+      ],
+      "contextual": [
+       155
+      ],
+      "transparency,": [
+       156
+      ],
+      "redistributing": [
+       157
+      ],
+      "this": [
+       158
+      ],
+      "burden": [
+       160
+      ],
+      "from": [
+       161
+      ],
+      "individual": [
+       162
+      ],
+      "that": [
+       167
+      ],
+      "possess": [
+       168
+      ],
+      "logistical": [
+       170
+      ],
+      "context": [
+       171
+      ],
+      "bear": [
+       173
+      ],
+      "it.": [
+       174
+      ]
+     },
+     "publication_date": "2026-12-11",
+     "type": "article",
+     "primary_location": {
+      "source": {
+       "display_name": "Proceedings of the ACM on Interactive, Mobile, Wearable and Ubiquitous Technologies"
+      }
+     }
+    }
+   ]
+  }
+ }
+}

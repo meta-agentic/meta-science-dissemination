@@ -27,7 +27,7 @@ paywalled article is something you read yourself, in a browser, as a person.
 | Stage | What it decides | How |
 |---|---|---|
 | `fetch` | what is new | publisher RSS, polite delays, stable IDs |
-| `bind` | which paper the story is about | OpenAlex then Crossref, scored, `bound` / `weak` / `unbound` |
+| `bind` | which paper the story is about | OpenAlex then Crossref; missing abstracts looked up in Crossref, Europe PMC and Semantic Scholar; scored, `bound` / `weak` / `unbound` |
 | `corroborate` | who else is reporting it | title similarity in a date window, weighted by independence |
 | `claims` | what is actually being asserted | model proposes, Python verifies |
 | `hype` | what the story is not telling you | deterministic rules over abstract vs headline |
@@ -38,8 +38,11 @@ paywalled article is something you read yourself, in a browser, as a person.
 
 The Science news feed carries the DOI of the *news article*, never of the
 underlying study. So the primary source has to be found: salient headline terms
-are queried against OpenAlex within a date window around publication, and
-candidates are scored on title overlap, abstract overlap, date proximity and
+are queried against OpenAlex within a date window around publication. A
+leading candidate without an abstract is looked up in the other open
+catalogues before it is judged. Text too short to be an abstract does not count
+as one, because a news story's standfirst is sometimes filed in that field.
+Candidates are scored on title overlap, abstract overlap, date proximity and
 venue plausibility. Above `bound_threshold` the paper is considered identified;
 between the thresholds it is `weak`; below, the item is `unbound` and carries no
 abstract — so its quantity claims cannot be verified and it will not be
@@ -141,6 +144,16 @@ and is gitignored.
 The tests cover the verification layer and the gate — the parts that decide
 what gets published. The prose generator is not unit-tested, because its output
 is constrained by what those functions let through.
+
+`tests/fixtures/` holds real news items with the catalogue answers and claims
+captured for them. The `test_corpus_*` modules run the whole analysis over them
+offline and check that no story confirms itself, that claims are verified only
+against an abstract, and that the gate says both yes and no. To refresh the
+items by hand, from the live feeds and catalogues:
+
+```bash
+.venv/bin/python scripts/capture_fixtures.py --feed
+```
 
 ## Licence
 

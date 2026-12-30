@@ -1,0 +1,974 @@
+{
+ "captured_at": "2026-12-30T20:10:21+00:00",
+ "item": {
+  "id": "science_news:f58feb38e1be2b5a",
+  "source_id": "science_news",
+  "title": "Bernie Sanders aims to ban AI ‘superintelligence.’ But experts can’t agree on what the term means",
+  "link": "https://www.science.org/content/article/bernie-sanders-aims-ban-ai-superintelligence-experts-can-t-agree-what-term-means",
+  "summary": "The proposed ban would come with tough penalties, but the path through Congress is uncertain",
+  "doi": "10.1126/science.z86clp5",
+  "author": "Tom Howarth",
+  "published_at": "2026-09-04T03:10:00+00:00",
+  "fetched_at": "2026-09-06T11:34:12+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.z86clp5",
+  "title": "Bernie Sanders aims to ban AI ‘superintelligence.’ But experts can’t agree on what the term means",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-09-04",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "Bernie Sanders aims to ban AI 'superintelligence'",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "Experts cannot agree on what the term 'superintelligence' means",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "The proposed ban would come with tough penalties",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "The path through Congress for the proposed ban is uncertain",
+   "type": "attribution",
+   "numbers": []
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": []
+  },
+  "crossref search": {
+   "message": {
+    "items": [
+     {
+      "DOI": "10.1126/science.z86clp5",
+      "title": [
+       "Bernie Sanders aims to ban AI ‘superintelligence.’ But experts can’t agree on what the term means"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         4
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.3390/superintelligence1020013",
+      "title": [
+       "Artificial Intelligence: A Journey Through History and Ideas, from Symbolic Thought to Advanced Superintelligence"
+      ],
+      "abstract": "(AGI) (AI) 1950 2024–2026 2025 79 a A a a a about above acquisition acquisition, across advanced agentic agents, AGI, AI AI, alignment, all an analysis and and and and and and and and and and and and and and and and approach architecture argues article Artificial artificial autonomous became became become bottleneck by claims coded codes common-sense complete computation, compute, compute, conceptual conceptual converted core current cybernetics, cycles data data dataset. deep deeper. differs discussed do each earlier engineering era evaluation, evidence evidence evolution examines expert explicit exposed, extend feature field for formal foundation foundations frame from from from from general generative governance. has has have historical–conceptual hybridization idea, in in inclusion institutional intelligence intelligence is is it: its its knowledge language large learning, learning, lens limitation limitation, linear logic, milestone milestones modeling models, models, models, more much neural neurosymbolic not, of of of of often on ones, optimism, paradigm paradigm, paradigms pattern, powerful pre-disciplinary predecessor problem. problems progression provides quantify rather rather reasoning reasoning reasoning. recent recombination, recurring relevance reliability removing reorientation, review review right roots rule, scaling scoping shows shows specification stalls statistical succeeds success, superintelligence, symbolic systems systems, systems, systems, systems. technical technical technical test-time than than that that that that the the the the the the The the the they This this through through through to to toward Training-compute transition type, Using verification where where why with year, yet",
+      "container-title": [
+       "Journal of Superintelligence"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         15
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1177/20563051261495196",
+      "title": [
+       "Do Experts Agree About Misinformation? Evidence From Three Annual Surveys"
+      ],
+      "abstract": "(2023: 2024: 2025, 2025: 25% 262; 40% 413; 442; 60% 76 = = = a a a about about About About about across across across agree agreed agreed agreed agreed agreement Agreement agreement agreement also among among among and and and and and and and and and and and and and annual as background: become behavior behavioral believe between between by by claims claims communication consensus consequential countries countries). countries, developed developing disagreement discipline. distinguished divide do drew effects environment Environment examine expert Expert experts experts experts experts experts experts, falsehoods faster geography half has have higher higher How impact In increase influence information Information International is is is is its lower media misinformation misinformation misinformation misinformation misinformation misinformation misinformation misinformation? misinformed misperception more more much N N N of of of on on on on on on on on online; only over over Overall Panel partial, people people persistent political popular prevalence primarily problem. readily researchers respondent revealed saw scale, scholars. scientists scientists, see seven severity. shaped sharpest skeptical, social social some spanning spread spread, stable statements STEM substantial survey surveys than than than than that that that that that that the the the the the The they those those three time. time; to truth varied varied varies was was waves waves. We what who widely widespread widespread. with with",
+      "container-title": [
+       "Social Media + Society"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1177/0160323x261507996",
+      "title": [
+       "What Do Property Tax Experts Actually Agree On? Evidence from the ABFM Expert Panel Survey"
+      ],
+      "abstract": "2025 A a about agreement agrees alternatives, an and and and and and are as assessment Association At base Budgeting budgeting burdens caution companion comparatively confidence consensus counsels descriptively, divides eliminate eliminating evidence expert fairness. federal Field finance Financial flags for For for four fourteen governments grown hard-to-replace have impair in including including index is is is it it its least legislators, less, less, lever local local local main Management more nine not Note officials, on on or over panel panel panel panel property property proposals propositions, propositions, propositions, public quality quickly. rated reaches reasoning. regressive replacing reporting reports restrict scholars settled. six states strong suggesting Tastle–Wierman tax tax tax tax. tax; than that that the the the the the the the the their thirteen This to too transparent, Using weighing whether whether which would written",
+      "container-title": [
+       "State and Local Government Review"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         13
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.65553/brlr.260105",
+      "title": [
+       "Which Vocabulary Teacher Competencies do Experts Agree on? A fuzzy Delphi Evaluation of the Vocabulary Teachers' Competencies Framework"
+      ],
+      "abstract": "(CV (CV (CV) (M (Professional (VTC) (W .001). .137, .15), .30). 1 18 18 2. 3 3.4, 41 5.0, 5.61). 55 7-point < < = = a a a achieved across aggregated all All and and and and and and and and and as as assessed assessment. before brief But but Capabilities) coefficient collaboration. Competencies competencies competencies competencies Competency concordance consensus consensus consensus consensus converted core cross-curricular defuzzified defuzzified, Delphi dependent dispersed Domain Domains domains domains. Eleven evaluation expert experts Experts findings for four framework framework. fuzzy fuzzy G high However, importance important in indicators indicators indicators indicators indicators institutional is it Kendall’s knowledge low low-consensus lowest moderate most need numbers, of of of on on only operationalise operationalised opportunity overall Overall p presents proposed rated rated Ratings ratings. reached received redefinition report round scale. significant single skills Socio-Cultural specifies stable structured suggest support Teachers’ that that The the the the the the the The the the This three three three threshold to triangular Twenty-one used validation. variation Vocabulary VTC W. was was was weak were with without ≥ ≥",
+      "container-title": [
+       "Brief Reports in Language Research"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         16
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.58859/resla.1545",
+      "title": [
+       "Evaluación de la factualidad en español: ¿hay acuerdo entre expertos y no expertos?",
+       "Assessing factuality in Spanish: do experts and non-experts agree?"
+      ],
+      "abstract": "a) algo ampliamente anotadores anotados anotar anterior, apropiado arrojar automáticamente b) c) características comprensión considera corpus corpus cuenta cómo cómo de de de de de de de de de de de de de de de Decidir del desarrollar detección detecten determinar diferentes difieren. edad el el el embargo, en en en en es es es es es: esfuerzos español español Esta este estudiada estudiado estudio estudios evaluar expertos expertos expertos expertos expertos, explorar factor factualidad factualidad factualidad factualidad; factualidad; factulidad falsas. grado ha ha hablantes han hecho hechos herramientas informantes informantes informantes inglés interpretaciones interpretan La la la la la La la la las las las las lenguaje lo los los los luz marcadores mayoría muchos muy natural. no no no no no, noticias o o o objetivo ocurren para para para poco. por por principales que que que razones realizado realizados relevante se se se si si si sido sin situaciones situación sobre son Teniendo texto un un un una una usan uso vericidad vericidad. vitales y y y y y y y",
+      "container-title": [
+       "Revista Española de Lingüística Aplicada/Spanish Journal of Applied Linguistics"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         15
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.66709/news-331281",
+      "title": [
+       "Global experts gather in Sri Lanka for historic first World Congress on Snakes"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         30
+        ]
+       ]
+      },
+      "type": "posted-content",
+      "abstract": null
+     },
+     {
+      "DOI": "10.66709/news-331249",
+      "title": [
+       "Illegal wildlife continues to slip through Canada’s borders. Experts explain how"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         30
+        ]
+       ]
+      },
+      "type": "posted-content",
+      "abstract": null
+     },
+     {
+      "DOI": "10.70777/si.v3i4.18909",
+      "title": [
+       "Detecting Multi-Agent Collusion Through Multi-Agent Interpretability"
+      ],
+      "abstract": "0.99 1.00 2 229 a a a a a a Across across activation activations additional agents. alongside an an analysis and and and are as as as AUROC based benchmark best both both but capture ceiling collusion collusion collusion collusion collusion collusion collusion collusion collusion. collusion. collusive committee complementary composite consistent coordination deception, deliberations deployments. derives detecting detection detection detection detector detector distribution dominates emergent emergent emergent, empirically environment environment, environments environments, environments. episodes establish evaluate evaluate evaluate evaluating every evidence fail find find fitted for for for for four framework from from fully group-level HELIOS, heuristic heuristics heuristics highlighting holdout hypothesis impose in In in indicating inference instructed instructed instructed, Internal interpretability introduces is is joint known known literature may may method model model models, monitoring monitoring monitoring monitors most multi-agent multi-agent multi-agent multi-agent multiple NARCBench NARCBench's NARCBench, need no no Non-verbalised not Notably, novel of of on on on on on one only open-weight or or our our over Overall, paper partial per-agent performance phenomena powerful principled probes probes provide rather reaches risks. secret sensors, separate. setting. shift. signals. single single-agent statistic statistics statistics statistics steganographic subgroup such such surface task task tasks, technique, test testing than that that that that the the the the the then then there these these third-party This this to to to to to to to to to transcript transcript-level transcript. transfer transfer transfer transferred ultimately under universally unknown unprimed Using verbalise we We We We we when while with with within zero-shot",
+      "container-title": [
+       "SuperIntelligence - Robotics - Safety &amp; Alignment"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         27
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1061/9780784486993.109",
+      "title": [
+       "Differences in SIF Risk Perceptions among Construction Experts"
+      ],
+      "container-title": [
+       "Construction Research Congress 2026"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         27
+        ]
+       ]
+      },
+      "type": "proceedings-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1145/3767308.3836576",
+      "title": [
+       "EPA-MoE: Entropy-Adaptive Pattern-Aware Mixture-of-Experts for Robust Multimodal Sentiment Analysis with Uncertain Missing Modalities"
+      ],
+      "container-title": [
+       "Proceedings of the 34th ACM International Conference on Multimedia"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         9
+        ]
+       ]
+      },
+      "type": "proceedings-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.4337/9781035354030.00033",
+      "title": [
+       "Ageing in an uncertain context: poverty, precarity and the role of gerontological social work"
+      ],
+      "container-title": [
+       "Handbook on Ageing and Social Work"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         10
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.64628/ab.eucqpufcv",
+      "title": [
+       "Budget 2026: experts on what John Healey’s ‘breathing space’ plan means for households"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         28
+        ]
+       ]
+      },
+      "type": "posted-content",
+      "abstract": null
+     },
+     {
+      "DOI": "10.35542/osf.io/z2d89_v1",
+      "title": [
+       "Defining habilitation provision through the development of proposed professional practice standards"
+      ],
+      "abstract": "(mobility, a a a account activities, address aimed an analysis and and and and and and and and and and and and are assistants by by by children children commissioners, comprising conceptual consistent content core define defining delivered detailed detailing development, distinctive Eight establishing evidence-informed expectations expectations expected five for for for for for frameworks. future gap, generating generic guide Habilitation Habilitation habilitation Habilitation habilitation habilitation habilitation, habilitation-specific high-quality However, impairment impairment. in independent informing into is is is its Kingdom. lack literature, living maturing minimum of of of orientation outcomes paper people people policy, policy, practice practice practice practice practices practitioners’ principles, principles, processes profession professional professional professional proposed provide qualified Quality Quality relevant research. responsibilities resulted, roles service skills) specialists Standards standards standards standards standards standards standards, Standards. standards. support that that the The the the there these these This this three to Together, training translate undertaking United users vision vision whose with with within work. workforce young young",
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         15
+        ]
+       ]
+      },
+      "type": "posted-content"
+     },
+     {
+      "DOI": "10.35542/osf.io/z2d89",
+      "title": [
+       "Defining habilitation provision through the development of proposed professional practice standards"
+      ],
+      "abstract": "(mobility, a a a account activities, address aimed an analysis and and and and and and and and and and and and are assistants by by by children children commissioners, comprising conceptual consistent content core define defining delivered detailed detailing development, distinctive Eight establishing evidence-informed expectations expectations expected five for for for for for frameworks. future gap, generating generic guide Habilitation Habilitation habilitation Habilitation habilitation habilitation habilitation, habilitation-specific high-quality However, impairment impairment. in independent informing into is is is its Kingdom. lack literature, living maturing minimum of of of orientation outcomes paper people people policy, policy, practice practice practice practice practices practitioners’ principles, principles, processes profession professional professional professional proposed provide qualified Quality Quality relevant research. responsibilities resulted, roles service skills) specialists Standards standards standards standards standards standards standards, Standards. standards. support that that the The the the there these these This this three to Together, training translate undertaking United users vision vision whose with with within work. workforce young young",
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         15
+        ]
+       ]
+      },
+      "type": "posted-content"
+     },
+     {
+      "DOI": "10.54878/c7darx33",
+      "title": [
+       "Beyond episodic care: a proposed patient-to-physician framework for longitudinal behavioral and physiological intelligence"
+      ],
+      "abstract": "/ 30–50 90-day, a A a a a a a acceptability, acceptability. accountable actionable add addresses adherence, adults advancing adverse-event after alerts alongside an analyses and and and and and and and and and and and and and and and and ANTICIPATED Any approvals. are are are assess assessments assessments assessments assessments. authorization. authorized authorized automated available. BACKGROUND baseline be be be behavioral behavioral behaviors, benefit between between blood-pressure Brain burden, but can capture cardiovascular care? claimed. clinical clinical clinical clinical clinical clinical clinical clinical clinical-workflow clinically clinically clinician-facing Color, comparative complement complementary complete completeness completion, CONCLUSION concordance confidence connected-care consenting context controlled could criteria data data data-quality define deliverables Descriptive digital digital digital efficacy—for emotional emotional emotional emotional-pattern encounters engagement Episodic established. estimates ethics evaluate evidence—not Expected Exploratory feasibility feasibility feasibility feasibility, feasibility, fit-for-purpose fluctuations for for framework framework functioning, future, Healology® health home important in in in included inform information information information. integrating interpretability intervals is Longitudinal longitudinal loop. may may measurement measurement measures measures, medication methodology. METHODS Mind–Brain–Organ missing-data must No No not OBJECTIVE of of only or or other outcomes outcomes OUTPUTS Participants participation partner, patient patient-generated patient-reported patient-to-physician physician-governed physiological prediction, prerequisites prespecified prevention Primary proof propose proposed proposed prospective prospective, protocol, protocols, provide question: rates, readings records, recruit recruitment regulatory relevant relevant; repeated report, reporting. require requirements, research RESULTS retention risk safe safety/governance Self-Check, separate single-arm specification, structured, study study study study. subject subsequent Sukuun.AI Sukuun.AI supporting symptoms, the the The their This through To to to to translational treatment treatment-engagement trends triage usability used utility Validated validation validation, validation. validation. validity visits visits. vital-sign We where while with with within-person would would would would would would would yet",
+      "container-title": [
+       "European Arab Medical Congress"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         18
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.4159/9780674303911-018",
+      "title": [
+       "17 How to Grow Frankenstein Barley: Testing a Difference of Means"
+      ],
+      "container-title": [
+       "What Are the Odds?"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.4324/9781003747598-1",
+      "title": [
+       "Introducing Uncertain Thinking and Navigating (Im)possibilities"
+      ],
+      "container-title": [
+       "Navigating Possibility in Teacher Education through Radical, Poetic, and Uncertain Thinking"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         15
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.3390/curroncol33120793",
+      "title": [
+       "Bridging Translational Disparities in T-Cell–Redirecting Therapy Through Academic–Community Collaboration: The ICE-T Congress as a Proposed Model"
+      ],
+      "abstract": "(CAR-T) (ICE-T) (TACTUM) a academic academic–community academic–community Access access Access, access, across and and and and and and and and antibodies, antigen are are as as as attendance availability available barrier Barriers benefits between bispecific bispecific bridge broader broader Cell Cellular centers, centralized changed chimeric cite collaboration collaboration. commentary community complex component; congress constraints constraints. data date, delivered delivered disadvantaging discusses disparity diverse dosing, education, educational Effector environments. equitably evaluations. evolving examines facilitate familiarity financial for for for for found gap has have health-system help hematologic hospitalization how however, ICE-T Immune implementation in in in in include including indications, infrastructure innovation intended limited limited logistical main malignancies. management, manufacturing may model model models. multidisciplinary Multiple Myeloma need networks, of of oncologists oncologists oncology only pathways, patients perceive practice promote propose proposed provider rapid rapidly real-world receptor referral referral referring regions. remains requirements self-reported settings shared-care slot so step-up strengthen structured study such T-cell T-cell–redirecting T-cell–redirecting that that the The the the the the the the therapeutic Therapies therapies therapies therapies, therapy Therapy these This this this to to to to To to to toxicity toxicity translational treating treatment Trends underscoring underserved We whereas with",
+      "container-title": [
+       "Current Oncology"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         15
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.59425/eabc.1790114400",
+      "title": [
+       "Deciding what Article 9 means through constitutional referendum"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         22
+        ]
+       ]
+      },
+      "type": "report",
+      "abstract": null
+     }
+    ]
+   }
+  },
+  "openalex 10.1061/9780784486993.109": {
+   "abstract_inverted_index": {
+    "Serious": [
+     0
+    ],
+    "Injuries": [
+     1
+    ],
+    "and": [
+     2,
+     19,
+     44,
+     67,
+     72,
+     89,
+     104,
+     146,
+     152,
+     177,
+     184
+    ],
+    "Fatalities": [
+     3
+    ],
+    "(SIFs)": [
+     4
+    ],
+    "are": [
+     5,
+     48,
+     157
+    ],
+    "rare": [
+     6,
+     129
+    ],
+    "in": [
+     7,
+     49,
+     64,
+     86,
+     186,
+     203
+    ],
+    "construction,": [
+     8
+    ],
+    "yet": [
+     9
+    ],
+    "their": [
+     10,
+     105
+    ],
+    "infrequency": [
+     11
+    ],
+    "limits": [
+     12
+    ],
+    "opportunities": [
+     13
+    ],
+    "to": [
+     14,
+     149,
+     167,
+     197
+    ],
+    "learn": [
+     15
+    ],
+    "from": [
+     16,
+     55
+    ],
+    "past": [
+     17
+    ],
+    "cases": [
+     18
+    ],
+    "places": [
+     20
+    ],
+    "greater": [
+     21
+    ],
+    "weight": [
+     22
+    ],
+    "on": [
+     23
+    ],
+    "expert": [
+     24,
+     118,
+     141,
+     187
+    ],
+    "judgment": [
+     25,
+     119
+    ],
+    "when": [
+     26
+    ],
+    "assessing": [
+     27
+    ],
+    "risk.": [
+     28
+    ],
+    "This": [
+     29,
+     160
+    ],
+    "study": [
+     30,
+     161
+    ],
+    "examines": [
+     31
+    ],
+    "how": [
+     32,
+     45
+    ],
+    "construction": [
+     33,
+     57
+    ],
+    "safety": [
+     34,
+     155
+    ],
+    "professionals": [
+     35
+    ],
+    "perceive": [
+     36
+    ],
+    "the": [
+     37,
+     97,
+     165,
+     192
+    ],
+    "likelihood": [
+     38,
+     88
+    ],
+    "of": [
+     39,
+     80,
+     164,
+     182,
+     200
+    ],
+    "SIFs": [
+     40
+    ],
+    "during": [
+     41
+    ],
+    "routine": [
+     42
+    ],
+    "work": [
+     43
+    ],
+    "confident": [
+     46
+    ],
+    "they": [
+     47
+    ],
+    "those": [
+     50
+    ],
+    "assessments.": [
+     51
+    ],
+    "Nineteen": [
+     52
+    ],
+    "experienced": [
+     53
+    ],
+    "experts": [
+     54,
+     95
+    ],
+    "diverse": [
+     56
+    ],
+    "sectors": [
+     58
+    ],
+    "evaluated": [
+     59
+    ],
+    "three": [
+     60
+    ],
+    "realistic": [
+     61
+    ],
+    "jobsite": [
+     62
+    ],
+    "scenarios": [
+     63,
+     99
+    ],
+    "a": [
+     65
+    ],
+    "survey": [
+     66
+    ],
+    "provided": [
+     68
+    ],
+    "both": [
+     69,
+     87
+    ],
+    "probability": [
+     70
+    ],
+    "ratings": [
+     71
+    ],
+    "confidence": [
+     73,
+     90,
+     106,
+     185
+    ],
+    "scores.": [
+     74
+    ],
+    "Statistical": [
+     75
+    ],
+    "analysis": [
+     76
+    ],
+    "using": [
+     77
+    ],
+    "Kendall’s": [
+     78
+    ],
+    "coefficient": [
+     79
+    ],
+    "concordance": [
+     81
+    ],
+    "showed": [
+     82
+    ],
+    "weak,": [
+     83
+    ],
+    "non-significant": [
+     84
+    ],
+    "agreement": [
+     85
+    ],
+    "ratings.": [
+     91
+    ],
+    "In": [
+     92
+    ],
+    "other": [
+     93
+    ],
+    "words,": [
+     94
+    ],
+    "viewing": [
+     96
+    ],
+    "same": [
+     98
+    ],
+    "produced": [
+     100
+    ],
+    "widely": [
+     101
+    ],
+    "divergent": [
+     102
+    ],
+    "judgments,": [
+     103
+    ],
+    "did": [
+     107
+    ],
+    "not": [
+     108,
+     121
+    ],
+    "align": [
+     109
+    ],
+    "with": [
+     110,
+     143
+    ],
+    "one": [
+     111,
+     163
+    ],
+    "another.": [
+     112
+    ],
+    "These": [
+     113
+    ],
+    "findings": [
+     114
+    ],
+    "suggest": [
+     115
+    ],
+    "that": [
+     116,
+     137,
+     154
+    ],
+    "unstructured": [
+     117
+    ],
+    "may": [
+     120
+    ],
+    "provide": [
+     122
+    ],
+    "consistent": [
+     123
+    ],
+    "or": [
+     124
+    ],
+    "reliable": [
+     125
+    ],
+    "guidance": [
+     126
+    ],
+    "for": [
+     127,
+     194
+    ],
+    "managing": [
+     128
+    ],
+    "but": [
+     130
+    ],
+    "high-consequence": [
+     131
+    ],
+    "risks.": [
+     132
+    ],
+    "A": [
+     133
+    ],
+    "practical": [
+     134
+    ],
+    "implication": [
+     135
+    ],
+    "is": [
+     136
+    ],
+    "organizations": [
+     138
+    ],
+    "should": [
+     139
+    ],
+    "complement": [
+     140
+    ],
+    "input": [
+     142
+    ],
+    "structured": [
+     144
+    ],
+    "calibration": [
+     145
+    ],
+    "evidence-based": [
+     147
+    ],
+    "methods": [
+     148
+    ],
+    "improve": [
+     150
+    ],
+    "alignment": [
+     151
+    ],
+    "ensure": [
+     153
+    ],
+    "decisions": [
+     156
+    ],
+    "more": [
+     158
+    ],
+    "robust.": [
+     159
+    ],
+    "provides": [
+     162
+    ],
+    "first": [
+     166
+    ],
+    "energized": [
+     168
+    ],
+    "systems,": [
+     169
+    ],
+    "heavy": [
+     170
+    ],
+    "object": [
+     171
+    ],
+    "handling,": [
+     172
+    ],
+    "open": [
+     173
+    ],
+    "pits,": [
+     174
+    ],
+    "excavation": [
+     175
+    ],
+    "work,": [
+     176
+    ],
+    "traffic": [
+     178
+    ],
+    "exposure": [
+     179
+    ],
+    "empirical": [
+     180
+    ],
+    "examinations": [
+     181
+    ],
+    "variability": [
+     183
+    ],
+    "SIF": [
+     188
+    ],
+    "risk": [
+     189
+    ],
+    "perception,": [
+     190
+    ],
+    "highlighting": [
+     191
+    ],
+    "need": [
+     193
+    ],
+    "systematic": [
+     195
+    ],
+    "approaches": [
+     196
+    ],
+    "strengthen": [
+     198
+    ],
+    "prevention": [
+     199
+    ],
+    "serious": [
+     201
+    ],
+    "incidents": [
+     202
+    ],
+    "construction.": [
+     204
+    ]
+   }
+  },
+  "openalex 10.66709/news-331281": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.66709/news-331281": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.66709/news-331281": {},
+  "openalex 10.66709/news-331249": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.66709/news-331249": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.66709/news-331249": {}
+ }
+}

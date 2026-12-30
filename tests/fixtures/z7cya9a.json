@@ -1,0 +1,926 @@
+{
+ "captured_at": "2026-12-30T20:08:07+00:00",
+ "item": {
+  "id": "science_news:60e990c60ea599c8",
+  "source_id": "science_news",
+  "title": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
+  "link": "https://www.science.org/content/article/series-failures-caused-measles-epidemic-killed-more-1400-children-bangladesh",
+  "summary": "Successive governments dropped the ball on vaccination, leaving millions unprotected",
+  "doi": "10.1126/science.z7cya9a",
+  "author": "Anik Rahman",
+  "published_at": "2026-12-22T08:00:00+00:00",
+  "fetched_at": "2026-12-30T20:00:33+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.z7cya9a",
+  "title": "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-12-22",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "A series of failures caused a measles epidemic in Bangladesh.",
+   "type": "causal",
+   "numbers": []
+  },
+  {
+   "text": "The measles epidemic killed more than 1400 children in Bangladesh.",
+   "type": "quantity",
+   "numbers": [
+    "1400"
+   ]
+  },
+  {
+   "text": "Successive governments dropped the ball on vaccination.",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "Millions of people were left unprotected due to vaccination failures.",
+   "type": "quantity",
+   "numbers": [
+    "millions"
+   ]
+  },
+  {
+   "text": "Measles is one of the most contagious viral infections.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "Measles cases occur even among vaccinated adults, especially during outbreaks.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "The study used medical records of 1,000 laboratory-confirmed measles cases among adults aged 15-59 years.",
+   "type": "quantity",
+   "numbers": [
+    "1,000",
+    "15",
+    "59"
+   ]
+  },
+  {
+   "text": "The patients were hospitalised at the Republican Clinical Infectious Diseases Hospital during the 2014-2015 epidemic outbreak.",
+   "type": "attribution",
+   "numbers": [
+    "2014",
+    "2015"
+   ]
+  },
+  {
+   "text": "The frequency of the main clinical symptoms did not differ significantly between vaccinated and unvaccinated patients.",
+   "type": "quantity",
+   "numbers": [
+    "0.05"
+   ]
+  },
+  {
+   "text": "Severe measles and complications, particularly lower respiratory tract complications, were more often recorded among unvaccinated patients.",
+   "type": "causal",
+   "numbers": []
+  },
+  {
+   "text": "No cases of measles-related encephalitis or enterocolitis were identified among vaccinated individuals in the analysed records.",
+   "type": "quantity",
+   "numbers": []
+  },
+  {
+   "text": "Previous vaccination did not fully prevent measles infection during the outbreak.",
+   "type": "generalisation",
+   "numbers": []
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": []
+  },
+  "crossref search": {
+   "message": {
+    "items": [
+     {
+      "DOI": "10.1126/science.z7cya9a",
+      "title": [
+       "Series of failures caused measles epidemic that killed more than 1400 children in Bangladesh"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         22
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.3329/dshj.v42i2.95241",
+      "title": [
+       "Measles-Rubella vaccination status and missed routine immunization among hospitalized children during Measles 2026 outbreak in Bangladesh"
+      ],
+      "abstract": "& (15/235, (152/235, (55/235, (8/235, (Child) (Children) (EPI) (MR) 0.4%. 0.9%, 0–14 126(37%) 147(43%) 18-20 20(6.0%) 2026 2026 2026, 2026. 2026; 23.4%), 235 235 3.4%). 341 341 341 42(2): 48(14.0%) 6.4%), 64.7%), 9 a a A accounted accounted actionable adjusted against age-eligible age-eligible aged aggregated among among among Among Among among an an and and and and and and and and and as association at available available available Background: Bangladesh Bangladesh Bangladesh. barriers be Because both but but by calculated calculated. cards child childhood children children children children children children children, children. children. clinical, Conclusion: contained could covariates, dataset date demographic, describe Descriptive Dhaka, disinterest done dose, doses. DS due during during each eligible EPI EPI estimates evaluated evaluated Expanded experienced factors family first flooding followed for for for for for for for for for for frequencies frequently from further gaps gaps H had had had highlighting hospital Hospital hospital-based hospitalized Identifying illness illness immunity immunization immunization Immunization immunization immunization. in in in included incomplete incomplete incomplete incomplete information, information. Institute, J July Lost major March maternal measles measles measles measles measles measles-rubella measles-rubella, Methods: missed missed missing months More most MR MR MR MR MR no no not not Objective: observational observed of of of of on one-third only or outbreak outbreak outbreak. paediatrics parent patientlevel percentages. persistent predominant prevention. Programme project reason reason reasons reasons reasons reasons received received received recorded recorded reported reported reported reported Results: resurgence routine routine routine routine routine schedule schedule, scheduled Shishu sickness statistics status status study Substantial tertiary than than the the the The the the the the the the the therefore This to To to unavailability under unvaccinated vaccination vaccination vaccination vaccination vaccination vaccination vaccination, vaccine vaccine. was was was was was were were were were were were while while while while with with with with years yet younger",
+      "container-title": [
+       "Dhaka Shishu (Children) Hospital Journal"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         27
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.3329/dshj.v42i2.95142",
+      "title": [
+       "Beyond measles alone: Adenovirus co-infection during measles outbreak 2026 in Bangladesh"
+      ],
+      "abstract": "<jats:p>Abstract not available\nDS (Child) H J 2026; 42(2): 5-6</jats:p>",
+      "container-title": [
+       "Dhaka Shishu (Children) Hospital Journal"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         27
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.62599/pp_ss_4984.1",
+      "title": [
+       "SeqSet: Genomic Epi Measles 2026 outbreak, Bangladesh"
+      ],
+      "container-title": [
+       "Pathoplexus"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         23
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1016/j.nmni.2026.101883",
+      "title": [
+       "Measles resurgence in Bangladesh in 2026: national surveillance trends, cumulative divisional burden, and historical vaccination context"
+      ],
+      "container-title": [
+       "New Microbes and New Infections"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.21203/rs.3.rs-11809835/v1",
+      "title": [
+       "Kindergarten measles vaccination coverage and the 2025–2026 measles resurgence in the United States: a state-level analysis of public surveillance data"
+      ],
+      "abstract": "(CDC (incidence (MMR) 1-percentage-point 1.01–1.31), 1.15, 15% 18 2,011 2.2% 2000. 2009–10 2019–20 2025–2026 2025–26) 2025–26, 2026, 4.0%. 410 61 8,025 92.4% 95% 95% 95.2% 96.8% a above Abstract acquired, after after afterward. although and and and and and and and and and and and and and and and assessed associated association Associations averaged Background before before, binomial Canada case cases cases cases cases census changed CI combined concentrated Conclusions correlation counties counties. counts, county county coverage coverage coverage coverage Coverage coverage coverage coverage coverage coverage COVID-19 data data, decrease did did dropped during during during during during Each ecological elimination elimination. estimates examined exclusion exemptions exemptions fell fell few for from from had had had half has health held how In In in in in in in in is it it it. kindergarten kindergarten Kindergarten large locally lost lower lower measles measles measles Measles measles, measles, Methods Mexico. MMR MMR more more more most mumps national National needed negative non-medical non-medical not not not November occurred of Of or outbreaks. pandemic pandemic pandemic, pandemic. per population predict rate ratio re-establish recover recovered. regions. regression. Restoring Results resurgence, rose rubella SchoolVaxView, sensitive since single Spearman state States states states states States status study study, the the the the the the the the the This this to to to to to United vaccination was was were were were were whether with with with with with with year",
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         23
+        ]
+       ]
+      },
+      "type": "posted-content"
+     },
+     {
+      "DOI": "10.22627/2072-8107-2026-25-4-31-36",
+      "title": [
+       "Intensity of post-vaccination immunity against measles in children according to a retrospective study"
+      ],
+      "abstract": "( 0.69). 1 1 171 18 18.1%. 20.6%, 6 6 7% 9 = a A after against age age aged ages Among among among among among and and and and anti-epidemic assessment assessment at between between by by carried children children children Children's City Clinical Conclusion: contact department depending differences diseases, documented enzyme exceeds exposed for further G.N. high Hospital humoral humoral immunity immunity immunoassay. in included intensity intensity Materials measles measles measures methods: named no No. Objective: of of of of of of of of of of of on once out over p patients patients patients population proportion proportion proportions recommended requires research. Results: retrospective retrospective Rospotrebnadzor seronegative seronegative significant somatic Speransky. statistically status. study the the the The the the the the the The the the There those those those threshold to to twice vaccinated vaccinated vaccinated vaccinated vaccinated vaccination vaccination, various was was were were who with with with years years years —",
+      "container-title": [
+       "CHILDREN INFECTIONS"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         27
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1016/j.ijid.2026.109356",
+      "title": [
+       "Post-honeymoon measles resurgence in a near-elimination setting: transmission dynamics and the impact of emergency vaccination in Bangladesh, 2026"
+      ],
+      "container-title": [
+       "International Journal of Infectious Diseases"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2027,
+         2
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1016/j.vaccine.2026.129492",
+      "title": [
+       "Social and racial patterning and inequalities in measles, mumps and rubella vaccination among children in Canada"
+      ],
+      "container-title": [
+       "Vaccine"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2027,
+         2
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1016/j.vaccine.2026.129454",
+      "title": [
+       "Effects of decision support interventions on parental decision-making for measles, mumps, and rubella vaccination in children: A systematic review"
+      ],
+      "container-title": [
+       "Vaccine"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2027,
+         2
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1016/j.vaccine.2026.129413",
+      "title": [
+       "Measles vaccination coverage among migrant children in transit through Nuevo Leon, Mexico: Implications for public health"
+      ],
+      "container-title": [
+       "Vaccine"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2027,
+         1
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1016/j.jdrv.2026.09.010",
+      "title": [
+       "Measles risk and measles-mumps-rubella vaccination timing in dermatology patients on immunosuppressive therapy"
+      ],
+      "container-title": [
+       "JAAD Reviews"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1017/9781009305396.007",
+      "title": [
+       "Measles, Mumps and Rubella"
+      ],
+      "container-title": [
+       "Atlas of Vaccination Britain"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         17
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.3329/ganit.v46i2.95892",
+      "title": [
+       "Optimal Control of Measles Transmission Using aDouble-Dose Vaccinated SEIR Model with Imperfect Immunity"
+      ],
+      "abstract": "<jats:p>Detailed abstract in the PDF file.</jats:p>",
+      "container-title": [
+       "GANIT: Journal of Bangladesh Mathematical Society"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         24
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.3329/bhj.v40i1.92887",
+      "title": [
+       "A Silent Cardiovascular Epidemic: Recreational Drugs and the Heart in the Modern Era"
+      ],
+      "abstract": "<jats:p>Abstract not available.\nBangladesh Heart Journal 2025; 40(2): 63-65</jats:p>",
+      "container-title": [
+       "Bangladesh Heart Journal"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         7
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1016/j.jvacx.2026.100912",
+      "title": [
+       "An age-stratified mathematical model to inform optimal measles vaccination strategies"
+      ],
+      "container-title": [
+       "Vaccine: X"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.21272/eumj.2026.1241-1253",
+      "title": [
+       "MEASLES IN VACCINATED ADULTS DURING AN EPIDEMIC OUTBREAK"
+      ],
+      "abstract": "(p>0.05). 1,000 15-59 2014-2015 A a adults adults adults adults adults, adults. age, aged Aim. aimed all almost among among among among Among analysed analyze and and and and and and and and and and and and and/or antibodies. appropriate. assessing at based better between between both burden but by cases cases cases catarrhal chain characteristics, chi-square clinical Clinical Clinical clinical clinical compared complications complications, complications, complications. Conclusion. conducted confirmation contagious contributing control demonstrate descriptive detection did did differ disease disease disease Diseases during during during during during effectiveness effectiveness encephalitis enterocolitis epidemic epidemic especially essential evaluate even exact extracted factors Fever, findings Fisher’s for for Frequencies frequency frequent from fully gastrointestinal grouped had haemorrhagic Hospital hospital hospitalised However, identified IgM immunisation immunity, improving in in in individuals, infection infections, Infectious irrespective is laboratory-confirmed lethargy, lower lower maculopapular main manifestations manifestations manifestations, Materials. Measles measles measles Measles measles measles measles measles measles-related measles-specific medical Methods monitoring more most most necessary no not not occurred occurring of of of of of of of of of of often on one or or outbreak, outbreak. outbreaks. outbreaks. particularly Patients patients patients patients patients. Pearson’s polymerase prevent prevention. Previous propose rash rash reaction recommendations recorded recorded recorded records records. records. remains remains Republican respiratory Results.The retrospective serological severe severe severity, sex, showed significantly signs, status. status. strategies. study study study Studying suspected symptoms symptoms symptoms, symptoms, test test testing that that the the the the the The the the the These This to to tract transmission, unvaccinated unvaccinated unvaccinated unvaccinated using using vaccinated vaccinated vaccinated vaccinated vaccinated vaccinated vaccinated vaccination vaccination vaccination vaccination viral was was weakened weakness, were were were were were were were were where who widespread with with years",
+      "container-title": [
+       "Eastern Ukrainian Medical Journal"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         23
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.64898/2026.12.03.26369526",
+      "title": [
+       "The Illusion of Protection: Accumulating Kindergarten MMR Vaccination Deficits Across U.S. States and the Loss of Measles Elimination, 2019-2026"
+      ],
+      "abstract": "(235.6%), (46 (79.6%) (incidence (IRR, (IRR, (MMR) (PAC) 0.85 0.91-1.30). 1.01-1.34). 1.03-1.61), 1.08; 1.16; 1.27; 100 108,054 111,512 2019-2020 2024-2026, 2025-2026, 2025-2026. 2025-2026. 2026 2026, 24, 3.07. 32,193 39 44 47.3% 49 570,849. 92.4%. 95% 95% 95% 95% 95% 95.2% [CI], [IRR], a A Abstract accounted accumulation achievable across additional adjusted alongside an an analyses. and and and and and and and and and and annual approximately as as associated associated associated association associations available averages averages Background balanced balanced below benchmark benchmark, benchmark, benchmark. between beyond binomial biological burden. by calculated cannot catch-up causation. Census Centers CI, CI, clearly cohorts, complete complete-case conceal Conclusions confidence confidence Control corresponding counts coverage coverage coverage coverage coverage coverage coverage coverage coverage, current data declined deficit deficit deficits deficits descriptive difference Disease do documented documented documented during each ecological ecological efforts. elimination enrollment enrollment-weighted establish estimate Estimated estimated estimated estimates. examined exemption exemption exemptions exemptions. Exploratory exploratory expressed for for for from from from gap gaps gaps gaps. geographic higher historical Historical identifying immunization immunization in in In In in in In incidence incidence included incomplete increased increasingly indicators interval intervals jurisdiction-level jurisdictions jurisdictions jurisdictions), kindergarten kindergarten kindergarten kindergarten kindergartners likelihood-ratio limitations linked loss may measles measles measles measles measles measles, measure Methods missing MMR MMR MMR model models Monitoring more multiplied mumps, mutually national National National negative nonmedical not not November November of of of of of offsets. PAC-based PAC-based panel panel, per percentage-point period population population positive positively Potentially prevention Prevention primary prior prior Profile-likelihood proportions. publicly quantified rate ratio reach records. reduction regression related relative reported reported reported reported reported required Results rose rubella school-entry school-entry school-year school-year sensitivity seven seven-cohort shortfalls shortfalls shortfalls shortfalls. status substantial successive support surveillance susceptibility, targeted tests The the The the the the the the The the the their their through Through to to to to to to to to U.S. U.S. underscores used used; using vaccination vaccination vaccination vaccination vaccinations values was was was was We We were were were were were whereas widespread with with with with with year-specific yielding",
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         5
+        ]
+       ]
+      },
+      "type": "posted-content"
+     },
+     {
+      "DOI": "10.3329/ganit.v46i2.95895",
+      "title": [
+       "Dynamics of Nipah Virus: A SEAIHR Epidemic Model with Hopf Bifurcation"
+      ],
+      "abstract": "<jats:p>Detailed abstract in the PDF file.</jats:p>",
+      "container-title": [
+       "GANIT: Journal of Bangladesh Mathematical Society"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         24
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1186/s12982-026-03271-5",
+      "title": [
+       "Measles resurgence and vaccination rates in the United States following the COVID-19 pandemic"
+      ],
+      "container-title": [
+       "Discover Public Health"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         9
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     }
+    ]
+   }
+  },
+  "openalex 10.1017/9781009305396.007": {
+   "abstract_inverted_index": {
+    "The": [
+     0,
+     71,
+     133
+    ],
+    "epidemic": [
+     1,
+     65,
+     155
+    ],
+    "history": [
+     2
+    ],
+    "of": [
+     3,
+     14,
+     35,
+     67,
+     79,
+     103,
+     110,
+     124,
+     139,
+     157
+    ],
+    "measles,": [
+     4,
+     54,
+     82
+    ],
+    "mumps": [
+     5,
+     55,
+     83
+    ],
+    "and": [
+     6,
+     20,
+     27,
+     40,
+     56,
+     84,
+     105,
+     114,
+     126,
+     142
+    ],
+    "rubella": [
+     7,
+     41,
+     57,
+     85,
+     127
+    ],
+    "became": [
+     8
+    ],
+    "intertwined": [
+     9
+    ],
+    "in": [
+     10,
+     18,
+     50,
+     86,
+     128,
+     151,
+     159,
+     163
+    ],
+    "post-war": [
+     11
+    ],
+    "Britain.": [
+     12
+    ],
+    "Epidemics": [
+     13
+    ],
+    "all": [
+     15
+    ],
+    "three,": [
+     16
+    ],
+    "varying": [
+     17
+    ],
+    "size": [
+     19
+    ],
+    "intensity,": [
+     21
+    ],
+    "occurred": [
+     22
+    ],
+    "until": [
+     23
+    ],
+    "the": [
+     24,
+     33,
+     64,
+     68,
+     76,
+     87,
+     101,
+     106,
+     111,
+     121,
+     129,
+     140,
+     154,
+     160
+    ],
+    "late": [
+     25,
+     112
+    ],
+    "1960s": [
+     26
+    ],
+    "early": [
+     28,
+     115
+    ],
+    "1970s,": [
+     29
+    ],
+    "from": [
+     30,
+     97,
+     131
+    ],
+    "which": [
+     31
+    ],
+    "time": [
+     32
+    ],
+    "administration": [
+     34
+    ],
+    "vaccines": [
+     36,
+     46
+    ],
+    "to": [
+     37,
+     89,
+     153
+    ],
+    "control": [
+     38
+    ],
+    "measles": [
+     39,
+     125,
+     158
+    ],
+    "commenced.": [
+     42
+    ],
+    "At": [
+     43
+    ],
+    "first,": [
+     44
+    ],
+    "single": [
+     45
+    ],
+    "were": [
+     47
+    ],
+    "used.": [
+     48
+    ],
+    "But,": [
+     49
+    ],
+    "1988,": [
+     51,
+     98
+    ],
+    "a": [
+     52,
+     137
+    ],
+    "combined": [
+     53
+    ],
+    "(MMR)": [
+     58
+    ],
+    "vaccine": [
+     59,
+     108
+    ],
+    "was": [
+     60,
+     149
+    ],
+    "introduced": [
+     61
+    ],
+    "that": [
+     62,
+     148
+    ],
+    "coupled": [
+     63
+    ],
+    "histories": [
+     66,
+     78,
+     96
+    ],
+    "diseases": [
+     69
+    ],
+    "thereafter.": [
+     70
+    ],
+    "chapter": [
+     72,
+     134
+    ],
+    "begins": [
+     73
+    ],
+    "by": [
+     74
+    ],
+    "considering": [
+     75,
+     99
+    ],
+    "separate": [
+     77
+    ],
+    "vaccination": [
+     80,
+     145
+    ],
+    "against": [
+     81
+    ],
+    "period": [
+     88,
+     130
+    ],
+    "1988.": [
+     90
+    ],
+    "It": [
+     91
+    ],
+    "then": [
+     92
+    ],
+    "examines": [
+     93
+    ],
+    "their": [
+     94
+    ],
+    "joint": [
+     95
+    ],
+    "first": [
+     100
+    ],
+    "introduction": [
+     102
+    ],
+    "MMR": [
+     104,
+     144
+    ],
+    "associated": [
+     107
+    ],
+    "scare": [
+     109
+    ],
+    "1990s": [
+     113
+    ],
+    "2000s": [
+     116
+    ],
+    "before": [
+     117
+    ],
+    "examining": [
+     118
+    ],
+    "progress": [
+     119
+    ],
+    "towards": [
+     120
+    ],
+    "vaccine-induced": [
+     122
+    ],
+    "elimination": [
+     123
+    ],
+    "2010.": [
+     132
+    ],
+    "concludes": [
+     135
+    ],
+    "with": [
+     136
+    ],
+    "review": [
+     138
+    ],
+    "national": [
+     141
+    ],
+    "regional": [
+     143
+    ],
+    "catch-up": [
+     146
+    ],
+    "campaign": [
+     147
+    ],
+    "established": [
+     150
+    ],
+    "response": [
+     152
+    ],
+    "resurgence": [
+     156
+    ],
+    "West": [
+     161
+    ],
+    "Midlands": [
+     162
+    ],
+    "2023–24.": [
+     164
+    ]
+   }
+  },
+  "openalex 10.3329/dshj.v42i2.95142": {
+   "abstract_inverted_index": {
+    "Abstract": [
+     0
+    ],
+    "not": [
+     1
+    ],
+    "available": [
+     2
+    ],
+    "DS": [
+     3
+    ],
+    "(Child)": [
+     4
+    ],
+    "H": [
+     5
+    ],
+    "J": [
+     6
+    ],
+    "2026;": [
+     7
+    ],
+    "42(2):": [
+     8
+    ],
+    "5-6": [
+     9
+    ]
+   }
+  },
+  "europepmc 10.3329/dshj.v42i2.95142": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.3329/dshj.v42i2.95142": {},
+  "openalex 10.3329/ganit.v46i2.95895": {
+   "abstract_inverted_index": {
+    "Detailed": [
+     0
+    ],
+    "abstract": [
+     1
+    ],
+    "in": [
+     2
+    ],
+    "the": [
+     3
+    ],
+    "PDF": [
+     4
+    ],
+    "file.": [
+     5
+    ]
+   }
+  },
+  "europepmc 10.3329/ganit.v46i2.95895": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.3329/ganit.v46i2.95895": {
+   "abstract": "Detailed abstract in the PDF file."
+  }
+ }
+}

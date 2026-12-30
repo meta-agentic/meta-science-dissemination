@@ -1,0 +1,1458 @@
+{
+ "captured_at": "2026-12-30T20:11:55+00:00",
+ "item": {
+  "id": "science_news:a9d4938664a45e3c",
+  "source_id": "science_news",
+  "title": "Can AI help solve the peer-review crisis? Here are its promises and pitfalls",
+  "link": "https://www.science.org/content/article/can-ai-help-solve-peer-review-crisis-here-are-its-promises-and-pitfalls",
+  "summary": "Amid a shortage of human reviewers, tests indicate AI can assist—but is not a savior",
+  "doi": "10.1126/science.z6vx92p",
+  "author": "Jeffrey Brainard",
+  "published_at": "2026-09-03T02:00:00+00:00",
+  "fetched_at": "2026-09-06T11:34:12+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.z6vx92p",
+  "title": "Can AI help solve the peer-review crisis? Here are its promises and pitfalls",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-09-03",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "There is a crisis in peer review.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "AI can help solve the peer-review crisis.",
+   "type": "causal",
+   "numbers": []
+  },
+  {
+   "text": "There is a shortage of human reviewers.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "Tests indicate that AI can assist with peer review.",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "AI is not a savior for the peer-review crisis.",
+   "type": "generalisation",
+   "numbers": []
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": []
+  },
+  "crossref search": {
+   "message": {
+    "items": [
+     {
+      "DOI": "10.1126/science.z6vx92p",
+      "title": [
+       "Can AI help solve the peer-review crisis? Here are its promises and pitfalls"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         3
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1108/resep-07-2026-0023",
+      "title": [
+       "Exploring factors that influence human peer reviewers' acceptance of AI peer review as a teammate"
+      ],
+      "abstract": "(HE). (UTAUT), a a a a A a a about Academic acceptance acceptance acceptance acceptance acceptance acceptance account addition adoption adopts advancement AI AI AI AI AI AI AI AI AI AI AI AI AI-generated AI. also an an analysis. and and and and and and and and and and and application approach approach, as as attracts better By by challenge characteristics collaboration collaboration, components, comprehensive comprehensive conceptual conceptual conceptual conceptual concern considering contributes Design/methodology/approach develops dilemmas” directions Drawing ecosystem. education efforts element enriching establish ethical ethical ethical ethical ethics evaluation, existing exploration explore explores extends factor factors factors factors fields Findings for for for for formation formation formulation framework framework framework framework framework framework fresh from from from from fundamental further future give Given growing has higher how human human human human human–AI human–AI human–AI human–AI human–AI hybrid impetus implications in in in in in increasing influential insightful integrates integrates integrates interest into is is is lens light literature manuscript manuscripts, modified novel number of of of of of of of of of of of of of of of of of of of offers on on on one opportunities. optimal optimal Originality/value paper paper particularly parts peer peer peer peer peer peer peer peer peer peer peer peer-review perspective perspectives physical physical, policies, potential practices pressures process, process. process. process. proposed proposed proposed, provide psychological, psychological, publication Purpose quality questions rapid recognize reflect reflects regarding reports report” requires research research research research review review review review review review review review review, review. review. reviewers reviewers' reviewers' reviewers' reviewers' sheds significant similarity” specifically study submitted suggested system takes team team team team team. teammate, teams, teams. technological technology technology technology that that that that the the the the the the the the the the the the The the the The the the the the the The the the the the the The the the the the The theory theory-building There this this to To to to To to to traditional transformed trust trust trust, trust. trustworthiness” understand understand understanding unified use UTAUT when which which which which with with with with “ethical “perceived “perceived “satisfaction",
+      "container-title": [
+       "Responsible Enterprise Pedagogy"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         6
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1016/j.ajt.2026.09.019",
+      "title": [
+       "Will human-animal chimeras solve the organ shortage problem?"
+      ],
+      "container-title": [
+       "American Journal of Transplantation"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1111/nicc.70765",
+      "title": [
+       "Peer‐Review Fatigue in Critical Care Nursing: Why Artificial Intelligence Cannot Solve a Structural Labour Crisis"
+      ],
+      "abstract": "(AI) , a a a a a A a a a a ABSTRACT academic academic account address administrative administrative affect AI AI AI AI Aims AI‐enabled AI‐enabled alongside also although Although and and and and and and and and and and and and and and applied are arrangements, Artificial as as assessed Background base base. based be bedside boundaries burden. but by can capacity capacity capacity capacity. care care; challenges clinical Clinical competing concentrated concentration Conclusions consequences Contribution contribution. create credibility crisis crisis critical critical Current data deficit delayed delays. demands. Design develop development. disciplinary disciplinary Discussion dissemination, distributed distributing documented does drivers effects efficiency efficiency equitably, essential evidence evidence evidence examine examining expectations face fatigue fatigue, for for for for framing gap. gendered governed high‐acuity how how how human illusion improved in in in in in incentives incentives include including inclusivity increasingly indicators institutional institutional institutional insufficiently integrity intelligence intensification, interact, investing invisible is is is it it, judgment judgment, key knowledge labour labour labour labour lacking. lengthening lens limited literature mask may may may misaligned No non‐systematic not not nursing nursing nursing nursing nursing‐specific of of of of on on on or or paper Patient patient patterns Peer‐review Peer‐review peer‐review peer‐review, plausibly Potential Practice practice. pressure pressures, problem. production progress proposed protected protecting Public public purposively quickly rather rather reaches recognised recognising recognition, reduce reduced reflect reflect reform. Relevance relies replace, requires research, Results review reviewer reviewer reviewer reviewer reviewer reviewer reviewer reviewer reviewer reviewer reviewer‐capacity reviewer‐supply rising risks safe, scholarship science, selected, service setting shape shape shortages should should solution structural structural structural structural Study submissions, substituting substitution supplement, supply. support Sustaining sustaining systems tasks, teaching, technological technological than than that the the The the the these this This time, timeliness times times. to To to to to treating trustworthy turnaround turnaround underpins unevenly use. using was weak whereby with work, workflow workload workloads yet",
+      "container-title": [
+       "Nursing in Critical Care"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         14
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1530/endoabs.123.s14",
+      "title": [
+       "Technology in Type1 Diabetes - pitfalls and promises"
+      ],
+      "container-title": [
+       "Endocrine Abstracts"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         27
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1086/743836",
+      "title": [
+       "<i>Solidarity with Animals: Promises, Pitfalls, and Potential</i>"
+      ],
+      "container-title": [
+       "The Quarterly Review of Biology"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         1
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.65257/pal.d.xw2cax",
+      "title": [
+       "Guide for Reviewers: Double-blind peer review at Peripherals"
+      ],
+      "abstract": "(2026) 2 accepting according adapted an and and and and and and applies are at between category, competence conducted confidentiality, conflicts COPE COPE Core covers distinction document double-blind each essential Ethical follows for Guidelines how how interest, invitation, is Issue issues It It journal, manuscripts means. of out peer Peer Peripherals. Practices, read recommendation review Reviewers revisions, sets strengthening subsequent superseded. the the the the their This to to to until what",
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         14
+        ]
+       ]
+      },
+      "type": "report"
+     },
+     {
+      "DOI": "10.1093/analys/anag068",
+      "title": [
+       "The Promises and Pitfalls of Probabilistic Hiddenness Arguments"
+      ],
+      "container-title": [
+       "Analysis"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         19
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.58440/ihr-32-2-i03",
+      "title": [
+       "Acknowledgement to peer-reviewers"
+      ],
+      "abstract": "(IHR) 2026. contribution express following for gratitude having Hydrographic in individuals International invaluable its like manuscripts more one or peer process, Review review reviewed scientific The the the their to to to would",
+      "container-title": [
+       "The International Hydrographic Review"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         1
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.21956/wellcomeopenres.30812.r185006",
+      "title": [
+       "Peer Review Report For: Case Report: DILEMMA IN INTERPRETING BRUCELLA SEROLOGICAL TESTS [version 1; peer review: 1 approved with reservations]"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         15
+        ]
+       ]
+      },
+      "type": "peer-review",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1097/ruq.0000000000000770",
+      "title": [
+       "Recognizing Excellence in Peer Review"
+      ],
+      "container-title": [
+       "Ultrasound Quarterly"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         29
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.70389/pjs.100282",
+      "title": [
+       "How to Peer-Review a Research Paper: A Practical Framework for Reviewers—A Narrative Review"
+      ],
+      "abstract": "(expertise, a a a actionable adjudication; agreement aids, analysis and and and and and and and and and and and and appraisal; arise. artificial artificial authors. boundaries brief capacity checks comments completeness concerns concerns confidentiality, conflicts, consistent construction Content covers current data-supported decision defines detect Digital distinguishes early- editors emphasises errors; escalation few figures, Five five-question for for for formal four framework from gains; guideline guidelines; health in inserted integrity integrity intelligence intelligence intended internally interpretation. is is It It items life limited, lowest major major many method method; methodological mid-career minor narrative of of of or Peer permanent policies); pre-acceptance presents producing provide quality, quick-reference reading record; reporting reporting reports reports request research researchers review review review review; reviewer's Reviewers reviewers sciences. scientific scores. section-by-section, shapes short-lived specialist statistical statistical statistical structured study Supplemental tables the The the the This three-pass to to tools. training training. triage; two useful versions when when with without without worked yet, yields",
+      "container-title": [
+       "Premier Journal of Science"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         1
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.70389/pjs.100283",
+      "title": [
+       "How to Peer-Review a Systematic Review and Meta-Analysis: A Practical Framework for Reviewers: A Narrative Review"
+      ],
+      "abstract": "2020 a a a a a a A a a a a about address adequate, afterwards AMSTAR-2 an and and and and and and and and and and and and and and and and appraising are are are are are article assumption authors be beginning belonging bias bias. both. by can cannot certainty checklist checks coherent combine comments, common compatible computed concerns conduct: conducted contamination covered covertly criteria; data. described, design, did did, done, duplicated effect effect effects effects eligibility enough error estimate evidence extraction failing faster first first for for for from from general govern governs guidance heterogeneity heterogeneity how in in in in included including incorporation Integrity interpretable, into is is is is is it. it. it; its its its its itself, judge judgement kind make measure model model, not of of of one one one one-page opportunities or order out own own plan pooling. poorly precondition PRISMA produced proportion protocol question question, rates; rating. records redundant, reporting reproducibility; retracted review review reviewer reviewer reviews right, risk ROBIS rule rules satisfy search second second. selection, separates series sets Six small-study specific stages statistic statistical stops. studies studies study substantial summarise, supplied. synthesis synthesis synthesis: synthesis; Systematic than that the The the The the the the The the the the the the the the their them: therefore they they they This this this through to to to to to triage trials trials Two was what what what what where whether whether whether while while with with Worked works",
+      "container-title": [
+       "Premier Journal of Science"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         9
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.70389/pjs.100287",
+      "title": [
+       "How to Peer-Review a Randomised-Controlled Trial: A Practical Framework for Reviewers—A Narrative Review"
+      ],
+      "abstract": "2, 2025 a a a a a a a A A a access agreement allocation allocation analysis analysis analysis and and and and and and and and and and and and and any applied appraisal appraise are article as at attention before benefit between by calculation. can carry check checklist checks claim cluster comments comparison concealment concerns, conclusions CONSORT core covers damage. data data, defects deficiencies demands design. designs. despite diagram, differ distinct do domains Empirical equivalence, estimand events, extensions failure first five flow follows for frequently from from from generation, guidelines handling how idea. important in in in in intercurrent is is is It its long major manuscript manuscript, methods minor misses missing moment, more most non-inferiority, non-significant of of of of often on one one one-page order other out outcome outcome. outcomes participant particular pass passes peer peer pilot plan, populations primary primary protection protects protocol published Randomisation Randomised-controlled registration registry registry reported reporting reporting reports, rests result review review reviewer reviewer's reviews RoB rules sample seen. selector, sequence sets show single single single six size so specified standard, statistical studies study, supplied. survived systematic task than that that that that that that the the the the the the the the the the the The the the the the the then This timing, to to to to to to to travels triage trial trial trial trial-type trials type way. weight were which with with worked",
+      "container-title": [
+       "Premier Journal of Science"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         11
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1163/22116133-03501007",
+      "title": [
+       "The International Court of Justice as a Human Rights Body: Promises and Pitfalls for Strategic Litigation"
+      ],
+      "abstract": "a a a a a Abstract advisory and and and and and and and article as as assessing before between body. by by certain characterised collective concludes consent considers contentious Court Court Court Court. decades, dependent developed, discrimination, disputes eight enforced enforcement. entering environment. established evolution evolving express for founding frame functions, genocide, has has healthy human human human human human ICJ’s in in including instances institutional instruments International international interpreted, involving is it it It Its its its its jurisdiction jurisprudence, Justice key law, limitations, litigation litigation. mandate. new no norms not of of of of of on out over phase pitfalls progressively promises pursuing quiet racial recognised, right rights rights rights rights rights rights role self-determination, sets settler State States, strategic strategic structural The the the the the the the the This this those Through to torture, traces transformation undergone use was whether with with Yet",
+      "container-title": [
+       "The Italian Yearbook of International Law Online"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         18
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.63175/tjts.88",
+      "title": [
+       "Trauma Care in the Age of Conversational Artificial Intelligence: Promises, Pitfalls, and Principles for Trauma-Informed Chatbots"
+      ],
+      "abstract": "a a activation after an and and and and and and and and and and and and and applications appraisals, are are around artificial artificial artificial assistance attractive. avoidance base before before between-session care. chatbots clinical clinician-in-the-loop clinician. Clinicians conversation conversational Conversational conversational crisis crisis culturally current design, detection development, digital digital disasters, discussed displacement, distorted early editorial editorial escalation, especially evaluates evidence evidence, exposed faster five for for general-purpose guest happening harm health highly human hybrid increasingly intelligence intelligence intelligence: interventions invited is issues it. knowledge lacks limited linguistically long low-cost lower make may may may memories, mental missed models monitoring. narratives, needs, neighboring not of of offer often on or outcome People post-earthquake principles privacy processing, promises proposes psychoeducation, raises rather reach react reference regions, regulation, reinforce relevant reliable researchers responses risks: scalable sensitive shape shift signals, specialist specific stabilization stigma, still stress summarizes support support, survivors. sycophantic than than that that the the the The them. These these they they This This threats to to to to to to to tools tools trauma trauma trauma trauma-informed trauma-specific trauma-specific traumatic traumatic trials. turn Türkiye uncontrolled validated what where with with within workforce Yet",
+      "container-title": [
+       "Turkish Journal of Traumatic Stress"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         30
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.32388/bzehy1",
+      "title": [
+       "Review of: \"Are AI Peer Reviewers More Demanding Than Humans? A Cross-Disciplinary Study of AI-Based Manuscript Evaluation\""
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         10
+        ]
+       ]
+      },
+      "type": "peer-review",
+      "abstract": null
+     },
+     {
+      "DOI": "10.32388/mynccd",
+      "title": [
+       "Review of: \"Are AI Peer Reviewers More Demanding Than Humans? A Cross-Disciplinary Study of AI-Based Manuscript Evaluation\""
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         28
+        ]
+       ]
+      },
+      "type": "peer-review",
+      "abstract": null
+     },
+     {
+      "DOI": "10.70389/pjs.100284",
+      "title": [
+       "How to Assess Statistics During Peer Review: A Practical Framework for Non-Statistician Reviewers—A Narrative Review"
+      ],
+      "abstract": "a a a A a a a a A a a about absent addresses after agree among an analysis analysis analysis and and and and and and and and appears appraisal appraisal approached are are are are are are are are article as as as as assess assessed Assumption be. beginning between but calculation calculation can checking checklist checklist closely comments, commit. companion comparisons complete-case components, conclusions confidence confidence, Content. covered. data data decided default degrees described Digital dismissed distinguishing distribution, domains Effect errors estimates evidence exist. figures, final Five Five five for for forms, framework freedom from groups, hold. imprecision, improves in in in in incoherent incompatible inconsistencies instrument intervals into is is is is is is is is is is it it its judging least least; limited located made manuscripts, mechanisms, Missing most most Multiplicity named narrative neutral not noting object of of of on one-page one. or out output: P part peer place plan. post-hoc power pre-specified precisely presented protocol provided. randomised rarely rather rather recomputed registration, reportable reported requesting review review review review reviewer reviewers reviewers rule sample sample. scarce section separated series sets size small so Specialist stated Statistical statistical statistician statisticians statistics statistics, stops. study's summary Supplemental supplied, tables test than than that that the the the the the the the the the the the the themselves This this three through tied to to to treated triage values. visible what what where whether who why with with with with within without wording Worked yet,",
+      "container-title": [
+       "Premier Journal of Science"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         9
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.3389/frai.2026.1968385",
+      "title": [
+       "AI-assisted peer review: efficiency for reviewers, burden for authors—a narrative review"
+      ],
+      "abstract": "(AI) accountability accountability, actors address AI AI AI AI-assisted AI-assisted also also analyze and and and and and and and and architecture, are arising Artificial authors. authors—particularly automated beyond bias burdens burdens by checks, citations comments. commercial completeness confidentiality considerations contextual data deliberate deployment, disclosure displaced, diversity editors equity-conscious ethical, evaluated examine extend faster feedback for formatting frameworks from from from further gaps governed growing hallucinated harms. has how However, human human human human–AI hybrid I I I implementation implementation in in in in individual institutions. integration integration integrity. intelligence is it judgment limitations literature. loops mandatory manuscripts may model need non-Western of of of of of on onto or peer peer place poorly potential practical, presents propose protection recursive reinforcing remediation reporting represented requires Responsible review review review reviewer reviewers risks scalable scholarly scientific scientific shifts simplify standards, stewardship. synthesis systems, technical that the the the the the these These those threat through to to to to training transparency, triage, under-resourced voices when which work workflows,",
+      "container-title": [
+       "Frontiers in Artificial Intelligence"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         6
+        ]
+       ]
+      },
+      "type": "journal-article"
+     }
+    ]
+   }
+  },
+  "openalex 10.1093/analys/anag068": {
+   "abstract_inverted_index": {
+    "Anderson's": [
+     0,
+     217,
+     288
+    ],
+    "Divine": [
+     1
+    ],
+    "Hiddenness": [
+     2
+    ],
+    "&": [
+     3
+    ],
+    "Evidence": [
+     4
+    ],
+    "for": [
+     5
+    ],
+    "God": [
+     6,
+     47,
+     49,
+     61,
+     63,
+     101,
+     108,
+     381,
+     401,
+     403,
+     424
+    ],
+    "is": [
+     7,
+     32,
+     44,
+     58,
+     82,
+     115,
+     173,
+     184,
+     219,
+     294,
+     346,
+     389,
+     442,
+     462,
+     474
+    ],
+    "a": [
+     8,
+     150,
+     199,
+     295,
+     336,
+     350,
+     385,
+     451,
+     466,
+     477,
+     484
+    ],
+    "welcome": [
+     9,
+     296
+    ],
+    "addition": [
+     10
+    ],
+    "to": [
+     11,
+     18,
+     78,
+     111,
+     122,
+     153,
+     193,
+     229,
+     243,
+     245,
+     306,
+     348,
+     364
+    ],
+    "the": [
+     12,
+     20,
+     33,
+     36,
+     92,
+     127,
+     131,
+     164,
+     202,
+     213,
+     238,
+     265,
+     377,
+     487
+    ],
+    "divine": [
+     13,
+     30,
+     95,
+     134,
+     386,
+     410
+    ],
+    "hiddenness": [
+     14,
+     31,
+     57,
+     96,
+     135,
+     233,
+     241,
+     246,
+     253,
+     292,
+     319,
+     323,
+     339,
+     372
+    ],
+    "literature": [
+     15,
+     21
+    ],
+    "that": [
+     16,
+     85,
+     155,
+     171,
+     179,
+     197,
+     220,
+     388,
+     400,
+     413,
+     471
+    ],
+    "promises": [
+     17
+    ],
+    "push": [
+     19
+    ],
+    "in": [
+     22,
+     90,
+     124,
+     284,
+     325
+    ],
+    "new": [
+     23
+    ],
+    "and": [
+     24,
+     113,
+     209,
+     231,
+     308,
+     314,
+     367,
+     394,
+     434
+    ],
+    "interesting": [
+     25
+    ],
+    "directions.": [
+     26
+    ],
+    "The": [
+     27,
+     40,
+     54,
+     68
+    ],
+    "problem": [
+     28,
+     37,
+     41,
+     55,
+     93,
+     132
+    ],
+    "of": [
+     29,
+     35,
+     38,
+     42,
+     56,
+     94,
+     133,
+     158,
+     166,
+     178,
+     181,
+     189,
+     207,
+     216,
+     267,
+     281,
+     286,
+     290,
+     301,
+     354,
+     370,
+     480
+    ],
+    "converse": [
+     34
+    ],
+    "evil.": [
+     39,
+     317
+    ],
+    "evil": [
+     43,
+     363,
+     420,
+     428,
+     455
+    ],
+    "why,": [
+     45,
+     59
+    ],
+    "if": [
+     46,
+     60,
+     270
+    ],
+    "exists,": [
+     48,
+     62
+    ],
+    "doesn't": [
+     50,
+     64,
+     102
+    ],
+    "prevent": [
+     51
+    ],
+    "bad": [
+     52
+    ],
+    "things.": [
+     53,
+     67
+    ],
+    "promote": [
+     65,
+     103
+    ],
+    "good": [
+     66,
+     70
+    ],
+    "relevant": [
+     69
+    ],
+    "things": [
+     71
+    ],
+    "are": [
+     72,
+     160,
+     273,
+     408,
+     416,
+     421,
+     429
+    ],
+    "human": [
+     73,
+     397
+    ],
+    "beings": [
+     74,
+     398
+    ],
+    "having": [
+     75
+    ],
+    "appropriate": [
+     76
+    ],
+    "relations": [
+     77,
+     87
+    ],
+    "God.": [
+     79,
+     125,
+     167
+    ],
+    "Since": [
+     80,
+     168
+    ],
+    "it": [
+     81,
+     345,
+     461,
+     464,
+     482
+    ],
+    "widely": [
+     83
+    ],
+    "thought": [
+     84
+    ],
+    "such": [
+     86
+    ],
+    "require": [
+     88
+    ],
+    "belief": [
+     89
+    ],
+    "God,": [
+     91
+    ],
+    "normally": [
+     97
+    ],
+    "focuses": [
+     98
+    ],
+    "on": [
+     99,
+     138,
+     256
+    ],
+    "why": [
+     100
+    ],
+    "more": [
+     104
+    ],
+    "theistic": [
+     105,
+     117
+    ],
+    "belief.": [
+     106
+    ],
+    "Rather,": [
+     107
+    ],
+    "appears": [
+     109
+    ],
+    "\"hidden\"": [
+     110
+    ],
+    "many,": [
+     112
+    ],
+    "there": [
+     114,
+     172,
+     333
+    ],
+    "much": [
+     116
+    ],
+    "non-belief": [
+     118,
+     159,
+     208,
+     261
+    ],
+    "where": [
+     119
+    ],
+    "people": [
+     120
+    ],
+    "fail": [
+     121
+    ],
+    "believe": [
+     123,
+     399
+    ],
+    "For": [
+     126,
+     279,
+     298
+    ],
+    "past": [
+     128
+    ],
+    "35": [
+     129
+    ],
+    "years,": [
+     130
+    ],
+    "has": [
+     136,
+     456,
+     465,
+     483
+    ],
+    "focused": [
+     137
+    ],
+    "J.": [
+     139
+    ],
+    "L.": [
+     140
+    ],
+    "Schellenberg's": [
+     141,
+     190
+    ],
+    "groundbreaking": [
+     142
+    ],
+    "work": [
+     143
+    ],
+    "(Schellenberg": [
+     144
+    ],
+    "1993(Schellenberg": [
+     145
+    ],
+    ",": [
+     146
+    ],
+    "2015)).": [
+     147
+    ],
+    "Schellenberg": [
+     148,
+     169
+    ],
+    "used": [
+     149,
+     304
+    ],
+    "priori": [
+     151
+    ],
+    "methods": [
+     152
+    ],
+    "argue": [
+     154
+    ],
+    "certain": [
+     156,
+     205,
+     258,
+     478
+    ],
+    "kinds": [
+     157,
+     206
+    ],
+    "logically": [
+     161,
+     275
+    ],
+    "inconsistent": [
+     162,
+     276
+    ],
+    "with": [
+     163,
+     277,
+     327,
+     376,
+     476
+    ],
+    "existence": [
+     165,
+     473
+    ],
+    "claimed": [
+     170
+    ],
+    "at": [
+     174,
+     457
+    ],
+    "least": [
+     175,
+     458
+    ],
+    "one": [
+     176
+    ],
+    "instance": [
+     177
+    ],
+    "kind": [
+     180,
+     479
+    ],
+    "non-belief,": [
+     182
+    ],
+    "Theism": [
+     183
+    ],
+    "thereby": [
+     185
+    ],
+    "refuted.A": [
+     186
+    ],
+    "defining": [
+     187
+    ],
+    "feature": [
+     188
+    ],
+    "approach": [
+     191
+    ],
+    "was": [
+     192
+    ],
+    "offer": [
+     194
+    ],
+    "deductive": [
+     195
+    ],
+    "arguments": [
+     196,
+     234,
+     247,
+     254,
+     293,
+     310,
+     315,
+     320,
+     324,
+     340,
+     361,
+     422
+    ],
+    "included": [
+     198
+    ],
+    "premise": [
+     200,
+     485
+    ],
+    "about": [
+     201,
+     260
+    ],
+    "incompatibility": [
+     203
+    ],
+    "between": [
+     204
+    ],
+    "Theism.": [
+     210,
+     278
+    ],
+    "By": [
+     211
+    ],
+    "contrast,": [
+     212
+    ],
+    "central": [
+     214
+    ],
+    "idea": [
+     215
+    ],
+    "book": [
+     218
+    ],
+    "we": [
+     221
+    ],
+    "can": [
+     222
+    ],
+    "make": [
+     223
+    ],
+    "progress": [
+     224
+    ],
+    "by": [
+     225
+    ],
+    "using": [
+     226,
+     249
+    ],
+    "probability": [
+     227,
+     250,
+     266,
+     305
+    ],
+    "theory": [
+     228
+    ],
+    "model": [
+     230,
+     307
+    ],
+    "evaluate": [
+     232,
+     309
+    ],
+    "(1,": [
+     235
+    ],
+    "114).I'll": [
+     236
+    ],
+    "use": [
+     237
+    ],
+    "term": [
+     239
+    ],
+    "'probabilistic": [
+     240
+    ],
+    "arguments'": [
+     242
+    ],
+    "refer": [
+     244
+    ],
+    "framed": [
+     248
+    ],
+    "theory.": [
+     251
+    ],
+    "Probabilistic": [
+     252
+    ],
+    "focus": [
+     255
+    ],
+    "whether": [
+     257,
+     396
+    ],
+    "facts": [
+     259,
+     272
+    ],
+    "raise": [
+     262
+    ],
+    "or": [
+     263
+    ],
+    "lower": [
+     264
+    ],
+    "Theism,": [
+     268
+    ],
+    "even": [
+     269
+    ],
+    "those": [
+     271
+    ],
+    "not": [
+     274,
+     405,
+     443
+    ],
+    "many": [
+     280
+    ],
+    "us": [
+     282
+    ],
+    "working": [
+     283
+    ],
+    "philosophy": [
+     285
+    ],
+    "religion,": [
+     287
+    ],
+    "discussion": [
+     289,
+     369
+    ],
+    "probabilistic": [
+     291,
+     338,
+     371
+    ],
+    "change.": [
+     297
+    ],
+    "decades,": [
+     299
+    ],
+    "philosophers": [
+     300
+    ],
+    "religion": [
+     302
+    ],
+    "have": [
+     303,
+     334
+    ],
+    "from": [
+     311,
+     316,
+     362,
+     419,
+     427,
+     454
+    ],
+    "natural": [
+     312
+    ],
+    "theology": [
+     313
+    ],
+    "Modelling": [
+     318
+    ],
+    "probabilistically": [
+     321
+    ],
+    "brings": [
+     322
+    ],
+    "line": [
+     326
+    ],
+    "these": [
+     328,
+     414
+    ],
+    "other": [
+     329
+    ],
+    "arguments.": [
+     330,
+     373
+    ],
+    "And": [
+     331
+    ],
+    "while": [
+     332
+    ],
+    "been": [
+     335
+    ],
+    "few": [
+     337
+    ],
+    "before": [
+     341
+    ],
+    "(e.g.,": [
+     342
+    ],
+    "Marsh": [
+     343
+    ],
+    "2013),": [
+     344
+    ],
+    "nice": [
+     347
+    ],
+    "see": [
+     349,
+     449
+    ],
+    "careful": [
+     351
+    ],
+    "book-length": [
+     352
+    ],
+    "treatment": [
+     353
+    ],
+    "them.": [
+     355
+    ],
+    "In": [
+     356
+    ],
+    "chapter": [
+     357
+    ],
+    "1,": [
+     358
+    ],
+    "Anderson": [
+     359,
+     374,
+     438
+    ],
+    "discusses": [
+     360
+    ],
+    "help": [
+     365
+    ],
+    "clarify": [
+     366
+    ],
+    "motivate": [
+     368
+    ],
+    "works": [
+     375
+    ],
+    "following": [
+     378
+    ],
+    "hypotheses": [
+     379,
+     415
+    ],
+    "(1):•": [
+     380
+    ],
+    "exists.": [
+     382,
+     425
+    ],
+    "There": [
+     383,
+     407
+    ],
+    "exists": [
+     384
+    ],
+    "being": [
+     387
+    ],
+    "omnipotent,": [
+     390
+    ],
+    "omniscient,": [
+     391
+    ],
+    "wholly": [
+     392
+    ],
+    "good,": [
+     393
+    ],
+    "cares": [
+     395
+    ],
+    "exists.•": [
+     402
+    ],
+    "does": [
+     404
+    ],
+    "exist.": [
+     406
+    ],
+    "no": [
+     409
+    ],
+    "beings.(We'll": [
+     411
+    ],
+    "assume": [
+     412
+    ],
+    "exhaustive.)": [
+     417
+    ],
+    "Arguments": [
+     418,
+     426
+    ],
+    "against": [
+     423
+    ],
+    "sometimes": [
+     430
+    ],
+    "divided": [
+     431
+    ],
+    "into": [
+     432
+    ],
+    "\"logical\"": [
+     433,
+     452
+    ],
+    "\"evidential,\"": [
+     435
+    ],
+    "though": [
+     436
+    ],
+    "as": [
+     437
+    ],
+    "notes": [
+     439
+    ],
+    "this": [
+     440
+    ],
+    "terminology": [
+     441
+    ],
+    "very": [
+     444
+    ],
+    "helpful": [
+     445
+    ],
+    "(8-9).": [
+     446
+    ],
+    "As": [
+     447
+    ],
+    "I": [
+     448
+    ],
+    "it,": [
+     450
+    ],
+    "argument": [
+     453
+    ],
+    "four": [
+     459
+    ],
+    "features:": [
+     460
+    ],
+    "deductive;": [
+     463
+    ],
+    "purported": [
+     467
+    ],
+    "conceptual": [
+     468
+    ],
+    "truth": [
+     469
+    ],
+    "claiming": [
+     470
+    ],
+    "God's": [
+     472
+    ],
+    "incompatible": [
+     475
+    ],
+    "evil;": [
+     481
+    ],
+    "reporting": [
+     486
+    ]
+   }
+  },
+  "openalex 10.1530/endoabs.123.s14": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1530/endoabs.123.s14": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.1530/endoabs.123.s14": {
+   "abstract": null
+  }
+ }
+}

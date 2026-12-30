@@ -1,0 +1,512 @@
+{
+ "captured_at": "2026-12-30T20:12:32+00:00",
+ "item": {
+  "id": "science_news:f942d992b13f428e",
+  "source_id": "science_news",
+  "title": "Magic mushroom compound may prevent chemotherapy pain",
+  "link": "https://www.science.org/content/article/magic-mushroom-compound-may-prevent-chemotherapy-pain",
+  "summary": "Research in mice finds that psilocybin protects against nerve damage and sensitivity caused by common cancer drugs",
+  "doi": "10.1126/science.zs0l93p",
+  "author": "Catherine Offord",
+  "published_at": "2026-09-03T02:00:00+00:00",
+  "fetched_at": "2026-09-06T11:34:12+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.zs0l93p",
+  "title": "Magic mushroom compound may prevent chemotherapy pain",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-09-03",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "A magic mushroom compound (psilocybin) may prevent pain caused by chemotherapy",
+   "type": "causal",
+   "numbers": []
+  },
+  {
+   "text": "The finding comes from research conducted in mice",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "Psilocybin protects against nerve damage caused by common cancer drugs",
+   "type": "causal",
+   "numbers": []
+  },
+  {
+   "text": "Psilocybin protects against sensitivity caused by common cancer drugs",
+   "type": "causal",
+   "numbers": []
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": []
+  },
+  "crossref search": {
+   "message": {
+    "items": [
+     {
+      "DOI": "10.1126/science.zs0l93p",
+      "title": [
+       "Magic mushroom compound may prevent chemotherapy pain"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         3
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1038/d41573-026-00158-7",
+      "title": [
+       "Psychedelic protects against chemotherapy-induced nerve damage"
+      ],
+      "container-title": [
+       "Nature Reviews Drug Discovery"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         29
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1038/d41586-026-02744-6",
+      "title": [
+       "Magic-mushroom compound blocks a severe side effect of chemotherapy in mice"
+      ],
+      "container-title": [
+       "Nature"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         3
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1038/d41586-026-03189-7",
+      "title": [
+       "Revealed: how this common gut microbe protects against heart disease"
+      ],
+      "container-title": [
+       "Nature"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         7
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1080/21655979.2026.2748477",
+      "title": [
+       "Statement of Retraction: Remifentanil inhibits the inflammatory response of BV2 microglia and protects PC12 cells from damage caused by microglia activation"
+      ],
+      "container-title": [
+       "Bioengineered"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         20
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1080/13880209.2026.2781133",
+      "title": [
+       "Statement of Retraction: Astragaloside IV protects ATDC5 cells from lipopolysaccharide-caused damage through regulating miR-203/MyD88"
+      ],
+      "container-title": [
+       "Pharmaceutical Biology"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         24
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.34190/eckm.27.1.4720",
+      "title": [
+       "Exposing the Organisational Damage Caused by Dark Data and how to Prevent it"
+      ],
+      "abstract": "(1) (2) (3) (4) a A a accountability; across action: activities activities adequate Although analysis, and and and and and and and and and and and and and and and and and and and and and and and and approach architectural as barriers, bases. be be be because become but but by by can can cannot cataloguing categories clusters coherent collect, compliance, comprehensive concern contemporary control controls, coordinated coordinated coordinated coverage creates creates creation. cultural Dark dark dark dark dark dark data data data data data data data data data data data data data, data-quality debt. decision-making decision-making, demonstrate directly discovery distorting do domains due duplicated ecosystems. eliminated embed empirical empirical employed, enabled enablement ensured entirely, ethical evidence Finally, findings First, for for four four framework frameworks future governance, governance-by-design governance. growth, growth; has heterogeneity high-risk how impact improve in incentives; including inefficiencies, information information information insights integration interrelated interventions. into introduces investigates isolated, it it it Its its knowledge lifecycle literacy, literacy, literature low management management, management. may methodology minimised mitigated monitoring not obscuring of of of of of often on operational operational operational or or or organisational organisational organisational organisational organisational organisational organisations organisations overlooked, oversight. peer-reviewed perspectives. pipelines. platforms potentially practices practices, presence prevent problems problems. process, provide publications rather reduce reduced reducing redundancy refers reflects regulated, reinforces relevant research responsible retain review review risk, risks routinely rules, scholarly screening, search, Second, security, sensitive, significant siloed stewardship, stewardship, storage store strategic strengthen structured structuring study substantially such synthesis systematic technical technology-centric than that that that the the The thematic theoretical these these Third, This This through to to to to to Together, uncontrolled undermines unknowingly unmanaged use use. using valuable value velocity, visibility volume, was weak which without",
+      "container-title": [
+       "European Conference on Knowledge Management"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         25
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1016/s0262-4079(26)01439-9",
+      "title": [
+       "Psilocybin may stop nerve damage"
+      ],
+      "container-title": [
+       "New Scientist"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1080/21655979.2026.2749373",
+      "title": [
+       "Statement of Retraction: Senescence marker protein30 protects lens epithelial cells against oxidative damage by restoring mitochondrial function"
+      ],
+      "container-title": [
+       "Bioengineered"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         20
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1038/d41586-026-02812-x",
+      "title": [
+       "Daily briefing: Psilocybin blocks side-effect of chemotherapy in mice"
+      ],
+      "container-title": [
+       "Nature"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         4
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.55126/ijzab.2026.v11.i04.038",
+      "title": [
+       "Zinc protects against arsenic induced neurotoxicity and reproductive damage in nulliparous female rats"
+      ],
+      "abstract": "(as (control), (e.g., (Mn-SOD, (n=32, (P<0.001). (P<0.001). (P<0.05 (vs. (vs. 0.046 0.094 0.69 0.82; 1 1.112 1.20% 1.888 13.00 16.67 18, 18. 2.45% 27.27 3.85% 30-55% 35-42%, 5 50 50 55-80% 7.14 8 8.00 a a activities activities affecting affordable against alone alone alone), also and and and and and and and and and antioxidant antioxidant Arsenic arsenic Arsenic arsenic arsenic arsenic arsenic-induced arsenite, both brain brain brain, by by by catalase, caused cerebellum, cerebral cerebral Co-administration contamination control controls; cortex, cortex; could counteract Cu/Zn-SOD, damage dams dams, day day decreased defenses development drinking dropping during effects: enhancing enzyme enzyme evaluate explored exposed exposure exposure fell fetal fetuses fractions from gestation gestational GPx, GR, group) GST) health. hippocampus. impairment, in in in in in in in in increasing indicate induces It limiting lipid lipid lipid live loss loss low-dose low-dose marked markers maternal maternal maternal may MDA/g mitochondrial model. nmol normal of of offers On or outcomes oxidative oxidative oxidative oxidative P<0.001) P<0.001) P<0.001). per peroxidation peroxidation peroxidation. plus populations. poses post-implantation post-implantation ppm ppm ppm pregnancy, Pregnant pregnant pronounced protect protection rat rats received recovered reducing represent reproductive reproductive reproductive reproductive results reversed rising risks robust sacrificed safe, serious sharply significant sodium strategy stress stress stress study substantially supplementation supplementation that the the the these These This tissue to to to to to to toward toxicity toxicity toxicity triggered using values vs. vs. water water were whether while Wistar with zinc zinc zinc zinc zinc Zinc ZnCl₂), ± ± ± ± ± ± ±",
+      "container-title": [
+       "International Journal of Zoology and Applied Biosciences"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         31
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.31234/osf.io/txgq2_v3",
+      "title": [
+       "Altered States: Enhanced Potential? A Qualitative Content Analysis of Reddit Accounts of LSD and Psilocybin Mushroom Use During Sport and Exercise"
+      ],
+      "abstract": "(LSD) 120 120 120 149 149 15 21 25 288 324 473 473 504 52 86 91 95 a a a absence accounts accounts accounts accounts accounts accounts accounts. accounts. acid addressed adverse Affective, alone also an analysis, and and and and and and and and and and and and appeared appeared applied basis categories categories. change changes changes. claim claims, coded codes communities. conclusions contained containing content described described described described describing develop did did diethylamide direction direction. during Each eligible Energy evaluate evaluate evaluated evidentiary examined exercise, exercise-related exertion experience. experiences experiences extracted. Fifteen first-person five for For four from how how impairment, improvement, improvement, improvement. in in in in in included independently independently inductive limit lysergic met metric. mixed Most mushrooms no not of Of of of of of Of Of of of on one. open-coded or or outcomes outcomes, perception performance Performance performance performance performance, performance, performance. precaution present psilocybin r/LSD r/shrooms records Reddit relied reported reported researchers researchers revise risk, screening. Searches self-reported Self-selection separately. six six social spiritual sport sport- study subjective ten terms that The the the the the the the the their their their their then these these, they they they they those thread threads, three three to to to two two unclear users users users using usually verified were what When whether with without yielded",
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         28
+        ]
+       ]
+      },
+      "type": "posted-content"
+     },
+     {
+      "DOI": "10.3389/fpsyt.2026.1866881",
+      "title": [
+       "The subtle science: a systematic review of psilocybin magic mushroom and truffle microdosing"
+      ],
+      "abstract": "(five (MM) (n=1) (n=2 (n=4), (PRISMA) (PROSPERO; , 14% 3,262 86% a a a across across adults adults adults. adults. adverse adverse adverse All among and and and and and and and and and and and and and and and and and and and and and and Approximately Argentina, articles assessed at be be benefits benefits, between bias bias build but but but cannot causal causal certainty characterized. cognition, competing concerns conducted conflicts conflicts controlled CRD42023428107). CRD42023428107. creativity, criteria. curiosity, declared dependence, determine determine diagnoses, did did disclose Discussion dosing dosing dosing each), effect effects Eleven eligible. enhance ensure events events events, evidence evidence evidence existing Extreme followed for for for for for for four four funding funding Future grown had has health health health health, health, heterogeneity However, https://www.crd.york.ac.uk/prospero/ identified identifier implemented improve improvements. in in in included inclusion inferred. interest interest. interests. International internationally Introduction is Items least literature low, magic majority majority Mandatory may measures. medical mental mental met Meta-Analyses Methods microdoser Microdosing microdosing microdosing microdosing microdosing microdosing microdosing mild. MM MM MM MM MM mostly mostly motivations motivations mushrooms Netherlands, no non-medical not not of of of of of of of of of of of of of of of of on only or or or or outcome outcomes. pain, perceived physical poorly popularity, potential Preferred preparations, preparations. prioritize profile Prospective protocols protocols protocols psilocybin psilocybin psilocybin psilocybin purpose qualitative qualitative quantitative randomized Register registered registration related relationships relationships, remains report reported reported reported reported, Reporting reporting research Results review review review Reviews Reviews Risk risk safety sample self-reported senses should should six Slovenia Some some sources sources. standardized States Studies Studies studies studies studies studies) studies. substance substance-specific supporting synthesize systematic systematic Systematic Systematic Sytematic the The the the the the the The The the the they this This those to to to to to total transparency trials truffles truffles truffles truffles truffles truffles United use, used variety was was was was was well-being, well-powered were were were were were with with with",
+      "container-title": [
+       "Frontiers in Psychiatry"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         19
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.51470/plantarchives.2026.v26.no.2.117",
+      "title": [
+       "UNREVEALING THE BIOCONTROL EFFICACY OF SPENT MUSHROOM COMPOST AGAINST BACTERIAL WILT DISEASE IN TOMATO CAUSED BY Ralstonia solanacearum"
+      ],
+      "abstract": "(SMC) (Solanum a a A. A. A. activity against Agaricus alkaline amendment an and and and and and and antagonistic approach as as assays Bacterial bacterial bacterial bisporus bisporus bisporus, bisporus, Button by caused characterization. compost compost concentration constraint contained culture demonstrated diseased eco-friendly edodes enhanced especially evaluated exhibited experiments findings for for from from from from further greatest growth higher identified In in incidence. increased. increasing indicate inhibition integrated is is isolated Lentinula levels lycopersicum), macro- major management management. micronutrient morphological mushroom mushroom of of organic particularly pathogen plants Pot production promising, R. Ralstonia reducing shiitake showed significantly slightly SMC SMC SMC, SMC, SMC. solanacearum, solanacearum, spent study sustainable, than that that that The the the These This through to tomato tomato tomato tomato tomato. value-added vitro was was weathered weathered weathered while wilt wilt wilt wilt with worldwide. yield",
+      "container-title": [
+       "Plant Archives"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         16
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1016/j.gene.2026.150573",
+      "title": [
+       "Artemisinin protects melanocytes against oxidative stress-induced damage via activation of the nrf2/ho-1 pathway"
+      ],
+      "container-title": [
+       "Gene"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.24976/discov.med.202638211.209",
+      "title": [
+       "FTO/EFNB2 Axis Protects Retinal Ganglion Cells Against H2O2-Induced Oxidative Damage"
+      ],
+      "abstract": "(EFNB2) (EPHB4) (FTO) (H2O2)-induced (p (p (p (p (p (RGC) (ROS) (TON) 0.001), 0.001). 0.001). 0.001).Conclusions: 0.01). < < < < < a a a accumulation, activation, activity, acts against against alleviated an and and and and and and and and and and and and and and and and and apoptosis apoptosis, apoptosis, apoptosis, apoptosis-related are as as as assays assess associated axis B2 B4 Background: Bax by caspase-3 caspase-3 caspase-3 causes cell cell cleaved concentration-dependent concentration-dependent conducted confirm damage damage damage. downstream dysfunction. effector effects effects EFNB2 EFNB2 EFNB2 EFNB2 EFNB2 EFNB2 EFNB2 EFNB2 EFNB2, elevated elevated enhanced EPHB4 EPHB4 Ephrin erythropoietin-producing establish exacerbated examined experiments exposed expression expression expression, expression, fat first from FTO FTO FTO FTO FTO FTO FTO FTO FTO-mediated FTO.Results: FTO/EFNB2 further further Gain- ganglion gene H2O2 H2O2 H2O2-induced H2O2-induced H2O2. hepatoma how however, hydrogen in in in in in in in in in increases induction injuries injury injury, injury; investigation is is is isolated it it its knockdown knockdown knockdown Knockdown leading levels levels loss loss-of-function manner mass may mechanism model. models. Moreover, nerve neuropathy neuropathy obesity-associated of of of of of of on on optic optic optic overexpression overexpression overexpression overexpression overexpression.Methods: oxidative oxidative oxidative oxidative oxidative oxidative oxygen performed peroxide plasmids Primary progressive protection protective protective proteins. reactive receptor reduces reductions regulates represent Rescue retinal reversed RGC RGC RGCs RGCs RGCs RGCs RGCs ROS ROS shielded species stress stress, study suppressed survival, the the the the the The these This through to to to to to Traumatic traumatic treatment unclear upregulates upstream. using verified viability, viability, visual vitro vitro, warranting We well were were were whether whether while with with",
+      "container-title": [
+       "Discovery Medicine"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         8,
+         24
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1002/sen2.70043",
+      "title": [
+       "AS1517499 Protects Auditory Hair Cells Against Cisplatin‐Induced Damage In Vitro"
+      ],
+      "abstract": "(HCs). (ROS), a a a ABSTRACT activity. adverse against agent airway and and and antigen‐induced apoptosis, apoptosis. applied AS1517499 AS1517499 AS1517499 AS1517499 AS1517499 AS1517499 AS1517499, attenuates auditory been by cancer caspase‐3 cell cells cells cellular chemotherapy cisplatin‐based Cisplatin‐induced cisplatin‐induced cisplatin‐induced cisplatin‐induced cisplatin‐induced cisplatin‐related cochlear common contributes critically cytokines, damage damage decreases demonstrates disease, effect effect effectively effects effects effects enhances exerts explant‐cultured from Furthermore, generation Graves' hair has has HC HC HEI‐OC1 However, hyper‐responsiveness, impairs in in in in In in in including inhibiting inhibitor, injury. into investigated involved is is is life limited. loss Mechanistically, mitigates model. models novel of of of of of of on on on ototoxicity ototoxicity. ototoxicity. Our oxygen pathway patients. preliminarily preventing progression. protective protective protects pro‐inflammatory quality reactive regulating research results settings, several showed shown signaling significantly species Specifically, STAT6 STAT6 study study study, suggest survival, system Taken that that that the the the the the the thereby these this this this This to together, tumor vivo we which",
+      "container-title": [
+       "Sensory Neuroscience"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.54648/cola2026071",
+      "title": [
+       "Limiting exorbitant jurisdiction for cartel damage actions against single economic units"
+      ],
+      "abstract": "& (for a a actions against against all allows and and anticompetitive applicable are argues article as As Authority availability Bahrain. be been belonging bis bis Brussels Brussels by cartel cases choice choose claims conduct). confers confirmed consequences consequences. corporate countries, Court Court court courts damages. defendants domicile drafted, economic effect effects. Electricity entities EU, EU-domiciled for for for for foreseen forum from fundamental Government grant groups has have having held I I In in in in infringer instance international it its its itself jointly jurisdiction jurisdiction jurisdiction jurisdictional jurisdictional Justice justify large law legal liability liable limit limited may multiple necessary neither None nor of of of of of of of of operations opportunity ought part plaintiffs plaintiffs principles provides quasi-extraterritorial reasoning reasoning Regulation Regulation, repercussions ruling same seems serious severally shopping. single stems subsidiaries subsidiaries subsidiary Sumal Sumal Sumal, taking that that the the the the the The the the the the the the the the the the the these third-country This This through through to to to to to underlying underlying unilateral unilaterally unit upon virtually was Water were when where which with within",
+      "container-title": [
+       "Common Market Law Review"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         1
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.21608/ejchem.2026.455894.12838",
+      "title": [
+       "Vildagliptin Protects Against Cardio- And Hepato-cellular Toxicity Caused By Adrenaline"
+      ],
+      "container-title": [
+       "Egyptian Journal of Chemistry"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         1
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.3389/fendo.2026.1898677",
+      "title": [
+       "Hashimoto’s thyroiditis both promotes and protects against papillary thyroid cancer"
+      ],
+      "abstract": "(HT). (PTC) (TIME) + + a a a aiming also also Although and and and and and and associated association autoantibodies, between between between body cancer CD4 CD8 cells, cells, clinical complicated conditions connects contributions developing development, discuss diseases diseases. during environmental evidence evidence examines explores factor factors, fill for for foundation Further gaps genetic growing gut Hashimoto’s hormone how However, HT HT HT HT. immune immunological improved in in interact. involvement is is is it It key linkages, macrophages, major mechanisms microbiota microenvironment molecular molecules narrative needed networks, non-coding of of of of our outcomes. papillary patient personalized predisposition, provide PTC PTC PTC regulatory regulatory relationship remain remodeling research review risk RNA subsets, suggests summarizes T T T-cell target that that The the the the the the the the the the theoretical therapies these these This thyroid thyroid-stimulating thyroiditis TIME. to to to tumor tumor-associated two two two unclear. understanding We with with",
+      "container-title": [
+       "Frontiers in Endocrinology"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         2
+        ]
+       ]
+      },
+      "type": "journal-article"
+     }
+    ]
+   }
+  },
+  "openalex 10.1038/d41586-026-02812-x": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1038/d41586-026-02812-x": {
+   "resultList": {
+    "result": [
+     {
+      "doi": "10.1038/d41586-026-02812-x",
+      "abstractText": null
+     }
+    ]
+   }
+  },
+  "semanticscholar 10.1038/d41586-026-02812-x": {
+   "abstract": null
+  },
+  "openalex 10.1038/d41586-026-02744-6": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1038/d41586-026-02744-6": {
+   "resultList": {
+    "result": [
+     {
+      "doi": "10.1038/d41586-026-02744-6",
+      "abstractText": null
+     }
+    ]
+   }
+  },
+  "semanticscholar 10.1038/d41586-026-02744-6": {
+   "abstract": null
+  },
+  "openalex 10.1038/d41573-026-00158-7": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1038/d41573-026-00158-7": {
+   "resultList": {
+    "result": [
+     {
+      "doi": "10.1038/d41573-026-00158-7",
+      "abstractText": null
+     }
+    ]
+   }
+  },
+  "semanticscholar 10.1038/d41573-026-00158-7": {
+   "abstract": null
+  },
+  "openalex 10.1016/s0262-4079(26)01439-9": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1016/s0262-4079(26)01439-9": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.1016/s0262-4079(26)01439-9": {
+   "abstract": null
+  }
+ }
+}

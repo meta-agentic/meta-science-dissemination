@@ -1,0 +1,495 @@
+{
+ "captured_at": "2026-12-30T20:07:27+00:00",
+ "item": {
+  "id": "science_news:782f970b43b160f8",
+  "source_id": "science_news",
+  "title": "Outspoken virologist who defended pandemic measures says university fired her",
+  "link": "https://www.science.org/content/article/outspoken-virologist-who-defended-pandemic-measures-says-university-fired-her",
+  "summary": "Angela Rasmussen, who has more than 500,000 followers on X, lost her job at the University of Saskatchewan after row over flu-infected ostrich flock",
+  "doi": "10.1126/science.zpne44r",
+  "author": "Jocelyn Kaiser",
+  "published_at": "2026-12-23T02:15:00+00:00",
+  "fetched_at": "2026-12-30T20:00:33+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.zpne44r",
+  "title": "Outspoken virologist who defended pandemic measures says university fired her",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-12-23",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "Angela Rasmussen is a virologist",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "Angela Rasmussen defended pandemic measures",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "Angela Rasmussen says the university fired her",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "Angela Rasmussen has more than 500,000 followers on X",
+   "type": "quantity",
+   "numbers": [
+    "500,000"
+   ]
+  },
+  {
+   "text": "Angela Rasmussen lost her job at the University of Saskatchewan",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "Angela Rasmussen's job loss followed a row over an ostrich flock",
+   "type": "causal",
+   "numbers": []
+  },
+  {
+   "text": "The ostrich flock was infected with flu",
+   "type": "attribution",
+   "numbers": []
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": []
+  },
+  "crossref search": {
+   "message": {
+    "items": [
+     {
+      "DOI": "10.1126/science.zpne44r",
+      "title": [
+       "Outspoken virologist who defended pandemic measures says university fired her"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         23
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.2460/ajvr.26.11.0481",
+      "title": [
+       "Tracking Trichinella: University of Saskatchewan graduate investigates cryptic Arctic parasite"
+      ],
+      "container-title": [
+       "American Journal of Veterinary Research"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         17
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.32396/zkwnx603",
+      "title": [
+       "Building Semantic Vectors in Dënë Sųłıné"
+      ],
+      "abstract": "a a against aid Alberta, allow analysis and and and and Athabaskan be can Canada Canada. capture classifications compare compares comparison comparison comparison computational computational computational computationally consistent. Cosine cost could could created created creation creation demonstrates Dene develop dictionary dictionary do Dënë Dënë Dënë each efficiency efficient entries entries. entry. find for for for generally. have help human in in in Indigenous investigates is is keep lack language language language, languages Linguists Manitoba, manual manually Many meaning meaning. measurements methods methods methods methods. more need Northern northern Northwest Nouns of of of of of of of paper paper potential precise purely resource resources resources. resources. reviewers. same same Saskatchewan, semantic semantic Semantic semantic separated similarity southern spoken successfully Sųłıné Sųłıné Sųłıné Territories tested that the the the the the the the the the the there This this This This this, throughout time to to To to to to two two update used used using vectors vectors vectors verbs way ways we were were whether whether whether with with word words words",
+      "container-title": [
+       "USURJ: University of Saskatchewan Undergraduate Research Journal"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         24
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.21203/rs.3.rs-11196270/v1",
+      "title": [
+       "Cognitive and Functional Impairment After Mild-to-Moderate COVID-19 in Older Adults: A Longitudinal Study with Pre-Pandemic and Non-Infected Comparisons"
+      ],
+      "abstract": "(13%, (16%, (78%, (89%, (93%), (95% (MMSE) (n (n (p (p (p (t1 0.01) 0.01) 0.01). 0.01). 0.02) 0.02) 0.03) 0.03). 14.0], 3.4-fold 31) 31) 32 4.2-fold 42% 62 65 < < < < = = = = = = [1.31, a a a a a abnormal abnormal Abstract additional adults age, aged also and and and and and and and and and and and assessment assessment assessment. assessments association associations at at at At Background Baseline between between Care cases characteristics, CI Clinical Clinical clinical cognition cognitive cognitive cognitive comparable compared compared Conclusions COVID-19 COVID-19 COVID-19 COVID-19 COVID-19 COVID-19 decline dementia Dementia Dementia demographic divided education evaluate Examination experienced found functional functionality group group groups. groups. had had higher higher history improvements in In in in in-person including increase into Katz least least level, long-term long-term longitudinal lower mean Methods mild Mini-Mental MMSE months. Most No non-COVID-19 non-COVID-19 non-infected number. of of of of of of Older one one or or Orientation orientation oxygen p p p p p participants participants peers. Personal pre-COVID pre-COVID-19 pre-pandemic Rating Rating Results retrospective risk risk risk risk score scores sex, showed showed spatial State study, sub-items t2 t2 t2), t2, temporal the the The the the the the They this time To to to two underwent underwent use, vaccination variables, was were were were who with with with with years ≥",
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         23
+        ]
+       ]
+      },
+      "type": "posted-content"
+     },
+     {
+      "DOI": "10.24832/jpkp.v19i2.1398",
+      "title": [
+       "Post-Pandemic Differences in Foundational-Course Performance at an Indonesian University"
+      ],
+      "abstract": "(2018–2024), 2023 2024 4,190 a a a about academic across across across administrative aims although and and and and and and and and and and approximately assessment at becomes Business Business—using by by cannot causation. cohort cohort cohort cohort, cohorts cohorts cohorts cohorts compares comparisons, compulsory concludes consistent correlated. correlations. course courses courses courses. courses—Introductory cross-course descriptive design deviation deviation diagnostic differences differences dispersion disruption distributional document Drawing Economics Economics Economics Economics, Economics, Economics. education, education, entry entry establish evidence existing extend Faculty final for for for for foundational foundational half higher higher in in in in in in in in in incoming indicators, Indonesian Indonesian instruments, into Introductory is is it It largely lies lowest Mathematics Mathematics more much multiple novelty of of of of on on on one outcomes pandemic-related partial performance Performance performance post-pandemic post-pandemic pre- projections. providing public quantitative realized recommends records Recovery recovery redesigning regression rests Score scores selective seven single-institution standard standard standardized Statistics strongly students study study study support, surveys targeted that the the the the The the The This three three to tracking uneven. university. using validated where widens, with",
+      "container-title": [
+       "Jurnal Penelitian Kebijakan Pendidikan"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         30
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.84210/jhqs-26000105",
+      "title": [
+       "Public Health Measures in Government and Private Schools of Islamabad during the COVID-19 Pandemic"
+      ],
+      "abstract": "(100% (100% (12.4 (15 (15.2%) (27.3%) (6.1%), (73.3%). (COVID-19) 0 0.001), 1 11.0 15 15 15. 18 18 2019 2021, 2021, 22.2%) 33 44.4%). 8 8 87.9%, 9.8; < administrators after against All and and and and and and and and and and and and and available be because before between between but by by changes channels children. classroom classroom classroom-level cleaning, cleaning, cohorting, communication communication coronavirus cough describes desk did differ differed. disease distancing, etiquette etiquette, February February feedback first for from government Government governments, had health higher hygiene in in in in in infrastructure Islamabad isolation items January level. mainly mandatory mask mask-use Masks May mean measures measures measures measures minimum months nearly non-random not not. of of of of on p Pakistan parent parents, persons, place priorities. private private private private) public rare. reopened reopening, reported respiratory sample school schoollevel Schools schools schools schools schools schools schools schools score scored scored Scores self-reported. should small, spacing. standards Structural study surveyed symptomatic teaching telephone than the The The This three to to training training Training transport transport universal, use using vaccines ventilation vs vs vs was was We were were were were were whether which while with yes/no",
+      "container-title": [
+       "Journal of Healthcare Quality &amp; Safety"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         30
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1016/j.jvscit.2026.102483",
+      "title": [
+       "Explantation of infected DETOUR bypass and repair of associated arteriovenous fistula using Esmarch-assisted vascular isolation technique"
+      ],
+      "container-title": [
+       "Journal of Vascular Surgery Cases, Innovations and Techniques"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.18822/byusu20260420-27",
+      "title": [
+       "The concept of \"digital punishment\" in the system of criminal law measures"
+      ],
+      "abstract": "\"digital \"digital (analysis (Article (Canada, (connection (emergency (isolation (judgments (state-coercive (study (surveillance 44, 44, 45 45, 47 47 47, 53.2 60 60), a A. access access access account achieving additional an an an and and and and and and and and and and and and and and and and and and application are are are Article Article Articles Articles as as as author's banking base basis be burdensome but by by by Canada, cassation category category; China China, Code Code Code), Code, Code. Code; communication, comparative comprises concept conducted consolidated consolidation consolidation, construction control core\" counsel, court courts), crime, criminal Criminal criminal Criminal criminal Criminal criminal Criminal Criminal Criminal criteria data defence determination determine digital digital digital digital digital digital digital digital digital doctrinal emerging empirical essential expanding experiment F. features findings: for for for foreign foreign form formal formulated from generalisation guarantees identified impact impossibility in includes including including independent individual. individualisation intersectoral into is is is isolation It its judicial judicial judicial judicial judicial Khokhrin, lability, Lapshin law law law legal legal legal legal legal legislation legislation legislative less mandatory materials measure, measures measures; method method method method. methodological Methods model model model) model); models nature); nature, necessary need normative normative norms norms not not object objects of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of on optimal or other possibility practice practice practice practice practice, preference principal proportionality Proposals proposed, punishment punishment punishment punishment punishment\" punishment, punishments Purpose purposes regulating regulation Research research: research: research: restriction restriction restriction restriction) restrictions restrictions revision. rights rights, risks rulings Russian Russian Russian Russian Russian S. scope scope services should social sources specific state studies. Subject subject subject subsistence). substantiate substantiated substantiated. supplement system system system system-structural systematised taking term that the the the the the the the the the the the the the the the the the the the The the the the the the The the the the the the the the the the the their three to to to to to to total two type USA), USA). V. with – – –",
+      "container-title": [
+       "Yugra State University Bulletin"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         30
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.18574/nyu/9781479844784.003.0012",
+      "title": [
+       "7. Anti-COVID- 19 Measures in North Africa as a Mirror of the Level of Democratic Consolidation"
+      ],
+      "container-title": [
+       "Governing in a Pandemic"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.21203/rs.3.rs-12065839/v1",
+      "title": [
+       "Where the Friction of Not-Knowing Comes to Rest: Generative AI, Borrowed Measures, and Judgment in University Study"
+      ],
+      "abstract": "( (GenAI) ) 28 46 a a a a a a a a a about about Abstract account against alone. an analysis and and and and and and and and and and another answers answers. anticipated arrangements artificial as as as asked asks assessed. assessment assessment, assessor’s at at Australian authorship authorship been before borrowed by bù calls came carries case China confirmation converge conversations could decisions design detection, difficulty difficulty difficulty difficulty, do doubt draws education effort effort enrolled fit followed formed friction friction Friction friction. from GenAI GenAI GenAI GenAI, generative goes governance had had has has higher how huì in in in in in in in Institutional institutional integrity intelligence It it it, it. itself. judgment, keep lay learners learning located locates machine. make matter matter measure measures: met movement much not not not-knowing of of of of of of of of of of of offers on on on on once one’s or own own participant participant’s people person, point preferences, problem question question. reduce relational relieved relocate Research research rest returned risk route same scenes second-language settle so standards start stayed study study study study study, supplies task tasks, tested that the the The the the the the The the the the the the the the the the The the the they This those to to to to took tool tools traveled turned uncertainty understanding unfamiliar universities, unusually up visible. voice, well were what when where where where which which which who with with with wording",
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         25
+        ]
+       ]
+      },
+      "type": "posted-content"
+     },
+     {
+      "DOI": "10.30907/jcopolicy.vi72.939",
+      "title": [
+       "القيادة السياسية وإدارة الأزمات الدولية: دراسة مقارنة للرئيس دونالد ترامب والمستشارة أنجيلا ميركل في اثناء جائحة كورونا 2020",
+       "Political Leadership and International Crisis Management: A Comparative Study of President Donald Trump and Chancellor Angela Merkel during the COVID-19 Pandemic in 2020"
+      ],
+      "abstract": "\"إلى \"القيادة \"ترامب\" \"ترامب\" \"ميركل\" \"ميركل\" (كمتغير (كمتغير أسهم أضعف أكثر ألمانيا أن أن أنماط أو أوجه أي إدارة إدارة إدارة إدارة إدارة إطار إلى اتسم اتسم اختلاف افتراض الأزمات الأزمات الأزمات الأزمات. الأزمة، الأكثر الألمانية الأمريكي الأمريكية الأمريكية، الأولى الإجابة الاستجابة الاستقطاب التشابه التنسيق الثقة الثقة الثقة الجائحة. الجائحة، الجماعية. الحالات الحالة الخبراء الدراسة الدراسة الدراسة الدول الدول الدول الدولتين الدولية الديمقراطي الرئيس السياسي السياسي، السياسية السياسية السياسية السياسية السياسية الشخصية الشفافية الصحية، العلمية العلمية، الفيدرالي الفيدرالي.\" الفيدرالي، الفيدرالي، القيادة القيادة القيادة القيادة القيادة. القيام المؤسسات، المؤسسية المؤسسية المتحدة المجتمعية، المعرفة المقابل، المقارن المقارنة المنهج المنهج الموجة النتائج النظام الوصفي–التحليلي الوطنية. انطلاقًا بالاعتماد بالاعتماد بتحليل بتسييس بحثي بدرجة بقدراتها بناء بنمط بنيتها بين بين تابع)؟\"، تباين تحاول ترسيخ تساؤل تشابهًا، تصميم تعزيز تعميق تفسير تقارب تلعب تماسكًا تمهيدًا جائحة جائحة جسدت جوهري حاسمًا خطاب خلال خلال خلال خلال خلال دورًا ذا رئيس رغم ساهم شعبوية، صحية طبيعة عقلانيًا، عكست على على على على على على على فاعليتهما ففي فقط في في في في في في في في في في في في في قياديًا قياديًا كبيرة كورونا، كورونا، لإجراء لإدارة لا لتحليل لتشابه للتعرف للقيادتين ما ما متغير متغيري متناقض مدى مستقل) مع مقارن من من من مواجهة مواجهة نتائج نجاح نجاح نزعة نظامها نظرًا نمطي نموذجًا نموذجًا نوع وأضعف وأظهرت وإنما واعتماد واعتمدت والاختلاف والاقتصادية والتشكيك والتنسيق والديمقراطية، والسلوكية، والمؤسسات والمجتمعي. والمسؤولية والمستشارة والولايات وتأثيرها وتخلص وجود وحقق وذلك وسماته وقدرته وقوض ونظامها يؤثر يتحدد يرتبط",
+      "container-title": [
+       "مجلة العلوم السياسية"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         1
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.2147/nss.s609343",
+      "title": [
+       "Pandemic Dreams of Japanese University Students During the COVID-19 Pandemic: A Time-Series Analysis of Three-Year Trends in Occurrence and Characteristics of Dream Recall"
+      ],
+      "container-title": [
+       "Nature and Science of Sleep"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1177/13591053261516247",
+      "title": [
+       "Bifactor and confirmatory factor analytic models of the Fatalism Scale in a New York City college sample at the height of the COVID-19 pandemic"
+      ],
+      "abstract": "(CFA) (EFA) (FS) (with 1592 a a a a across after al.’s an analyses analysis analysis analysis analysis), and and and and and are associated behavior, behaviors, bifactor bifactor but CFA City college comprising conceptual confirmatory construct. Contrary core correlated COVID-19 COVID-19 COVID-19 deaths diagnosis, differentially dimensions during et evinced examined excluded exploratory factor factor factor factors Fatalism fatalism Fatalism fatalism focus four four-factor gender, groups, half half. health hypotheses, important in in intentions. intentions. invariant is item luck, measures Measures model model models models networks, New of of of of of of of on on on one other pandemic. participants’ pessimism. plausible powerlessness, predetermination, predictor protective psychometric questionable race/ethnicity ran random rare. Results risky sample sample Scale Shen should socializing, structure students Subscales supported tested the the the the the then This three to unidimensionality. unique using vaccine vaccine validity variable was We We were with York",
+      "container-title": [
+       "Journal of Health Psychology"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         30
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.56201/wjeds.v9.no7.2024.pg30.46",
+      "title": [
+       "Measures for Improving the Entrepreneurial Skills Development of University Students in Nigeria"
+      ],
+      "abstract": "(MIESDUSQ). 0.05 0.74. 1,724 12-item 2.50 2.50 60 680 820 a a a a a a above access across Additionally, Agree, Agree, agreement, aided alignment all along Alpha among among analysis and and and and and and assistants at at Based below calculated coefficient collected conducted conducted consisted cooperative could Cronbach Cross curriculum cut-off Data descriptive design designed Development development deviation; Disagree, Disagree. disagreement. distributing Ebonyi educat Education Education, employed employed enhance enhancement ensure Entrepreneurial entrepreneurial entrepreneurial establish experiences. Faculty Faculty female findings findings, for four-point from hypothesis implementing improve Improving in in in in in In in include indicated indicated indicated industry instrument’s internships, it items level Likert male mandatory mean mean Measures mentorship method, needs, Nigeria. Nigeria. not null of of of of of of of of of of of on on on other other part performed population population. practical practical primary programs programs, provide questionnaire questionnaire questionnaire questions real-world recommended, reliability reliability, Research research respondents. resulting River robust scale: score scores scores significance. significantly Skills skills skills standard State State. statistic strategies Strongly Strongly structured students Students students students students students students. study study study's survey t-test test test that that The The the the The the the the The the the the The the the the The the the these these things, This titled To to to to to training training trial universities universities University university university University, using using using value was was was was was was was were were while who with with with with words, would",
+      "container-title": [
+       "WORLD JOURNAL OF ENTREPRENEURIAL DEVELOPMENT STUDIES"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         7
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1061/nhrefo.nheng-3059",
+      "title": [
+       "Review of\n                    <i>Disabled Power: A Storm, A Grid, and Embodied Harm in the Age of Disaster</i>\n                    by Angela Frederick New York University Press, New York, NY, 10003; 2025; ISBN 9781479828135; 272 pp.; $89.00."
+      ],
+      "container-title": [
+       "Natural Hazards Review"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2027,
+         2,
+         1
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.37491/unz.114.2",
+      "title": [
+       "Response Measures Applied by the National Agency on Corruption Prevention to Political Parties for Violations of Budget Legislation"
+      ],
+      "abstract": "a a a a a a a a a activities acts. address adequate Administrative administrative administrative administrative administrative administrative Agency Agency Agency Agency Agency Agency Agency Agency. Agency’s aimed allocated allocated already An an analyse analyses and and and and and and and and and and and and and application application, applied applied applied applied applied are argued article article as as as at authorities based bodies bring budget budget budget budget Budget budget budget Budget Budget budgetary by by by by by by by by by by by cases claim, claims claims classify Code coercion coercive combination combine, committed committed compliance. constitutes control Corruption Corruption Corruption Corruption Corruption Corruption Corruption’ counteracting court current current deficiency, demonstrated detected determination determination determination determine determine develop does drawing employed empower enforcement ensure ensuring established examine examined. exercise facts fails failure features finance finding for for for for for for for formal framework framework funding funding funding funding funding, funds funds funds funds funds funds funds further general governing governing grounds has hermeneutic heterogeneous However, improving in in in in in in in intended intended. intended. interests, interpret is is is is is is is is issued It it it It It it its judicial judicial judicial law lawful Laws legal legal legal legal legal legal legal legislation legislation legislation legislation legislation. legislative legislative legislative lies measure measure measures measures measures measures measures. mechanism method method method methodological methods. misuse misuse misused more National National National National National National nature nature nature, nature, nature. not notification of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of of offences, on on on on on on on on only or order orders, other other other over Parties parties parties, parties, parties, parties. party party place political Political political political political political political political predominantly Prevention Prevention Prevention Prevention Prevention Prevention Prevention preventive primarily principal procedural Procedure property proposals proposed protocols provide provides provisions provisions public purpose purpose. purposes purposes recovery recovery recovery relevant relevant repeated represents requests research response response response response response restoration restorative results scientific securing seeking seeking severe shortcoming simultaneous since single specific specific spent state state state state state State state state state State State State’s statutory structural study sufficient suspension suspension system system system systemic targeted temporary terminating termination termination termination termination-oriented than than that that that that The the the the the the The the The the the the The the the the the the The the the The the the the the the the The the the the the the the the the the the the the the the the The the the the the the the the the the the their their their these this this those those to to to to to to to to to to to to to to to to To to to to Ukraine Ukraine, Ukraine’, unlawfully. up use use used used used used violations violations violations violations violations violations. was was was well whereas within without ‘On ‘On",
+      "container-title": [
+       "University Scientific Notes"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         3
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.15826/izv2.2026.28.3.041",
+      "title": [
+       "Measures against Sea Robberies in Medieval England"
+      ],
+      "abstract": "(particularly a a a A a a across acts acts addresses adjudication, against against all and and and and and and and and and and and and and applied article as associated at at at attacks attempting attitude between body by by campaigns. cases century, changing collected committed communities compelled complexities concern countries creating crimes criminalizing designed difficulties difficulty directions disruption distinct distinct distinguishing during duties emergence emergence enforcement engendered England), England. English English English ensure existing failed features fight First fleet for for foreign foremost, from fundamental funded goods. granting high However, in in in in in in ineffective initiate interested interpretation into introduction involved issuance, issue it jurisdiction jurisdiction largely law legislation legislative letters main maintaining maritime maritime maritime maritime maritime maritime measures measures medieval medieval medieval merchants military navigation. neighbouring occurred of of of of of of of of of of of of of of of of of of only order organize over Parliamentary patrols petitions piracy policy policy primary problem problem problems proper propose proved question reflect regarding regulating regulating relations reprisals, resolve resolve robbery robbery robbery robbery: safe safe-conduct sea, sea. sea. seas, seas. security security seizure, seizures seizures separating serve shift ship ship ship sixteenth source sovereignty special specialized specific sphere state states statutes straining struggle studies study; the the the the the the the the the the The the the the the the the the The the the the the the the their their these they This this this this to to to to to to toward trade transportation unobstructed water with with with — —",
+      "container-title": [
+       "Izvestia of the Ural federal university. Series 2. Humanities and Arts"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         4
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.26857/jlls.2026.11.22.4.58",
+      "title": [
+       "Connections Between University Students’ Conceptual Statements of Leadership and Their Self-definitions as Leaders and Followers: An Analysis of Reflective Journals from a General Education Leadership Course"
+      ],
+      "container-title": [
+       "Journal of Lifelong Learning Society"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         30
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.68193/ujlj.2026.6lbu8afj",
+      "title": [
+       "ADVANCING THE UTILISATION OF NONCUSTODIAL MEASURES IN NIGERIA: AN ANALYSIS OF THE NORMATIVE PRINCIPLES AND LEGAL FRAME WORK."
+      ],
+      "abstract": "(Tokyo 1999 2003. 2015, 2019 a a a a a accountability, accountability, Act Act Act adequacy Administration administration. adopts advocacy aimed alongside alternative an analysis and and and and and and and and and and and and and and and and appraisal as at attention Bangkok Beijing between campaign, capacity, Child co-ordination, Community community community-based community-based component comprehensive conceptual concludes Constitution contemporary convergence Correctional corrections corrections, criminal Criminal critical decisions, deficits. deinstitutionalisation devoted dignity, distinctions diversion doctrinal doctrinal domestic effectiveness emerged employing European evidence-informed examines excessive Federal flexible for for framework framework, from funding, harmonisation, have human humane, identifies implementation implementation. incarceration including institutional institutional instruments, instruments, instruments. inter-agency international international interrogates intervention, is It It judicial justice Justice legal legal legal legal legality, legislation, literature Mandela measures Measures Measures, methodology, Minimum minimum more Nations Nelson Nigeria, Nigerian Nigerian Nigeria’s Noncustodial noncustodial Noncustodial normative of of of of of of of of offender on on on paradigmatic participation. Particular penal penal principles professional promoting proportionality, proportionate provisions, qualitative recommendations reflecting reform: regulations, rehabilitative reintegration reintegration. relevant relevant relevant reliance Republic research Rights Rules Rules Rules Rules), Rules, Rules, sanctions Sanctions Scholarly sentencing sentencing, sentencing, Service shift social Standard study study study subsidiary subsidiary sustainable systems, the the the the the the the the the the the the the the This This to towards training, undertakes United with within",
+      "container-title": [
+       "University of Jos Law Journal"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1111/aman.70151",
+      "title": [
+       "Sonic Socialism: Crisis and Care in Pandemic Hanoi"
+      ],
+      "container-title": [
+       "American Anthropologist"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         24
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     }
+    ]
+   }
+  },
+  "openalex 10.2460/ajvr.26.11.0481": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.2460/ajvr.26.11.0481": {
+   "resultList": {
+    "result": [
+     {
+      "doi": "10.2460/ajvr.26.11.0481",
+      "abstractText": null
+     }
+    ]
+   }
+  },
+  "semanticscholar 10.2460/ajvr.26.11.0481": {
+   "abstract": null
+  },
+  "openalex 10.1111/aman.70151": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1111/aman.70151": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.1111/aman.70151": {
+   "abstract": null
+  }
+ }
+}

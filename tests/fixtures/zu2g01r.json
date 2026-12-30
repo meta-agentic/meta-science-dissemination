@@ -1,0 +1,771 @@
+{
+ "captured_at": "2026-12-30T20:10:47+00:00",
+ "item": {
+  "id": "science_news:2ee5a121a06642e6",
+  "source_id": "science_news",
+  "title": "Are these killer whales out for revenge on humans—or just trying to play?",
+  "link": "https://www.science.org/content/article/are-these-killer-whales-out-revenge-humans-or-just-trying-play",
+  "summary": "Iberian orcas have been ramming boats off the coast of Portugal and Spain. But what looks like vengeance may have a more benign explanation",
+  "doi": "10.1126/science.zu2g01r",
+  "author": "Christa Lesté-Lasserre",
+  "published_at": "2026-09-04T01:05:00+00:00",
+  "fetched_at": "2026-09-06T11:34:12+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.zu2g01r",
+  "title": "Are these killer whales out for revenge on humans—or just trying to play?",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-09-04",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "Iberian orcas have been ramming boats off the coast of Portugal and Spain.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "Killer whales ramming boats may be acting out of revenge on humans.",
+   "type": "causal",
+   "numbers": []
+  },
+  {
+   "text": "Killer whales ramming boats may just be trying to play.",
+   "type": "causal",
+   "numbers": []
+  },
+  {
+   "text": "What looks like vengeance in the orcas' boat-ramming behavior may have a more benign explanation.",
+   "type": "causal",
+   "numbers": []
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": []
+  },
+  "crossref search": {
+   "message": {
+    "items": [
+     {
+      "DOI": "10.1126/science.zu2g01r",
+      "title": [
+       "Are these killer whales out for revenge on humans—or just trying to play?"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         4
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1515/9780691273082-010",
+      "title": [
+       "Chapter Nine SAVING KILLER WHALES"
+      ],
+      "container-title": [
+       "Wild Orcas"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1515/9780691273082-006",
+      "title": [
+       "Chapter Five LISTENING IN ON KILLER WHALES"
+      ],
+      "container-title": [
+       "Wild Orcas"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1515/9780691273082-003",
+      "title": [
+       "Chapter Two WHERE THE WHALES ARE"
+      ],
+      "container-title": [
+       "Wild Orcas"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1515/9780691273082-009",
+      "title": [
+       "Chapter Eight KILLER WHALE CULTURE"
+      ],
+      "container-title": [
+       "Wild Orcas"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1515/9780691273082-001",
+      "title": [
+       "Inside the killer whale world"
+      ],
+      "container-title": [
+       "Wild Orcas"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1515/9780691273082-012",
+      "title": [
+       "Index"
+      ],
+      "container-title": [
+       "Wild Orcas"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1515/9780691273082-011",
+      "title": [
+       "Bibliography"
+      ],
+      "container-title": [
+       "Wild Orcas"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1515/9780691273082-toc",
+      "title": [
+       "Contents"
+      ],
+      "container-title": [
+       "Wild Orcas"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1515/9780691273082-fm",
+      "title": [
+       "Frontmatter"
+      ],
+      "container-title": [
+       "Wild Orcas"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1515/9780691273082-013",
+      "title": [
+       "Acknowledgments"
+      ],
+      "container-title": [
+       "Wild Orcas"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1515/9780691273082-014",
+      "title": [
+       "Image Credits"
+      ],
+      "container-title": [
+       "Wild Orcas"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1515/9780691273082-002",
+      "title": [
+       "Chapter One HOW TO BE A KILLER WHALE"
+      ],
+      "container-title": [
+       "Wild Orcas"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1515/9780691273082-007",
+      "title": [
+       "Chapter Six FAMILY MATTERS"
+      ],
+      "container-title": [
+       "Wild Orcas"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1515/9780691273082-004",
+      "title": [
+       "Chapter Three IN THE FIELD"
+      ],
+      "container-title": [
+       "Wild Orcas"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1515/9780691273082-005",
+      "title": [
+       "Chapter Four ON THE HUNT"
+      ],
+      "container-title": [
+       "Wild Orcas"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1515/9780691273082-008",
+      "title": [
+       "Chapter Seven TANGLED UP IN FISHERIES"
+      ],
+      "container-title": [
+       "Wild Orcas"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         31
+        ]
+       ]
+      },
+      "type": "book-chapter",
+      "abstract": null
+     },
+     {
+      "DOI": "10.63095/nbseh.26.740324",
+      "title": [
+       "Wild Orcas: A Deep Dive into the World of Killer Whales, edited by Strager, H., &amp; DeNardo, C., Princeton: Princeton University Press, USA, 2026, 256 pp., US$35.00 (hardback), ISBN: 978-0-691-26984-9"
+      ],
+      "container-title": [
+       "Natural Built Social Environment Health"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         10,
+         7
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.21203/rs.3.rs-11554860/v1",
+      "title": [
+       "A Simple Population Viability Analysis for Southern Resident Killer Whales"
+      ],
+      "abstract": "(PVA) (SRKW) a a a a a AABM AABM Abstract abundance abundance abundance accounts achieve aged Alaska allowable also also an analysis analysis and and and and annual approach are as available Bay, Bayesian been California. catch Chinook Chinook Chinook Chinook Chinook Chinook coded context context critical declining develop developed due eastern ecologically effective effects employs endangered environment environmental ESA ESA. factors factors factors. fish-eating fisheries fisheries. for from from growth growth have have helps highlight I I importance in in in in in in in inadequate inbreeding including increases index index individuals. inhabits is is killer killer limiting limiting limits, listed listed logistic many mid-2000s Monterey nearshore negative negative noise novel numbers numbers numbers. of of of of of of of of of of of of on over-and Pacific Pacific pollutants, population population population population population populations positive prey primary providing PVA rates rates. regression reproductive Resident Salish salmon salmon Salmon salmon, Sea several shows simple Since size Southern Southern SRKW SRKW stan. subset suffer that that that that that the the the the the the the The The the the Their thereby they to to to traffic, Treaty under under under-harvest vessel viability whales whales which will",
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         18
+        ]
+       ]
+      },
+      "type": "posted-content"
+     },
+     {
+      "DOI": "10.1007/s10071-026-02104-x",
+      "title": [
+       "When orcas hit the rudder: what Iberian orca–boat interactions reveal about action explanations in animal cognition"
+      ],
+      "container-title": [
+       "Animal Cognition"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         9,
+         8
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     }
+    ]
+   }
+  },
+  "openalex 10.1007/s10071-026-02104-x": {
+   "abstract_inverted_index": {
+    "Since": [
+     0
+    ],
+    "2020,": [
+     1
+    ],
+    "Iberian": [
+     2
+    ],
+    "orcas": [
+     3
+    ],
+    "have": [
+     4,
+     16
+    ],
+    "repeatedly": [
+     5
+    ],
+    "interacted": [
+     6
+    ],
+    "with": [
+     7
+    ],
+    "sailing": [
+     8
+    ],
+    "vessels,": [
+     9
+    ],
+    "often": [
+     10,
+     55
+    ],
+    "targeting": [
+     11
+    ],
+    "rudders.": [
+     12
+    ],
+    "These": [
+     13
+    ],
+    "well-documented": [
+     14
+    ],
+    "interactions": [
+     15,
+     72
+    ],
+    "been": [
+     17
+    ],
+    "discussed": [
+     18
+    ],
+    "primarily": [
+     19
+    ],
+    "as": [
+     20,
+     77
+    ],
+    "play,": [
+     21
+    ],
+    "exploration,": [
+     22
+    ],
+    "maladaptation,": [
+     23
+    ],
+    "or": [
+     24
+    ],
+    "a": [
+     25,
+     34,
+     41
+    ],
+    "product": [
+     26
+    ],
+    "of": [
+     27,
+     61
+    ],
+    "cultural": [
+     28
+    ],
+    "transmission.": [
+     29
+    ],
+    "Here,": [
+     30
+    ],
+    "I": [
+     31,
+     68
+    ],
+    "argue": [
+     32
+    ],
+    "for": [
+     33,
+     91
+    ],
+    "complementary": [
+     35
+    ],
+    "interpretation.": [
+     36
+    ],
+    "This": [
+     37
+    ],
+    "phenomenon": [
+     38
+    ],
+    "also": [
+     39,
+     74
+    ],
+    "exposes": [
+     40
+    ],
+    "broader": [
+     42
+    ],
+    "explanatory": [
+     43
+    ],
+    "issue": [
+     44
+    ],
+    "in": [
+     45,
+     51
+    ],
+    "animal": [
+     46,
+     49
+    ],
+    "cognition:": [
+     47
+    ],
+    "complex": [
+     48
+    ],
+    "behavior": [
+     50
+    ],
+    "the": [
+     52,
+     89
+    ],
+    "wild": [
+     53
+    ],
+    "is": [
+     54
+    ],
+    "described": [
+     56
+    ],
+    "without": [
+     57
+    ],
+    "an": [
+     58
+    ],
+    "explicit": [
+     59
+    ],
+    "theory": [
+     60
+    ],
+    "action.": [
+     62
+    ],
+    "Drawing": [
+     63
+    ],
+    "on": [
+     64
+    ],
+    "cognitive": [
+     65
+    ],
+    "action-effect": [
+     66
+    ],
+    "approaches,": [
+     67
+    ],
+    "suggest": [
+     69
+    ],
+    "that": [
+     70,
+     94
+    ],
+    "rudder-directed": [
+     71
+    ],
+    "may": [
+     73
+    ],
+    "be": [
+     75
+    ],
+    "understood": [
+     76
+    ],
+    "actions": [
+     78
+    ],
+    "organized": [
+     79
+    ],
+    "around": [
+     80
+    ],
+    "anticipated": [
+     81
+    ],
+    "environmental": [
+     82
+    ],
+    "consequences.": [
+     83
+    ],
+    "The": [
+     84
+    ],
+    "orca": [
+     85
+    ],
+    "case": [
+     86
+    ],
+    "thus": [
+     87
+    ],
+    "highlights": [
+     88
+    ],
+    "need": [
+     90
+    ],
+    "action": [
+     92
+    ],
+    "models": [
+     93
+    ],
+    "can": [
+     95
+    ],
+    "travel": [
+     96
+    ],
+    "across": [
+     97
+    ],
+    "species,": [
+     98
+    ],
+    "ecological": [
+     99
+    ],
+    "contexts,": [
+     100
+    ],
+    "and": [
+     101
+    ],
+    "disciplinary": [
+     102
+    ],
+    "boundaries.": [
+     103
+    ]
+   }
+  },
+  "openalex 10.1515/9780691273082-010": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1515/9780691273082-010": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.1515/9780691273082-010": {},
+  "openalex 10.1515/9780691273082-006": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1515/9780691273082-006": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.1515/9780691273082-006": {},
+  "openalex 10.1515/9780691273082-003": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.1515/9780691273082-003": {
+   "resultList": {
+    "result": []
+   }
+  },
+  "semanticscholar 10.1515/9780691273082-003": {}
+ }
+}

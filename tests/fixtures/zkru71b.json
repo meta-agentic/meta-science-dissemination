@@ -1,0 +1,1233 @@
+{
+ "captured_at": "2026-12-30T20:04:46+00:00",
+ "item": {
+  "id": "science_news:d6a0719603a8f112",
+  "source_id": "science_news",
+  "title": "Springer Nature websites offline for days after cyberattack",
+  "link": "https://www.science.org/content/article/springer-nature-websites-offline-days-after-cyberattack",
+  "summary": "Minimal information offered about protracted outage raises questions and frustration",
+  "doi": "10.1126/science.zkru71b",
+  "author": "Sara Reardon",
+  "published_at": "2026-12-28T01:20:00+00:00",
+  "fetched_at": "2026-12-30T20:00:33+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.zkru71b",
+  "title": "Springer Nature websites offline for days after cyberattack",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-12-28",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "Springer Nature's websites were offline for days.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "The websites went offline after a cyberattack.",
+   "type": "causal",
+   "numbers": []
+  },
+  {
+   "text": "Minimal information was offered about the protracted outage.",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "The outage raised questions and frustration.",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "16.5% of Americans visit at least one untrustworthy website.",
+   "type": "quantity",
+   "numbers": [
+    "16.5"
+   ]
+  },
+  {
+   "text": "26.1% of Americans visited at least one untrustworthy website in 2020.",
+   "type": "quantity",
+   "numbers": [
+    "26.1",
+    "2020"
+   ]
+  },
+  {
+   "text": "44.3% of Americans visited at least one untrustworthy website in 2016.",
+   "type": "quantity",
+   "numbers": [
+    "44.3",
+    "2016"
+   ]
+  },
+  {
+   "text": "Americans who are exposed to untrustworthy websites average 46.0 visits.",
+   "type": "quantity",
+   "numbers": [
+    "46.0"
+   ]
+  },
+  {
+   "text": "In 2020, Americans exposed to untrustworthy websites averaged 22.8 visits.",
+   "type": "quantity",
+   "numbers": [
+    "22.8",
+    "2020"
+   ]
+  },
+  {
+   "text": "Untrustworthy websites made up 1.5% of news visits in 2024.",
+   "type": "quantity",
+   "numbers": [
+    "1.5",
+    "2024"
+   ]
+  },
+  {
+   "text": "Untrustworthy websites made up 1.7% of news visits in 2020.",
+   "type": "quantity",
+   "numbers": [
+    "1.7",
+    "2020"
+   ]
+  },
+  {
+   "text": "AI-generated sites reach 6.5% of Americans.",
+   "type": "quantity",
+   "numbers": [
+    "6.5"
+   ]
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": []
+  },
+  "crossref search": {
+   "message": {
+    "items": [
+     {
+      "DOI": "10.1126/science.zkru71b",
+      "title": [
+       "Springer Nature websites offline for days after cyberattack"
+      ],
+      "container-title": [
+       "AAAS Articles DO Group"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         28
+        ]
+       ]
+      },
+      "type": "dataset",
+      "abstract": null
+     },
+     {
+      "DOI": "10.66709/news-337749",
+      "title": [
+       "Indonesia’s latest fire crackdown raises questions over corporate accountability"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         3
+        ]
+       ]
+      },
+      "type": "posted-content",
+      "abstract": null
+     },
+     {
+      "DOI": "10.64628/aam.je4xu6sa5",
+      "title": [
+       "Controversy about a McGill law student raises questions about second chances"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         8
+        ]
+       ]
+      },
+      "type": "posted-content",
+      "abstract": null
+     },
+     {
+      "DOI": "10.33607/bjshs.v5isupplement.2469",
+      "title": [
+       "Controlling Physical Education Teaching, Need Frustration, and Bullying Across Offline and Online Contexts"
+      ],
+      "abstract": "(108 (i.e. (PE) 0.92). 12–16 14.03, 149 257 = = a about adolescent adolescents Adolescents’ age aggression analyse analyses analyses and and and and and and and and and and and and and and and and Anger anger, anger, anger, anger. anger. anger. anger. anger. are as associated associated associated associated Autonomy autonomy-supportive Background: basic be be behaviour behaviours behaviours best-fitting both both both. boys, bullying bullying bullying bullying bullying bullying bullying, bullying, bullying-related but climate. closely collected compared completed composite Conclusion: conditional conditional conditional Confirmatory connected control), controlling controlling controlling controlling controlling controlling controlling Cross-sectional cyberbullying cyberbullying cyberbullying cyberbullying cyberbullying. cyberbullying. data data. education education, effects examined excessive experiences experiences factor findings four from frustrated frustration frustration frustration, frustration, frustration. girls; Grounded highlight how identity-based in in in in in in in indirect interpersonal intimidation intimidation intimidation, is Keywords: known less lesson linked M may may measures Methods: model models more need need need Need need need need need-based need-supportive needs negative negative negative not observed of of of of of of of of offline online online ordering outcomes outcomes outcomes, parallel path path PE PE PE PE PE PE PE, perceived perceived perceptions perpetration perpetration perpetration, perpetration. personal physical Physical plausible positively positively positively positively practices praise, praise, praise, psychological psychological range reducing regard, regard, regard, regarding related related related relevance Results: satisfaction satisfaction, satisfaction, scores SD Self-Determination showed Significant specified Students students’ study support supporting survey teacher teacher teacher teaching, teaching, that the the The The the theoretically Theory, this Three through through through to to to to to to Traditional traditional traditional traditional traditional traditional use use use used verbal was was was were were were were were were whereas whether with with with with with years, yet",
+      "container-title": [
+       "Baltic Journal of Sport and Health Sciences"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         16
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.22363/2687-0088-47183",
+      "title": [
+       "Review of Anna Wierzbicka. 2025. The Nicene Creed in Minimal English: Why Christianity Needs Universal Human Concepts. Cham: Springer Nature"
+      ],
+      "container-title": [
+       "Russian Journal of Linguistics"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         15
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1186/s13635-026-00252-8",
+      "title": [
+       "Semantics-aware Petri net motifs for multi-stage ICS cyberattack modeling"
+      ],
+      "container-title": [
+       "Journal on Information Security"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         30
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1371/journal.pone.0346483",
+      "title": [
+       "Replaying twenty questions with nature: How much information survives replication in social science?"
+      ],
+      "abstract": "(i) (ii) (iii) a a a a a a about across across alone along among amount an and and and and and and and and and Applying as as at capture captured carried chain channel characterize cleanly common comparing corpora corpora. corpus-defined crisis current data debates defines demonstrate diagnostic diagnostics direct distinct do does downstream downstream economics effects effects. empirical end-to-end evaluation. evidence evidence, evidential experimental findings for forward four fraction framework framework framework from from greatest has have how how how identifying impact. in in indices—Capture, information information information information information information information information-flow information-theoretic information-throughput—computed into introduce is is is limits localize localizing loss, lost major may method methodological models modest move much mutual new normalized not not novel observed of of on only onward outcome. outcomes outputs pipeline pipeline. pipelines preserved. profiles provides proxy proxy, psychology publication Publication publication, published quantifies quantitative rate reforms replication replication replication replication replication replication, research research research results retained Retention, revealed reveals scale, scientific settings. signal signal signal-proxy social-science spanning systematic that that The the the the The the the The the These three through to to to transmit transmitted under underlying variability variability, varies We where where Yet",
+      "container-title": [
+       "PLOS One"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         16
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.3390/info17121225",
+      "title": [
+       "Dear AI, Keep Out? Silence and Shared Rules Across Cultural Heritage Websites"
+      ],
+      "abstract": "(0.2%) (11 (3.4%). (5.6%) (8.5%) (9.1%) (90.4%) 100 2026) 2267 31 36,788 3684 4 40,689 43 509 65,998 679 695 73 a a A a absence across against AI AI AI AI all all also although an an and and and and and and and archive archives. are at audit block Blocking blocking built by by chose collected come configurations consent. content content count crawler crawler crawlers crawlers crawlers, crawlers, crawlers. curated distinct divided domains. establishing Evidence explicitly far file, files first for for frequent from from fully Generative has hosts hosts hosts hosts hosts hosts hosts Identical in include including industry institutions into is is keep least libraries library library listed may measurement: mention more more museum museum museum, museums, name, none not October of of of of of Of of of of often on on on on one one. only operator, or organisations out partly permit provides readable recur recurring registrable restrict reveal robots.txt rule rule rules rules rules same search search, sector-wide sets; share so still study survey systems targets than than the the the the the The the them, them. these This tokens, tokens, total training training user-triggered web websites. whether who Wikidata with within without",
+      "container-title": [
+       "Information"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         1
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.21188/clr.45.3.11",
+      "title": [
+       "Legal Issues and Implications of the EU Listing Act: Focusing on the Disclosure of Inside Information in Protracted Processes"
+      ],
+      "container-title": [
+       "Commercial Law Review"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         11,
+         30
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1016/j.ins.2026.124065",
+      "title": [
+       "Graph-based regime-aware Q-transformers for explainable offline reinforcement learning"
+      ],
+      "container-title": [
+       "Information Sciences"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2027,
+         1
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1016/j.ins.2026.124497",
+      "title": [
+       "Task-aware representation and uncertainty regularization for offline meta-reinforcement learning"
+      ],
+      "container-title": [
+       "Information Sciences"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2027,
+         4
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1002/cpu.31107",
+      "title": [
+       "<i>Wall Street Journal</i>\n                    report raises questions of whether more hours of ABA improves outcomes"
+      ],
+      "abstract": "(Arsenal (Cerberus (Charlesbank (Gryphon (THL 20, 2026, A a Action an analysis and at autism Autism autism,” Behavior Behavioral Behavioral billed building by by Capital Capital Capital Center Centers Centria chains children clinics competitors. diagnosed dollars equity excessive fewer firms firms for have Hopebridge hours hundreds in into investigation Investors). its Journal Journal Learn Learn Lighthouse linked looked Management), Medicaid. millions national Oct. of of of owned paid Partners), Partners), Partners), possibly poured private reported serve Street than that the to to treatment Wall week with “Private‐equity",
+      "container-title": [
+       "The Brown University Child &amp; Adolescent Psychopharmacology Update"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12
+        ]
+       ]
+      },
+      "type": "journal-article"
+     },
+     {
+      "DOI": "10.1016/j.econmod.2026.107997",
+      "title": [
+       "When transparency raises perceived job insecurity: A New Keynesian model with asymmetric information"
+      ],
+      "container-title": [
+       "Economic Modelling"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2027,
+         3
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1016/j.ins.2026.124386",
+      "title": [
+       "RD-LEQ: Risk-decoupled lower expectile Q-learning for model-based offline reinforcement learning"
+      ],
+      "container-title": [
+       "Information Sciences"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2027,
+         3
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.51224/sportrxiv.1235",
+      "title": [
+       "Quality of physical activity information on websites, YouTube, TikTok and Instagram: a cross-sectional content analysis"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         18
+        ]
+       ]
+      },
+      "type": "posted-content",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1016/j.ins.2026.124322",
+      "title": [
+       "Offline-to-online multi-agent constrained decision transformer for multi-USV cooperative pursuit-evasion games"
+      ],
+      "container-title": [
+       "Information Sciences"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2027,
+         3
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1038/s41467-026-80223-2",
+      "title": [
+       "Exposure to untrustworthy and AI-generated untrustworthy websites in the 2024 U.S. election"
+      ],
+      "container-title": [
+       "Nature Communications"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2026,
+         12,
+         30
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.68894/episteme/40",
+      "title": [
+       "Uncovering the Suppressed Inquiry: The Nature of Unasked Questions"
+      ],
+      "container-title": [
+       "Proceedings of epiSTEME11"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2027
+        ]
+       ]
+      },
+      "type": "proceedings-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1016/j.ipm.2026.105169",
+      "title": [
+       "HyFora: Hyperspherical representation and frustration quantification for community structure discovery in complex information networks"
+      ],
+      "container-title": [
+       "Information Processing &amp; Management"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2027,
+         2
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     },
+     {
+      "DOI": "10.1016/j.ins.2026.124616",
+      "title": [
+       "Cross-temporal reward learning for offline preference-based reinforcement learning"
+      ],
+      "container-title": [
+       "Information Sciences"
+      ],
+      "issued": {
+       "date-parts": [
+        [
+         2027,
+         5
+        ]
+       ]
+      },
+      "type": "journal-article",
+      "abstract": null
+     }
+    ]
+   }
+  },
+  "openalex 10.1038/s41467-026-80223-2": {
+   "abstract_inverted_index": {
+    "Generative": [
+     0
+    ],
+    "artificial": [
+     1
+    ],
+    "intelligence": [
+     2
+    ],
+    "can": [
+     3
+    ],
+    "produce": [
+     4
+    ],
+    "untrustworthy": [
+     5,
+     65,
+     76,
+     108,
+     147
+    ],
+    "content": [
+     6,
+     22
+    ],
+    "at": [
+     7,
+     73
+    ],
+    "scale,": [
+     8
+    ],
+    "raising": [
+     9
+    ],
+    "concerns": [
+     10
+    ],
+    "about": [
+     11
+    ],
+    "its": [
+     12
+    ],
+    "role": [
+     13
+    ],
+    "in": [
+     14,
+     68,
+     81,
+     85,
+     100,
+     124,
+     128,
+     139
+    ],
+    "elections.": [
+     15
+    ],
+    "Here": [
+     16
+    ],
+    "we": [
+     17
+    ],
+    "show": [
+     18
+    ],
+    "how": [
+     19
+    ],
+    "far": [
+     20
+    ],
+    "such": [
+     21
+    ],
+    "reached": [
+     23
+    ],
+    "during": [
+     24
+    ],
+    "the": [
+     25
+    ],
+    "2024": [
+     26,
+     125
+    ],
+    "United": [
+     27
+    ],
+    "States": [
+     28
+    ],
+    "presidential": [
+     29
+    ],
+    "election.": [
+     30
+    ],
+    "We": [
+     31
+    ],
+    "pair": [
+     32
+    ],
+    "preregistered": [
+     33
+    ],
+    "analyses": [
+     34
+    ],
+    "of": [
+     35,
+     44,
+     56,
+     116,
+     121,
+     134,
+     146
+    ],
+    "web-browsing": [
+     36
+    ],
+    "logs": [
+     37
+    ],
+    "and": [
+     38,
+     83,
+     113,
+     126
+    ],
+    "surveys": [
+     39
+    ],
+    "from": [
+     40,
+     79,
+     137
+    ],
+    "a": [
+     41,
+     111,
+     143
+    ],
+    "national": [
+     42
+    ],
+    "sample": [
+     43
+    ],
+    "1,069": [
+     45
+    ],
+    "American": [
+     46
+    ],
+    "adults,": [
+     47
+    ],
+    "covering": [
+     48
+    ],
+    "6": [
+     49
+    ],
+    "million": [
+     50
+    ],
+    "web": [
+     51
+    ],
+    "visits,": [
+     52
+    ],
+    "with": [
+     53
+    ],
+    "expert": [
+     54
+    ],
+    "databases": [
+     55
+    ],
+    "website": [
+     57
+    ],
+    "domains.": [
+     58
+    ],
+    "Fewer": [
+     59
+    ],
+    "Americans": [
+     60
+    ],
+    "are": [
+     61,
+     90
+    ],
+    "exposed": [
+     62,
+     91
+    ],
+    "to": [
+     63
+    ],
+    "non-AI": [
+     64
+    ],
+    "websites": [
+     66,
+     109
+    ],
+    "than": [
+     67
+    ],
+    "past": [
+     69
+    ],
+    "elections:": [
+     70
+    ],
+    "16.5%": [
+     71
+    ],
+    "visit": [
+     72,
+     92
+    ],
+    "least": [
+     74
+    ],
+    "one": [
+     75
+    ],
+    "website,": [
+     77
+    ],
+    "down": [
+     78
+    ],
+    "26.1%": [
+     80
+    ],
+    "2020": [
+     82
+    ],
+    "44.3%": [
+     84
+    ],
+    "2016.": [
+     86
+    ],
+    "However,": [
+     87
+    ],
+    "those": [
+     88
+    ],
+    "who": [
+     89
+    ],
+    "more": [
+     93
+    ],
+    "often,": [
+     94
+    ],
+    "averaging": [
+     95
+    ],
+    "46.0": [
+     96
+    ],
+    "visits": [
+     97,
+     123
+    ],
+    "against": [
+     98
+    ],
+    "22.8": [
+     99
+    ],
+    "2020.": [
+     101,
+     129
+    ],
+    "Because": [
+     102
+    ],
+    "reach": [
+     103,
+     132
+    ],
+    "falls": [
+     104
+    ],
+    "while": [
+     105
+    ],
+    "intensity": [
+     106
+    ],
+    "rises,": [
+     107
+    ],
+    "stay": [
+     110
+    ],
+    "small": [
+     112,
+     144
+    ],
+    "stable": [
+     114
+    ],
+    "share": [
+     115
+    ],
+    "news": [
+     117,
+     122
+    ],
+    "browsing": [
+     118
+    ],
+    "overall,": [
+     119
+    ],
+    "1.5%": [
+     120
+    ],
+    "1.7%": [
+     127
+    ],
+    "AI-generated": [
+     130
+    ],
+    "sites": [
+     131
+    ],
+    "6.5%": [
+     133
+    ],
+    "Americans,": [
+     135
+    ],
+    "up": [
+     136
+    ],
+    "2.6%": [
+     138
+    ],
+    "2020,": [
+     140
+    ],
+    "but": [
+     141
+    ],
+    "remain": [
+     142
+    ],
+    "fraction": [
+     145
+    ],
+    "browsing.": [
+     148
+    ]
+   }
+  },
+  "openalex 10.64628/aam.je4xu6sa5": {
+   "abstract_inverted_index": null
+  },
+  "europepmc 10.64628/aam.je4xu6sa5": {},
+  "semanticscholar 10.64628/aam.je4xu6sa5": {},
+  "openalex 10.1186/s13635-026-00252-8": {
+   "abstract_inverted_index": {
+    "Industrial": [
+     0
+    ],
+    "control": [
+     1
+    ],
+    "and": [
+     2,
+     14,
+     43,
+     52,
+     60,
+     73,
+     84,
+     92,
+     102,
+     121
+    ],
+    "cyber–physical": [
+     3
+    ],
+    "systems": [
+     4
+    ],
+    "require": [
+     5
+    ],
+    "security": [
+     6,
+     75
+    ],
+    "mechanisms": [
+     7,
+     54
+    ],
+    "that": [
+     8,
+     26
+    ],
+    "are": [
+     9
+    ],
+    "both": [
+     10,
+     71
+    ],
+    "verifiable": [
+     11
+    ],
+    "by": [
+     12,
+     39
+    ],
+    "design": [
+     13
+    ],
+    "analyzable": [
+     15
+    ],
+    "after": [
+     16
+    ],
+    "deployment.": [
+     17
+    ],
+    "This": [
+     18
+    ],
+    "paper": [
+     19
+    ],
+    "introduces": [
+     20
+    ],
+    "a": [
+     21
+    ],
+    "dual-entry": [
+     22
+    ],
+    "Petri": [
+     23,
+     57
+    ],
+    "net–based": [
+     24
+    ],
+    "methodology": [
+     25
+    ],
+    "combines": [
+     27
+    ],
+    "design-time": [
+     28,
+     130
+    ],
+    "modeling": [
+     29,
+     90
+    ],
+    "via": [
+     30,
+     64
+    ],
+    "verified": [
+     31
+    ],
+    "secure": [
+     32,
+     99
+    ],
+    "primitives": [
+     33
+    ],
+    "with": [
+     34
+    ],
+    "post": [
+     35
+    ],
+    "hoc": [
+     36
+    ],
+    "analysis": [
+     37,
+     104
+    ],
+    "driven": [
+     38
+    ],
+    "MITRE": [
+     40
+    ],
+    "ATT&CK": [
+     41
+    ],
+    "techniques": [
+     42
+    ],
+    "CIA-oriented": [
+     44
+    ],
+    "vulnerability": [
+     45,
+     117
+    ],
+    "motifs.": [
+     46
+    ],
+    "The": [
+     47
+    ],
+    "framework": [
+     48,
+     114
+    ],
+    "captures": [
+     49
+    ],
+    "adversarial": [
+     50
+    ],
+    "behaviors": [
+     51
+    ],
+    "defensive": [
+     53
+    ],
+    "as": [
+     55
+    ],
+    "composable": [
+     56
+    ],
+    "net": [
+     58
+    ],
+    "fragments,": [
+     59
+    ],
+    "formalizes": [
+     61
+    ],
+    "CIA": [
+     62
+    ],
+    "impact": [
+     63
+    ],
+    "violation": [
+     65
+    ],
+    "semantics": [
+     66
+    ],
+    "over": [
+     67
+    ],
+    "reachable": [
+     68
+    ],
+    "markings,": [
+     69
+    ],
+    "enabling": [
+     70
+    ],
+    "proactive": [
+     72
+    ],
+    "diagnostic": [
+     74
+    ],
+    "reasoning.": [
+     76
+    ],
+    "We": [
+     77
+    ],
+    "define": [
+     78
+    ],
+    "canonical": [
+     79
+    ],
+    "constructs": [
+     80
+    ],
+    "for": [
+     81,
+     89,
+     129
+    ],
+    "confidentiality,": [
+     82
+    ],
+    "integrity,": [
+     83
+    ],
+    "availability,": [
+     85
+    ],
+    "providing": [
+     86
+    ],
+    "reusable": [
+     87,
+     125
+    ],
+    "templates": [
+     88
+    ],
+    "vulnerabilities": [
+     91
+    ],
+    "countermeasures.": [
+     93
+    ],
+    "Through": [
+     94
+    ],
+    "illustrative": [
+     95
+    ],
+    "case": [
+     96
+    ],
+    "studies": [
+     97
+    ],
+    "(including": [
+     98
+    ],
+    "firmware": [
+     100
+    ],
+    "updates": [
+     101
+    ],
+    "attack-path": [
+     103
+    ],
+    "in": [
+     105
+    ],
+    "industrial": [
+     106
+    ],
+    "automation": [
+     107
+    ],
+    "scenarios),": [
+     108
+    ],
+    "we": [
+     109
+    ],
+    "show": [
+     110
+    ],
+    "how": [
+     111
+    ],
+    "the": [
+     112,
+     122
+    ],
+    "proposed": [
+     113
+    ],
+    "supports": [
+     115
+    ],
+    "systematic": [
+     116
+    ],
+    "discovery,": [
+     118
+    ],
+    "model-based": [
+     119
+    ],
+    "verification,": [
+     120
+    ],
+    "development": [
+     123
+    ],
+    "of": [
+     124
+    ],
+    "Secure": [
+     126
+    ],
+    "Primitive": [
+     127
+    ],
+    "Functions": [
+     128
+    ],
+    "hardening.": [
+     131
+    ]
+   }
+  }
+ }
+}

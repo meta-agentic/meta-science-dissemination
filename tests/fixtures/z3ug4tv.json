@@ -1,0 +1,1913 @@
+{
+ "captured_at": "2026-12-30T20:03:17+00:00",
+ "item": {
+  "id": "science_news:4ae3a260af23b068",
+  "source_id": "science_news",
+  "title": "Our best News photography of 2026",
+  "link": "https://www.science.org/content/article/our-best-news-photography-2026",
+  "summary": "Science ’s Digital Media team selects some of its favorite visuals that helped tell compelling stories",
+  "doi": "10.1126/science.z3ug4tv",
+  "author": "Charles BorstEmily PetersenElizabeth BillmanChristopher Powers",
+  "published_at": "2026-12-29T11:35:00+00:00",
+  "fetched_at": "2026-12-30T20:00:33+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.z3ug4tv",
+  "title": "Our best News photography of 2026",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-12-29",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "Science's Digital Media team selected its best news photography of 2026.",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "Science's Digital Media team selected some of its favorite visuals.",
+   "type": "attribution",
+   "numbers": []
+  },
+  {
+   "text": "The selected visuals helped tell compelling stories.",
+   "type": "causal",
+   "numbers": []
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": [
+    {
+     "doi": "https://doi.org/10.25148/lawrev.21.2.9",
+     "title": "Engineering Semiotic Democracy",
+     "abstract_inverted_index": {
+      "As": [
+       0
+      ],
+      "AI": [
+       1,
+       19,
+       52,
+       76,
+       100,
+       139,
+       227,
+       259,
+       281,
+       321,
+       325
+      ],
+      "firms": [
+       2,
+       101,
+       260
+      ],
+      "defend": [
+       3
+      ],
+      "their": [
+       4,
+       14,
+       262
+      ],
+      "scraping": [
+       5
+      ],
+      "and": [
+       6,
+       34,
+       145,
+       266,
+       323
+      ],
+      "training": [
+       7,
+       39,
+       51
+      ],
+      "practices": [
+       8
+      ],
+      "in": [
+       9,
+       45,
+       79,
+       194,
+       199,
+       206,
+       230,
+       233,
+       280,
+       287
+      ],
+      "courts": [
+       10
+      ],
+      "across": [
+       11
+      ],
+      "the": [
+       12,
+       48,
+       85,
+       89,
+       95,
+       152,
+       164,
+       170,
+       188,
+       200,
+       213,
+       244,
+       247,
+       255,
+       276,
+       341
+      ],
+      "country,": [
+       13
+      ],
+      "core": [
+       15
+      ],
+      "defense": [
+       16
+      ],
+      "is": [
+       17,
+       57
+      ],
+      "that": [
+       18,
+       50,
+       106,
+       141,
+       241,
+       261,
+       305
+      ],
+      "models": [
+       20,
+       53,
+       77,
+       140,
+       228,
+       263,
+       282,
+       322
+      ],
+      "“democratize": [
+       21
+      ],
+      "creativity”": [
+       22
+      ],
+      "by": [
+       23,
+       158,
+       212,
+       258
+      ],
+      "enabling": [
+       24
+      ],
+      "ordinary": [
+       25
+      ],
+      "people": [
+       26
+      ],
+      "to": [
+       27,
+       83,
+       186,
+       318
+      ],
+      "create": [
+       28
+      ],
+      "extraordinary": [
+       29
+      ],
+      "works": [
+       30,
+       56
+      ],
+      "of": [
+       31,
+       88,
+       97,
+       116,
+       138,
+       155,
+       166,
+       173,
+       202,
+       224,
+       246,
+       290,
+       343
+      ],
+      "art,": [
+       32
+      ],
+      "literature,": [
+       33
+      ],
+      "music": [
+       35
+      ],
+      "without": [
+       36
+      ],
+      "any": [
+       37
+      ],
+      "formal": [
+       38
+      ],
+      "or": [
+       40,
+       210
+      ],
+      "skills.": [
+       41
+      ],
+      "This": [
+       42,
+       62,
+       197,
+       216,
+       293,
+       314
+      ],
+      "“public": [
+       43
+      ],
+      "benefit,”": [
+       44
+      ],
+      "turn,": [
+       46
+      ],
+      "supports": [
+       47
+      ],
+      "claim": [
+       49
+      ],
+      "on": [
+       54,
+       176
+      ],
+      "copyrighted": [
+       55,
+       112,
+       291
+      ],
+      "a": [
+       58,
+       237,
+       296,
+       302
+      ],
+      "“transformative”": [
+       59
+      ],
+      "fair": [
+       60,
+       288
+      ],
+      "use.": [
+       61,
+       168
+      ],
+      "Article": [
+       63,
+       217,
+       294
+      ],
+      "critically": [
+       64
+      ],
+      "examines": [
+       65
+      ],
+      "these": [
+       66,
+       117
+      ],
+      "egalitarian": [
+       67
+      ],
+      "claims.": [
+       68
+      ],
+      "It": [
+       69
+      ],
+      "shows": [
+       70,
+       218
+      ],
+      "that,": [
+       71,
+       219
+      ],
+      "far": [
+       72,
+       220
+      ],
+      "from": [
+       73,
+       221,
+       285,
+       310,
+       327
+      ],
+      "being": [
+       74,
+       222
+      ],
+      "user-friendly,": [
+       75
+      ],
+      "have,": [
+       78
+      ],
+      "fact,": [
+       80,
+       231,
+       275
+      ],
+      "been": [
+       81
+      ],
+      "configured": [
+       82
+      ],
+      "protect": [
+       84
+      ],
+      "economic": [
+       86
+      ],
+      "interests": [
+       87
+      ],
+      "most": [
+       90
+      ],
+      "powerful": [
+       91
+      ],
+      "rights": [
+       92
+      ],
+      "holders": [
+       93
+      ],
+      "at": [
+       94
+      ],
+      "expense": [
+       96
+      ],
+      "user": [
+       98,
+       109,
+       177,
+       204,
+       330
+      ],
+      "speech.": [
+       99,
+       331
+      ],
+      "have": [
+       102,
+       125
+      ],
+      "installed": [
+       103
+      ],
+      "automatic": [
+       104,
+       277
+      ],
+      "filters": [
+       105,
+       278
+      ],
+      "preemptively": [
+       107
+      ],
+      "block": [
+       108
+      ],
+      "requests": [
+       110
+      ],
+      "for": [
+       111,
+       128,
+       269
+      ],
+      "works,": [
+       113
+      ],
+      "although": [
+       114
+      ],
+      "many": [
+       115
+      ],
+      "uses": [
+       118,
+       137,
+       289
+      ],
+      "would": [
+       119,
+       315,
+       335
+      ],
+      "be": [
+       120
+      ],
+      "fair.": [
+       121
+      ],
+      "These": [
+       122,
+       252
+      ],
+      "technological": [
+       123
+      ],
+      "muzzles": [
+       124
+      ],
+      "profound": [
+       126
+      ],
+      "implications": [
+       127
+      ],
+      "intellectual": [
+       129
+      ],
+      "property": [
+       130
+      ],
+      "law.": [
+       131
+      ],
+      "First,": [
+       132
+      ],
+      "they": [
+       133,
+       150
+      ],
+      "disable": [
+       134
+      ],
+      "valuable": [
+       135
+      ],
+      "expressive": [
+       136
+      ],
+      "diversify": [
+       142
+      ],
+      "cultural": [
+       143,
+       195
+      ],
+      "production": [
+       144
+      ],
+      "promote": [
+       146
+      ],
+      "semiotic": [
+       147
+      ],
+      "democracy.": [
+       148
+      ],
+      "Second,": [
+       149
+      ],
+      "dilute": [
+       151
+      ],
+      "signaling": [
+       153
+      ],
+      "value": [
+       154
+      ],
+      "copyright": [
+       156,
+       214,
+       234,
+       311
+      ],
+      "doctrine": [
+       157
+      ],
+      "sending": [
+       159
+      ],
+      "users": [
+       160,
+       192,
+       284,
+       317
+      ],
+      "inaccurate": [
+       161
+      ],
+      "signals": [
+       162
+      ],
+      "about": [
+       163
+      ],
+      "scope": [
+       165
+      ],
+      "permissible": [
+       167
+      ],
+      "Third,": [
+       169
+      ],
+      "restraining": [
+       171
+      ],
+      "influence": [
+       172
+      ],
+      "platform": [
+       174
+      ],
+      "policies": [
+       175
+      ],
+      "behavior": [
+       178
+      ],
+      "allows": [
+       179
+      ],
+      "private": [
+       180
+      ],
+      "interests,": [
+       181
+      ],
+      "rather": [
+       182
+      ],
+      "than": [
+       183
+      ],
+      "public": [
+       184,
+       339
+      ],
+      "policy,": [
+       185
+      ],
+      "dictate": [
+       187
+      ],
+      "conditions": [
+       189
+      ],
+      "under": [
+       190
+      ],
+      "which": [
+       191
+      ],
+      "participate": [
+       193
+      ],
+      "production.": [
+       196
+      ],
+      "results": [
+       198
+      ],
+      "suppression": [
+       201
+      ],
+      "legitimate": [
+       203
+      ],
+      "speech": [
+       205
+      ],
+      "ways": [
+       207
+      ],
+      "not": [
+       208
+      ],
+      "contemplated": [
+       209
+      ],
+      "permitted": [
+       211
+      ],
+      "statute.": [
+       215
+      ],
+      "engines": [
+       223
+      ],
+      "free": [
+       225
+      ],
+      "expression,": [
+       226
+      ],
+      "are,": [
+       229
+      ],
+      "engaged": [
+       232
+      ],
+      "overreach,": [
+       235
+      ],
+      "continuing": [
+       236
+      ],
+      "trend": [
+       238
+      ],
+      "toward": [
+       239
+      ],
+      "over-enforcement": [
+       240
+      ],
+      "began": [
+       242
+      ],
+      "with": [
+       243,
+       320
+      ],
+      "introduction": [
+       245
+      ],
+      "Digital": [
+       248
+      ],
+      "Millennium": [
+       249
+      ],
+      "Copyright": [
+       250
+      ],
+      "Act.": [
+       251
+      ],
+      "findings": [
+       253
+      ],
+      "undermine": [
+       254
+      ],
+      "claims": [
+       256
+      ],
+      "made": [
+       257
+      ],
+      "are": [
+       264
+      ],
+      "inclusive": [
+       265
+      ],
+      "accessible": [
+       267
+      ],
+      "tools": [
+       268
+      ],
+      "previously": [
+       270
+      ],
+      "excluded": [
+       271
+      ],
+      "creator": [
+       272
+      ],
+      "communities.": [
+       273
+      ],
+      "In": [
+       274
+      ],
+      "embedded": [
+       279
+      ],
+      "prevent": [
+       283
+      ],
+      "engaging": [
+       286
+      ],
+      "works.": [
+       292
+      ],
+      "offers": [
+       295
+      ],
+      "legislative": [
+       297
+      ],
+      "solution:": [
+       298
+      ],
+      "Congress": [
+       299
+      ],
+      "should": [
+       300
+      ],
+      "enact": [
+       301
+      ],
+      "statutory": [
+       303
+      ],
+      "provision": [
+       304
+      ],
+      "shields": [
+       306
+      ],
+      "non-commercial": [
+       307
+      ],
+      "user-generated": [
+       308
+      ],
+      "content": [
+       309
+      ],
+      "infringement": [
+       312
+      ],
+      "liability.": [
+       313
+      ],
+      "encourage": [
+       316
+      ],
+      "experiment": [
+       319
+      ],
+      "discourage": [
+       324
+      ],
+      "vendors": [
+       326
+      ],
+      "unnecessarily": [
+       328
+      ],
+      "restricting": [
+       329
+      ],
+      "Most": [
+       332
+      ],
+      "importantly,": [
+       333
+      ],
+      "it": [
+       334
+      ],
+      "secure": [
+       336
+      ],
+      "AI’s": [
+       337
+      ],
+      "oft-claimed": [
+       338
+      ],
+      "benefit:": [
+       340
+      ],
+      "democratization": [
+       342
+      ],
+      "creativity.": [
+       344
+      ]
+     },
+     "publication_date": "2026-12-21",
+     "type": "article",
+     "primary_location": {
+      "source": {
+       "display_name": "FIU Law Review"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.5281/zenodo.25341557",
+     "title": "D9.2 Audience Mapping",
+     "abstract_inverted_index": {
+      "The": [
+       0,
+       91
+      ],
+      "literature": [
+       1,
+       16
+      ],
+      "review": [
+       2
+      ],
+      "draws": [
+       3
+      ],
+      "on": [
+       4,
+       17,
+       22
+      ],
+      "media": [
+       5
+      ],
+      "and": [
+       6,
+       9,
+       32,
+       60,
+       72,
+       130
+      ],
+      "animation": [
+       7,
+       19,
+       100
+      ],
+      "studies": [
+       8
+      ],
+      "EU": [
+       10
+      ],
+      "policy.": [
+       11
+      ],
+      "It": [
+       12
+      ],
+      "shows": [
+       13
+      ],
+      "that": [
+       14,
+       93,
+       111
+      ],
+      "the": [
+       15,
+       23,
+       27,
+       109,
+       112,
+       116
+      ],
+      "European": [
+       18
+      ],
+      "focuses": [
+       20
+      ],
+      "more": [
+       21
+      ],
+      "supply": [
+       24
+      ],
+      "side": [
+       25
+      ],
+      "of": [
+       26,
+       57,
+       95,
+       108,
+       118
+      ],
+      "industry:": [
+       28
+      ],
+      "films,": [
+       29
+      ],
+      "admissions,": [
+       30
+      ],
+      "catalogues": [
+       31
+      ],
+      "finance,": [
+       33
+      ],
+      "while": [
+       34
+      ],
+      "much": [
+       35
+      ],
+      "less": [
+       36
+      ],
+      "data": [
+       37
+      ],
+      "can": [
+       38
+      ],
+      "be": [
+       39
+      ],
+      "found": [
+       40
+      ],
+      "about": [
+       41
+      ],
+      "audiences,": [
+       42
+      ],
+      "especially": [
+       43
+      ],
+      "young": [
+       44,
+       73
+      ],
+      "groups.": [
+       45,
+       62
+      ],
+      "T9.2": [
+       46
+      ],
+      "addresses": [
+       47
+      ],
+      "this": [
+       48
+      ],
+      "gap": [
+       49
+      ],
+      "by": [
+       50
+      ],
+      "adopting": [
+       51
+      ],
+      "a": [
+       52,
+       58,
+       65,
+       105
+      ],
+      "convergent": [
+       53
+      ],
+      "mixed-methods": [
+       54
+      ],
+      "design": [
+       55
+      ],
+      "consisting": [
+       56
+      ],
+      "survey": [
+       59,
+       68,
+       96
+      ],
+      "focus": [
+       61,
+       125
+      ],
+      "More": [
+       63
+      ],
+      "specifically,": [
+       64
+      ],
+      "multilingual": [
+       66
+      ],
+      "online": [
+       67,
+       131
+      ],
+      "targeted": [
+       69
+      ],
+      "at": [
+       70
+      ],
+      "children": [
+       71
+      ],
+      "people": [
+       74
+      ],
+      "aged": [
+       75,
+       140
+      ],
+      "12": [
+       76
+      ],
+      "to": [
+       77,
+       82,
+       104,
+       134,
+       142
+      ],
+      "29": [
+       78
+      ],
+      "ran": [
+       79
+      ],
+      "from": [
+       80,
+       88,
+       132
+      ],
+      "March": [
+       81,
+       133
+      ],
+      "August": [
+       83
+      ],
+      "2026,": [
+       84,
+       136
+      ],
+      "collecting": [
+       85
+      ],
+      "547": [
+       86
+      ],
+      "responses": [
+       87
+      ],
+      "44": [
+       89
+      ],
+      "countries": [
+       90
+      ],
+      "fact": [
+       92
+      ],
+      "48%": [
+       94
+      ],
+      "participants": [
+       97,
+       139
+      ],
+      "reported": [
+       98
+      ],
+      "creating": [
+       99
+      ],
+      "content": [
+       101
+      ],
+      "themselves,": [
+       102
+      ],
+      "points": [
+       103
+      ],
+      "potential": [
+       106
+      ],
+      "limitation": [
+       107
+      ],
+      "sample": [
+       110
+      ],
+      "findings": [
+       113
+      ],
+      "may": [
+       114
+      ],
+      "reflect": [
+       115
+      ],
+      "perspectives": [
+       117
+      ],
+      "an": [
+       119
+      ],
+      "animation-literate": [
+       120
+      ],
+      "audience.": [
+       121
+      ],
+      "In": [
+       122
+      ],
+      "parallel,": [
+       123
+      ],
+      "20": [
+       124
+      ],
+      "groups": [
+       126
+      ],
+      "took": [
+       127
+      ],
+      "place": [
+       128
+      ],
+      "on-site": [
+       129
+      ],
+      "October": [
+       135
+      ],
+      "involving": [
+       137
+      ],
+      "79": [
+       138
+      ],
+      "16": [
+       141
+      ],
+      "29.": [
+       143
+      ]
+     },
+     "publication_date": "2026-12-18",
+     "type": "article",
+     "primary_location": {
+      "source": {
+       "display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.14619/2638",
+     "title": "Infrastructures of Sense-Making",
+     "abstract_inverted_index": {
+      "Infrastructures": [
+       0
+      ],
+      "organize": [
+       1
+      ],
+      "how": [
+       2,
+       80,
+       89,
+       103
+      ],
+      "we": [
+       3
+      ],
+      "sense": [
+       4,
+       7,
+       57
+      ],
+      "and": [
+       5,
+       14,
+       20,
+       39,
+       46,
+       58,
+       72,
+       84,
+       87,
+       107,
+       110
+      ],
+      "make": [
+       6
+      ],
+      "of": [
+       8,
+       62,
+       74,
+       77,
+       102
+      ],
+      "the": [
+       9,
+       26,
+       44,
+       67,
+       70
+      ],
+      "world.": [
+       10
+      ],
+      "Drawing": [
+       11
+      ],
+      "from": [
+       12,
+       28
+      ],
+      "media": [
+       13,
+       104
+      ],
+      "dis/ability": [
+       15
+      ],
+      "studies,": [
+       16,
+       19
+      ],
+      "STS,": [
+       17
+      ],
+      "black": [
+       18
+      ],
+      "affect": [
+       21
+      ],
+      "theory,": [
+       22
+      ],
+      "this": [
+       23
+      ],
+      "volume": [
+       24,
+       96
+      ],
+      "shifts": [
+       25
+      ],
+      "attention": [
+       27
+      ],
+      "infrastructures": [
+       29,
+       61,
+       81
+      ],
+      "as": [
+       30
+      ],
+      "largely": [
+       31
+      ],
+      "invisible": [
+       32
+      ],
+      "back-end": [
+       33
+      ],
+      "systems": [
+       34
+      ],
+      "to": [
+       35
+      ],
+      "their": [
+       36
+      ],
+      "sensory,": [
+       37
+      ],
+      "epistemic,": [
+       38
+      ],
+      "political": [
+       40,
+       83
+      ],
+      "operations.": [
+       41
+      ],
+      "It": [
+       42
+      ],
+      "traces": [
+       43
+      ],
+      "frictions": [
+       45
+      ],
+      "openings": [
+       47
+      ],
+      "that": [
+       48
+      ],
+      "emerge": [
+       49
+      ],
+      "when": [
+       50
+      ],
+      "infrastructuring": [
+       51,
+       105
+      ],
+      "processes": [
+       52,
+       76,
+       106
+      ],
+      "stabilize": [
+       53
+      ],
+      "or": [
+       54
+      ],
+      "unsettle": [
+       55
+      ],
+      "common": [
+       56
+      ],
+      "explores": [
+       59
+      ],
+      "resistant": [
+       60
+      ],
+      "feeling.": [
+       63
+      ],
+      "Across": [
+       64
+      ],
+      "three": [
+       65
+      ],
+      "sections,": [
+       66
+      ],
+      "contributions": [
+       68
+      ],
+      "unravel": [
+       69
+      ],
+      "capabilities": [
+       71
+      ],
+      "limits": [
+       73
+      ],
+      "socio-technical": [
+       75
+      ],
+      "sensing,": [
+       78
+      ],
+      "show": [
+       79
+      ],
+      "produce": [
+       82
+      ],
+      "cultural": [
+       85
+      ],
+      "meanings,": [
+       86
+      ],
+      "illustrate": [
+       88
+      ],
+      "data": [
+       90
+      ],
+      "architectures": [
+       91
+      ],
+      "structure": [
+       92
+      ],
+      "decision-making": [
+       93
+      ],
+      "processes.": [
+       94
+      ],
+      "The": [
+       95
+      ],
+      "offers": [
+       97
+      ],
+      "a": [
+       98
+      ],
+      "relational,": [
+       99
+      ],
+      "materialist": [
+       100
+      ],
+      "account": [
+       101
+      ],
+      "embodied,": [
+       108
+      ],
+      "affective,": [
+       109
+      ],
+      "algorithmic": [
+       111
+      ],
+      "practices": [
+       112
+      ],
+      "co-constitute": [
+       113
+      ],
+      "sense.": [
+       114
+      ]
+     },
+     "publication_date": "2026-12-15",
+     "type": "book",
+     "primary_location": {
+      "source": {
+       "display_name": "meson press eBooks"
+      }
+     }
+    },
+    {
+     "doi": "https://doi.org/10.1515/9781501791093",
+     "title": "Literature of Absence: Remembering and Forgetting the Holocaust in Postwar Hungary",
+     "abstract_inverted_index": {
+      "Literature": [
+       0,
+       133
+      ],
+      "of": [
+       1,
+       7,
+       25,
+       95,
+       107,
+       114,
+       122,
+       129,
+       134,
+       146
+      ],
+      "Absence": [
+       2,
+       135
+      ],
+      "explores": [
+       3
+      ],
+      "the": [
+       4,
+       11,
+       18,
+       22,
+       56,
+       81,
+       96,
+       105,
+       108,
+       112,
+       138,
+       144,
+       169
+      ],
+      "literary": [
+       5,
+       36
+      ],
+      "representations": [
+       6
+      ],
+      "wartime": [
+       8
+      ],
+      "atrocities": [
+       9
+      ],
+      "and": [
+       10,
+       35,
+       44,
+       48,
+       111,
+       116,
+       125,
+       149,
+       158
+      ],
+      "Holocaust": [
+       12,
+       82,
+       103
+      ],
+      "in": [
+       13,
+       32,
+       63,
+       83,
+       101,
+       161
+      ],
+      "Hungary": [
+       14
+      ],
+      "from": [
+       15
+      ],
+      "1945": [
+       16
+      ],
+      "through": [
+       17
+      ],
+      "late": [
+       19
+      ],
+      "1950s.": [
+       20
+      ],
+      "In": [
+       21
+      ],
+      "immediate": [
+       23
+      ],
+      "aftermath": [
+       24
+      ],
+      "World": [
+       26
+      ],
+      "War": [
+       27
+      ],
+      "II,": [
+       28
+      ],
+      "survivor": [
+       29,
+       98
+      ],
+      "accounts,": [
+       30
+      ],
+      "diverse": [
+       31
+      ],
+      "genre,": [
+       33
+      ],
+      "perspective,": [
+       34
+      ],
+      "value,": [
+       37
+      ],
+      "came": [
+       38
+      ],
+      "to": [
+       39,
+       154,
+       163,
+       168
+      ],
+      "light": [
+       40
+      ],
+      "as": [
+       41
+      ],
+      "testimonies,": [
+       42,
+       99
+      ],
+      "novels": [
+       43
+      ],
+      "short": [
+       45
+      ],
+      "stories,": [
+       46
+      ],
+      "anthologies,": [
+       47
+      ],
+      "stage": [
+       49
+      ],
+      "plays.": [
+       50
+      ],
+      "These": [
+       51
+      ],
+      "accounts": [
+       52
+      ],
+      "appeared": [
+       53
+      ],
+      "predominantly": [
+       54
+      ],
+      "during": [
+       55
+      ],
+      "first": [
+       57,
+       97
+      ],
+      "three": [
+       58
+      ],
+      "postwar": [
+       59,
+       84
+      ],
+      "years": [
+       60
+      ],
+      "but": [
+       61,
+       127
+      ],
+      "diminished": [
+       62
+      ],
+      "frequency": [
+       64
+      ],
+      "thereafter.": [
+       65
+      ],
+      "Their": [
+       66
+      ],
+      "absence": [
+       67,
+       90
+      ],
+      "reinforced": [
+       68
+      ],
+      "a": [
+       69,
+       77,
+       92
+      ],
+      "preconception": [
+       70
+      ],
+      "that": [
+       71,
+       74,
+       121
+      ],
+      "persists": [
+       72
+      ],
+      "today,": [
+       73
+      ],
+      "there": [
+       75
+      ],
+      "was": [
+       76,
+       141
+      ],
+      "general": [
+       78
+      ],
+      "silence": [
+       79
+      ],
+      "about": [
+       80
+      ],
+      "Hungary.": [
+       85
+      ],
+      "Tamás": [
+       86
+      ],
+      "Kisantal": [
+       87
+      ],
+      "resolves": [
+       88
+      ],
+      "this": [
+       89
+      ],
+      "with": [
+       91
+      ],
+      "critical": [
+       93
+      ],
+      "examination": [
+       94
+      ],
+      "humor": [
+       100
+      ],
+      "early": [
+       102
+      ],
+      "writings,": [
+       104
+      ],
+      "notion": [
+       106
+      ],
+      "\"martyr": [
+       109
+      ],
+      "writer,\"": [
+       110
+      ],
+      "challenges": [
+       113
+      ],
+      "addressing": [
+       115
+      ],
+      "representing": [
+       117
+      ],
+      "Hungarian": [
+       118,
+       170
+      ],
+      "responsibility—not": [
+       119
+      ],
+      "only": [
+       120
+      ],
+      "former": [
+       123
+      ],
+      "politicians": [
+       124
+      ],
+      "leaders": [
+       126
+      ],
+      "also": [
+       128
+      ],
+      "ordinary": [
+       130
+      ],
+      "people.": [
+       131
+      ],
+      "Ultimately,": [
+       132
+      ],
+      "examines": [
+       136
+      ],
+      "how": [
+       137,
+       150
+      ],
+      "recent": [
+       139
+      ],
+      "past": [
+       140
+      ],
+      "represented": [
+       142
+      ],
+      "within": [
+       143
+      ],
+      "framework": [
+       145
+      ],
+      "antifascist": [
+       147
+      ],
+      "literature": [
+       148
+      ],
+      "certain": [
+       151
+      ],
+      "works": [
+       152
+      ],
+      "attempted": [
+       153
+      ],
+      "transcend": [
+       155
+      ],
+      "these": [
+       156
+      ],
+      "generic": [
+       157
+      ],
+      "ideological": [
+       159
+      ],
+      "constraints": [
+       160
+      ],
+      "order": [
+       162
+      ],
+      "articulate": [
+       164
+      ],
+      "their": [
+       165
+      ],
+      "own": [
+       166
+      ],
+      "approach": [
+       167
+      ],
+      "Holocaust.": [
+       171
+      ]
+     },
+     "publication_date": "2026-12-15",
+     "type": "book",
+     "primary_location": {
+      "source": {
+       "display_name": "Cornell University Press eBooks"
+      }
+     }
+    }
+   ]
+  }
+ }
+}

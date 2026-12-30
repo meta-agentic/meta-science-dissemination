@@ -151,6 +151,10 @@ def load_pipeline(path: Path | None = None) -> Pipeline:
         raise ConfigError(
             f"binding.weak_threshold ({weak}) must not exceed bound_threshold ({bound})"
         )
+    for key in ("resolve_top_n", "min_abstract_chars"):
+        value = _require(binding, key, "binding")
+        if not isinstance(value, int) or isinstance(value, bool) or value < 1:
+            raise ConfigError(f"binding.{key} must be a positive integer, got {value!r}")
     _ratio(
         _require(pipeline.section("corroboration"), "match_threshold", "corroboration"),
         "corroboration.match_threshold",

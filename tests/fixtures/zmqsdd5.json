@@ -1,0 +1,695 @@
+{
+ "captured_at": "2026-12-30T20:05:01+00:00",
+ "item": {
+  "id": "science_news:650bdf067bbf7274",
+  "source_id": "science_news",
+  "title": "El Niño brings severe drought to the Amazon, sparking thousands of fires",
+  "link": "https://www.science.org/content/article/el-nino-brings-severe-drought-amazon-sparking-thousands-fires",
+  "summary": "As major lakes dry up, scientists worry about the region’s ecosystems",
+  "doi": "10.1126/science.zmqsdd5",
+  "author": "Daniel Grossman",
+  "published_at": "2026-12-28T01:00:00+00:00",
+  "fetched_at": "2026-12-30T20:00:33+00:00"
+ },
+ "own_record": {
+  "doi": "https://doi.org/10.1126/science.zmqsdd5",
+  "title": "El Niño brings severe drought to the Amazon, sparking thousands of fires",
+  "abstract_inverted_index": null,
+  "publication_date": "2026-12-28",
+  "type": "dataset",
+  "primary_location": {
+   "source": {
+    "display_name": "AAAS Articles DO Group"
+   }
+  }
+ },
+ "proposals": [
+  {
+   "text": "El Niño brought severe drought to the Amazon",
+   "type": "causal",
+   "numbers": []
+  },
+  {
+   "text": "The drought sparked thousands of fires",
+   "type": "causal",
+   "numbers": [
+    "thousands"
+   ]
+  },
+  {
+   "text": "Major lakes in the region are drying up",
+   "type": "generalisation",
+   "numbers": []
+  },
+  {
+   "text": "Scientists are worried about the region's ecosystems",
+   "type": "attribution",
+   "numbers": []
+  }
+ ],
+ "responses": {
+  "openalex search": {
+   "results": [
+    {
+     "doi": "https://doi.org/10.5281/zenodo.24864310",
+     "title": "Adaptive Policymaking in Financial Systems — Living Systems Textbooks, Volume 26",
+     "abstract_inverted_index": {
+      "Adaptive": [
+       0,
+       127,
+       164,
+       193,
+       202
+      ],
+      "Policymaking": [
+       1,
+       165
+      ],
+      "in": [
+       2,
+       44,
+       86,
+       116,
+       192
+      ],
+      "Financial": [
+       3,
+       110,
+       147,
+       183
+      ],
+      "Systems": [
+       4,
+       63,
+       111,
+       128
+      ],
+      "is": [
+       5,
+       90,
+       251
+      ],
+      "available": [
+       6
+      ],
+      "as": [
+       7,
+       231
+      ],
+      "a": [
+       8,
+       27,
+       37,
+       47,
+       65,
+       232
+      ],
+      "published": [
+       9
+      ],
+      "edition": [
+       10
+      ],
+      "at": [
+       11,
+       220
+      ],
+      "https://store.hautelumiere.life/#living-systems-economics.": [
+       12
+      ],
+      "Developing": [
+       13
+      ],
+      "adaptive": [
+       14
+      ],
+      "policy": [
+       15
+      ],
+      "strategies": [
+       16
+      ],
+      "for": [
+       17,
+       154,
+       182,
+       238,
+       240
+      ],
+      "managing": [
+       18
+      ],
+      "complex": [
+       19
+      ],
+      "financial": [
+       20
+      ],
+      "systems.": [
+       21
+      ],
+      "Every": [
+       22,
+       249
+      ],
+      "chapter": [
+       23
+      ],
+      "keeps": [
+       24
+      ],
+      "one": [
+       25
+      ],
+      "spine:": [
+       26
+      ],
+      "story,": [
+       28
+      ],
+      "the": [
+       29,
+       32,
+       41,
+       45,
+       51,
+       61,
+       124,
+       227,
+       243,
+       254
+      ],
+      "living-systems": [
+       30,
+       74
+      ],
+      "idea,": [
+       31
+      ],
+      "mathematics": [
+       33,
+       43
+      ],
+      "spelled": [
+       34
+      ],
+      "out": [
+       35
+      ],
+      "with": [
+       36,
+       96
+      ],
+      "fully": [
+       38
+      ],
+      "worked": [
+       39
+      ],
+      "example,": [
+       40
+      ],
+      "same": [
+       42
+      ],
+      "markets,": [
+       46
+      ],
+      "protocol": [
+       48
+      ],
+      "to": [
+       49,
+       70,
+       102,
+       160,
+       187,
+       204,
+       236,
+       253
+      ],
+      "run,": [
+       50
+      ],
+      "Luminous": [
+       52,
+       228,
+       244
+      ],
+      "lens,": [
+       53
+      ],
+      "reflection": [
+       54
+      ],
+      "prompts": [
+       55
+      ],
+      "and": [
+       56,
+       75,
+       100,
+       114,
+       123,
+       132,
+       146,
+       168,
+       173,
+       196,
+       214
+      ],
+      "references.": [
+       57
+      ],
+      "Volume": [
+       58
+      ],
+      "26": [
+       59
+      ],
+      "of": [
+       60,
+       109,
+       126,
+       210,
+       226
+      ],
+      "Living": [
+       62
+      ],
+      "Textbooks,": [
+       64
+      ],
+      "thirty-six-volume": [
+       66
+      ],
+      "arc": [
+       67
+      ],
+      "from": [
+       68
+      ],
+      "economics": [
+       69
+      ],
+      "finance": [
+       71
+      ],
+      "read": [
+       72
+      ],
+      "through": [
+       73
+      ],
+      "complexity": [
+       76
+      ],
+      "science,": [
+       77
+      ],
+      "by": [
+       78
+      ],
+      "Ammanuel": [
+       79
+      ],
+      "Santa": [
+       80
+      ],
+      "Anna": [
+       81
+      ],
+      "(Luminous": [
+       82
+      ],
+      "Prosperity": [
+       83
+      ],
+      "Inc.,": [
+       84
+      ],
+      "2026),": [
+       85
+      ],
+      "13": [
+       87
+      ],
+      "chapters.": [
+       88
+      ],
+      "Each": [
+       89
+      ],
+      "also": [
+       91
+      ],
+      "deposited": [
+       92
+      ],
+      "on": [
+       93
+      ],
+      "its": [
+       94,
+       97
+      ],
+      "own,": [
+       95
+      ],
+      "own": [
+       98
+      ],
+      "DOI,": [
+       99
+      ],
+      "linked": [
+       101
+      ],
+      "this": [
+       103
+      ],
+      "record.": [
+       104
+      ],
+      "Introduction:": [
+       105
+      ],
+      "The": [
+       106,
+       208,
+       222
+      ],
+      "Evolving": [
+       107
+      ],
+      "Landscape": [
+       108
+      ],
+      "(doi:10.5281/zenodo.24864316)": [
+       112
+      ],
+      "Complexity": [
+       113,
+       213
+      ],
+      "Emergence": [
+       115
+      ],
+      "Finance:": [
+       117,
+       211
+      ],
+      "Beyond": [
+       118
+      ],
+      "Traditional": [
+       119
+      ],
+      "Models": [
+       120
+      ],
+      "(doi:10.5281/zenodo.24864347)": [
+       121
+      ],
+      "Econophysics": [
+       122
+      ],
+      "Mathematics": [
+       125
+      ],
+      "(doi:10.5281/zenodo.24864384)": [
+       129
+      ],
+      "Feedback": [
+       130
+      ],
+      "Loops": [
+       131
+      ],
+      "Systemic": [
+       133
+      ],
+      "Risk:": [
+       134
+      ],
+      "Understanding": [
+       135
+      ],
+      "Interconnections": [
+       136
+      ],
+      "(doi:10.5281/zenodo.24864415)": [
+       137
+      ],
+      "Agent-Based": [
+       138
+      ],
+      "Modeling:": [
+       139
+      ],
+      "Simulating": [
+       140
+      ],
+      "Heterogeneous": [
+       141
+      ],
+      "Behavior": [
+       142
+      ],
+      "(doi:10.5281/zenodo.24864433)": [
+       143
+      ],
+      "Network": [
+       144
+      ],
+      "Theory": [
+       145
+      ],
+      "Contagion:": [
+       148
+      ],
+      "Mapping": [
+       149
+      ],
+      "Vulnerabilities": [
+       150
+      ],
+      "(doi:10.5281/zenodo.24864457)": [
+       151
+      ],
+      "Data": [
+       152,
+       159
+      ],
+      "Analytics": [
+       153
+      ],
+      "Policy": [
+       155
+      ],
+      "Insights:": [
+       156
+      ],
+      "From": [
+       157
+      ],
+      "Big": [
+       158
+      ],
+      "Actionable": [
+       161
+      ],
+      "Intelligence": [
+       162
+      ],
+      "(doi:10.5281/zenodo.24864477)": [
+       163
+      ],
+      "Frameworks:": [
+       166
+      ],
+      "Principles": [
+       167
+      ],
+      "Practice": [
+       169
+      ],
+      "(doi:10.5281/zenodo.24864524)": [
+       170
+      ],
+      "Scenario": [
+       171
+      ],
+      "Planning": [
+       172
+      ],
+      "Stress": [
+       174
+      ],
+      "Testing:": [
+       175
+      ],
+      "Anticipating": [
+       176
+      ],
+      "Future": [
+       177,
+       209
+      ],
+      "Challenges": [
+       178
+      ],
+      "(doi:10.5281/zenodo.24864642)": [
+       179
+      ],
+      "Machine": [
+       180
+      ],
+      "Learning": [
+       181
+      ],
+      "Regulation:": [
+       184
+      ],
+      "Algorithmic": [
+       185
+      ],
+      "Approaches": [
+       186
+      ],
+      "Supervision": [
+       188
+      ],
+      "(doi:10.5281/zenodo.24864655)": [
+       189
+      ],
+      "Ethical": [
+       190
+      ],
+      "Considerations": [
+       191
+      ],
+      "Policymaking:": [
+       194
+      ],
+      "Transparency": [
+       195
+      ],
+      "Accountability": [
+       197
+      ],
+      "(doi:10.5281/zenodo.24864674)": [
+       198
+      ],
+      "Case": [
+       199
+      ],
+      "Studies:": [
+       200
+      ],
+      "Applying": [
+       201
+      ],
+      "Strategies": [
+       203
+      ],
+      "Real-World": [
+       205
+      ],
+      "Problems": [
+       206
+      ],
+      "(doi:10.5281/zenodo.24864697)": [
+       207
+      ],
+      "Embracing": [
+       212
+      ],
+      "Innovation": [
+       215
+      ],
+      "(doi:10.5281/zenodo.24864715)": [
+       216
+      ],
+      "Read": [
+       217
+      ],
+      "about": [
+       218
+      ],
+      "it": [
+       219
+      ],
+      "https://hautelumiere.life/adaptive-policymaking-in-financial-systems.": [
+       221
+      ],
+      "house:": [
+       223
+      ],
+      "hautelumiere.life.": [
+       224
+      ],
+      "Part": [
+       225
+      ],
+      "Library,": [
+       229
+      ],
+      "held": [
+       230
+      ],
+      "public": [
+       233
+      ],
+      "trust:": [
+       234
+      ],
+      "free": [
+       235
+      ],
+      "read,": [
+       237
+      ],
+      "everyone,": [
+       239
+      ],
+      "ever,": [
+       241
+      ],
+      "under": [
+       242
+      ],
+      "Library": [
+       245
+      ],
+      "Licence": [
+       246
+      ],
+      "1.0": [
+       247
+      ],
+      "(https://hautelumiere.life/library-licence).": [
+       248
+      ],
+      "right": [
+       250
+      ],
+      "reserved": [
+       252
+      ],
+      "Author.": [
+       255
+      ]
+     },
+     "publication_date": "2026-12-05",
+     "type": "book",
+     "primary_location": {
+      "source": {
+       "display_name": "Zenodo (CERN European Organization for Nuclear Research)"
+      }
+     }
+    }
+   ]
+  }
+ }
+}
