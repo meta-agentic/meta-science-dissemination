@@ -13,6 +13,15 @@ binding:
   lookback_days: 30
   lookahead_days: 7
   max_candidates: 25
+  # How many of the best-ranked valid candidates may have a missing abstract
+  # looked up in the other catalogues. Bounds one item to resolve_top_n x 3
+  # extra calls. Provisional until the winner's rank is measured (ADR-008).
+  resolve_top_n: 5
+  # V5 — shortest text accepted as an abstract. Crossref stores the standfirst
+  # of a news story as its abstract: in 200 recent Science records every
+  # standfirst had at most 151 characters and every abstract over 400
+  # (measured 2026-12-30, ADR-010).
+  min_abstract_chars: 200
   # Similarity above which we consider the paper positively identified.
   bound_threshold: 0.38
   # Between weak and bound we keep the candidate but mark it unconfirmed.

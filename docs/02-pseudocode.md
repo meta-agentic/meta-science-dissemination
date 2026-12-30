@@ -64,6 +64,10 @@ FUNCTION passes_v5(candidate) -> (bool, reason)
     IF is_blank(candidate.abstract):
         RETURN false, "no abstract: cannot serve as verification substrate"
 
+    # A standfirst filed in the abstract field is not an abstract (ADR-010).
+    IF length(candidate.abstract) < config.min_abstract_chars:
+        RETURN false, "too short to be an abstract"
+
     RETURN true, "valid"
 ```
 
@@ -90,7 +94,7 @@ FUNCTION bind(news_item) -> Binding
     # Resolution, bounded. Rank on the abstract-free components purely to
     # decide who is worth a call; this ordering is thrown away afterwards.
     prefix <- top_n(survivors, by = title + proximity + venue, n = resolve_top_n)
-    FOR c IN prefix WHERE is_blank(c.abstract) AND c.doi is present:
+    FOR c IN prefix WHERE NOT passes_v5(c) AND c.doi is present:
         c.abstract, c.abstract_source <- resolve_abstract(c.doi)   # ADR-006/007
 
     # V5 now, against the resolved text.

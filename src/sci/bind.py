@@ -5,35 +5,38 @@ news article* — never the DOI of the underlying study. So the link to the
 primary source cannot be read off; it has to be inferred and then scored, and
 the score has to be honest enough that a weak match is visibly weak.
 
-Two open, key-free catalogues are queried: OpenAlex (which also returns an
-abstract, the text every quantity claim is later checked against) and Crossref
-as a fallback. Candidates are ranked on title overlap, date proximity and
-venue plausibility. Anything below the weak threshold is reported as UNBOUND
-rather than guessed at, because a confidently wrong paper is far worse for a
-science post than an admitted gap.
+Two open, key-free catalogues are searched: OpenAlex, then Crossref as a
+fallback. A promising candidate that arrives without an abstract is looked up
+in the other catalogues before it is judged (see `abstracts`), because the
+abstract is the text every claim is later checked against. Candidates are
+ranked on title and abstract overlap, date proximity and venue plausibility.
+Anything below the weak threshold is reported as UNBOUND rather than guessed
+at, because a confidently wrong paper is far worse for a science post than an
+admitted gap.
 """
 
 from __future__ import annotations
 
-import json
 import re
-import urllib.error
 import urllib.parse
-import urllib.request
 from dataclasses import dataclass, field
 from datetime import datetime, timedelta, timezone
-from typing import Any, ClassVar
+from typing import Any, Callable, ClassVar
 
+from . import abstracts
 from .config import Settings
 from .store import Item
 from .textutil import normalize, similarity, tokens
 
-OPENALEX = "https://api.openalex.org/works"
-CROSSREF = "https://api.crossref.org/works"
-
 BOUND = "bound"
 WEAK = "weak"
 UNBOUND = "unbound"
+
+# Weights of the binding score. They sum to 1.
+W_TITLE = 0.55
+W_ABSTRACT = 0.25
+W_PROXIMITY = 0.12
+W_VENUE = 0.08
 
 
 @dataclass
@@ -47,9 +50,16 @@ class Candidate:
     published: str = ""
     type: str = ""
     is_preprint: bool = False
+    # Which catalogue found the candidate, and which one supplied its abstract.
+    # They routinely differ, and a verdict must be traced to the second.
     catalogue: str = "openalex"
+    abstract_source: str = ""
     score: float = 0.0
     components: dict[str, float] = field(default_factory=dict)
+
+    def __post_init__(self) -> None:
+        if (self.abstract or "").strip() and not self.abstract_source:
+            self.abstract_source = self.catalogue
 
     def as_dict(self) -> dict[str, Any]:
         return {
@@ -57,7 +67,7 @@ class Candidate:
             "published": self.published, "type": self.type,
             "is_preprint": self.is_preprint, "catalogue": self.catalogue,
             "score": round(self.score, 4), "components": self.components,
-            "abstract": self.abstract,
+            "abstract": self.abstract, "abstract_source": self.abstract_source,
         }
 
 
@@ -109,6 +119,7 @@ class Bound:
             "status": self.status,
             "best": self.candidate.as_dict(),
             "abstract": self.abstract,
+            "abstract_source": self.candidate.abstract_source,
             "score": round(self.score, 4),
             "runners_up": [c.as_dict() for c in self.runners_up],
             "rejected": [r.as_dict() for r in self.rejected],
@@ -157,7 +168,11 @@ Binding = Bound | Weak | Unbound
 
 def is_valid_candidate(candidate: Candidate, item: Item,
                        settings: Settings) -> tuple[bool, str, str]:
-    """Whether a candidate could be the study this news item is about.
+    """Whether a candidate could be the study this news item is about (V1-V4).
+
+    These rules read only what the discovery response carried, so they cost
+    nothing and run before any abstract is looked up. V5 is asked separately,
+    after resolution: see `has_usable_abstract`.
 
     Checked **before** scoring, and a failure discards the candidate rather
     than down-weighting it: a news article scoring 0.55 against itself is
@@ -193,36 +208,31 @@ def is_valid_candidate(candidate: Candidate, item: Item,
     if allowed and kind and kind not in allowed:
         return False, "V4", f"work type '{candidate.type}' is not research"
 
-    # V5 — the invariant. Without an abstract there is nothing to verify
-    # against, however well the title matches.
-    if not (candidate.abstract or "").strip():
-        return False, "V5", "no abstract: cannot serve as a verification substrate"
-
     return True, "", "valid"
 
 
-def _get_json(url: str, *, user_agent: str, timeout: int) -> dict[str, Any]:
-    request = urllib.request.Request(
-        url, headers={"User-Agent": user_agent, "Accept": "application/json"}
-    )
-    try:
-        with urllib.request.urlopen(request, timeout=timeout) as response:
-            return json.loads(response.read().decode("utf-8"))
-    except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ValueError):
-        # A catalogue being unreachable must degrade to "no candidates",
-        # not abort the run — the other catalogue may still answer.
-        return {}
+def has_usable_abstract(candidate: Candidate,
+                        settings: Settings) -> tuple[bool, str, str]:
+    """V5 — the invariant. Without an abstract there is nothing to verify
+    against, however well the title matches.
 
+    A few words in the abstract field are not an abstract. Science's print news
+    pages carry a research-shaped DOI and their own standfirst there, so
+    accepting it would verify a story against itself (ADR-010).
 
-def _abstract_from_inverted_index(index: dict[str, list[int]] | None) -> str:
-    """OpenAlex stores abstracts as {word: [positions]}. Rebuild the prose."""
-    if not index:
-        return ""
-    positions: list[tuple[int, str]] = []
-    for word, spots in index.items():
-        positions.extend((spot, word) for spot in spots)
-    positions.sort()
-    return " ".join(word for _, word in positions)
+    Asked only once the catalogue chain has had its chance (ADR-008), so that a
+    gap in the discovering catalogue is not mistaken for a missing abstract.
+
+    Returns (ok, rule, reason).
+    """
+    length = abstracts.text_length(candidate.abstract)
+    if not length:
+        return False, "V5", "no abstract: cannot serve as a verification substrate"
+    minimum = int(settings.pipeline.get("binding", "min_abstract_chars"))
+    if length < minimum:
+        return False, "V5", (f"abstract field holds {length} characters, under the "
+                             f"{minimum} of a real abstract: likely a standfirst")
+    return True, "", "valid"
 
 
 def _query_terms(item: Item, *, limit: int = 12) -> str:
@@ -250,7 +260,7 @@ def _date_window(item: Item, settings: Settings) -> tuple[str, str]:
     )
 
 
-def _search_openalex(item: Item, settings: Settings, agent: str, timeout: int) -> list[Candidate]:
+def _search_openalex(item: Item, settings: Settings, http: dict[str, Any]) -> list[Candidate]:
     start, end = _date_window(item, settings)
     per_page = int(settings.pipeline.get("binding", "max_candidates"))
     query = urllib.parse.urlencode({
@@ -259,7 +269,7 @@ def _search_openalex(item: Item, settings: Settings, agent: str, timeout: int) -
         "per-page": min(per_page, 50),
         "select": "doi,title,abstract_inverted_index,publication_date,type,primary_location",
     })
-    payload = _get_json(f"{OPENALEX}?{query}", user_agent=agent, timeout=timeout)
+    payload = abstracts.get_json(f"{abstracts.OPENALEX}?{query}", **http)
 
     out: list[Candidate] = []
     for work in payload.get("results", []) or []:
@@ -269,7 +279,7 @@ def _search_openalex(item: Item, settings: Settings, agent: str, timeout: int) -
         out.append(Candidate(
             doi=(work.get("doi") or "").replace("https://doi.org/", "") or None,
             title=str(work.get("title") or ""),
-            abstract=_abstract_from_inverted_index(work.get("abstract_inverted_index")),
+            abstract=abstracts.from_inverted_index(work.get("abstract_inverted_index")),
             venue=venue,
             published=str(work.get("publication_date") or ""),
             type=work_type,
@@ -280,7 +290,7 @@ def _search_openalex(item: Item, settings: Settings, agent: str, timeout: int) -
     return out
 
 
-def _search_crossref(item: Item, settings: Settings, agent: str, timeout: int) -> list[Candidate]:
+def _search_crossref(item: Item, settings: Settings, http: dict[str, Any]) -> list[Candidate]:
     start, _ = _date_window(item, settings)
     rows = min(int(settings.pipeline.get("binding", "max_candidates")), 20)
     query = urllib.parse.urlencode({
@@ -289,7 +299,7 @@ def _search_crossref(item: Item, settings: Settings, agent: str, timeout: int) -
         "rows": rows,
         "select": "DOI,title,abstract,container-title,issued,type",
     })
-    payload = _get_json(f"{CROSSREF}?{query}", user_agent=agent, timeout=timeout)
+    payload = abstracts.get_json(f"{abstracts.CROSSREF}?{query}", **http)
 
     out: list[Candidate] = []
     for work in (payload.get("message") or {}).get("items", []) or []:
@@ -310,15 +320,10 @@ def _search_crossref(item: Item, settings: Settings, agent: str, timeout: int) -
     return out
 
 
-def _score(candidate: Candidate, item: Item, settings: Settings) -> Candidate:
-    """Rank a candidate against the news item.
-
-    Title overlap dominates. Date proximity and venue plausibility are
-    tie-breakers only — they must never carry a semantically unrelated paper
-    over the threshold on their own.
-    """
-    title_score = similarity(item.text, candidate.title)
-    abstract_score = similarity(item.text, candidate.abstract) if candidate.abstract else 0.0
+def _abstract_free_terms(candidate: Candidate, item: Item,
+                         settings: Settings) -> tuple[float, float, float]:
+    """Title, proximity and venue: everything known before a lookup."""
+    title = similarity(item.text, candidate.title)
 
     proximity = 0.0
     if candidate.published and item.published_at:
@@ -331,61 +336,125 @@ def _score(candidate: Candidate, item: Item, settings: Settings) -> Candidate:
             proximity = 0.0
 
     boosts = [normalize(v) for v in settings.pipeline.get("binding", "venue_boost", [])]
-    venue = normalize(candidate.venue)
-    venue_score = 1.0 if any(b and b in venue for b in boosts) else 0.0
+    name = normalize(candidate.venue)
+    venue = 1.0 if any(b and b in name for b in boosts) else 0.0
+    return title, proximity, venue
 
-    components = {
-        "title": round(title_score, 4),
-        "abstract": round(abstract_score, 4),
+
+def _lookup_rank(candidate: Candidate, item: Item, settings: Settings) -> float:
+    """Who is worth a lookup. Never a score: it is not stored or thresholded.
+
+    The abstract term is left out for every candidate, including those that
+    have one, so that a catalogue's coverage does not decide the order.
+    """
+    title, proximity, venue = _abstract_free_terms(candidate, item, settings)
+    return (W_TITLE * title + W_PROXIMITY * proximity + W_VENUE * venue) / (1 - W_ABSTRACT)
+
+
+def _score(candidate: Candidate, item: Item, settings: Settings) -> Candidate:
+    """Rank a candidate against the news item.
+
+    Title overlap dominates. Date proximity and venue plausibility are
+    tie-breakers only — they must never carry a semantically unrelated paper
+    over the threshold on their own.
+    """
+    title, proximity, venue = _abstract_free_terms(candidate, item, settings)
+    abstract = similarity(item.text, candidate.abstract) if candidate.abstract else 0.0
+
+    candidate.components = {
+        "title": round(title, 4),
+        "abstract": round(abstract, 4),
         "proximity": round(proximity, 4),
-        "venue": venue_score,
+        "venue": venue,
     }
-    candidate.components = components
     candidate.score = round(
-        0.55 * title_score + 0.25 * abstract_score + 0.12 * proximity + 0.08 * venue_score,
+        W_TITLE * title + W_ABSTRACT * abstract + W_PROXIMITY * proximity + W_VENUE * venue,
         4,
     )
     return candidate
+
+
+def _resolve_abstracts(survivors: list[Candidate], item: Item, settings: Settings,
+                       http: dict[str, Any]) -> int:
+    """Fill the missing abstracts of the most promising candidates.
+
+    Only the top `resolve_top_n` are considered, which bounds the calls one
+    item can cause. Returns how many candidates might have been rescued but
+    fell outside that bound: failing on budget is not failing on evidence, and
+    the ledger has to say which it was.
+    """
+    top_n = int(settings.pipeline.get("binding", "resolve_top_n"))
+    min_chars = int(settings.pipeline.get("binding", "min_abstract_chars"))
+    ranked = sorted(survivors, key=lambda c: _lookup_rank(c, item, settings), reverse=True)
+
+    for candidate in ranked[:top_n]:
+        if not candidate.doi or has_usable_abstract(candidate, settings)[0]:
+            continue
+        found = abstracts.resolve(candidate.doi, skip=candidate.catalogue,
+                                  min_chars=min_chars, **http)
+        if found.text:
+            candidate.abstract, candidate.abstract_source = found.text, found.source
+
+    return sum(1 for c in ranked[top_n:]
+               if c.doi and not has_usable_abstract(c, settings)[0])
 
 
 def bind_item(item: Item, settings: Settings) -> Binding:
     """Identify the primary source behind a news item, or say honestly that we
     could not.
 
-    Validity is checked before scoring (see `is_valid_candidate`), so an
-    invalid candidate cannot be rescued by date proximity or venue prestige.
+    The order is fixed by ADR-008: discover, apply V1-V4, look up the missing
+    abstracts of the best few survivors, apply V5, then score. Validity comes
+    before scoring, so an invalid candidate cannot be rescued by date proximity
+    or venue prestige.
     Every rejection is retained on the result: the ledger must be able to
     distinguish "found a preprint" from "found nothing".
     """
-    agent = str(settings.pipeline.get("fetch", "user_agent"))
-    timeout = int(settings.pipeline.get("fetch", "timeout_seconds"))
+    http = {
+        "user_agent": str(settings.pipeline.get("fetch", "user_agent")),
+        "timeout": int(settings.pipeline.get("fetch", "timeout_seconds")),
+        "delay": float(settings.pipeline.get("fetch", "delay_seconds")),
+    }
     bound_at = float(settings.pipeline.get("binding", "bound_threshold"))
     weak_at = float(settings.pipeline.get("binding", "weak_threshold"))
 
-    candidates = _search_openalex(item, settings, agent, timeout)
+    candidates = _search_openalex(item, settings, http)
     if not candidates:
-        candidates = _search_crossref(item, settings, agent, timeout)
+        candidates = _search_crossref(item, settings, http)
 
     if not candidates:
         return Unbound(reason="no candidate returned by any catalogue")
 
-    valid: list[Candidate] = []
     rejected: list[Rejection] = []
-    for candidate in candidates:
-        if not candidate.title:
-            continue
-        ok, rule, reason = is_valid_candidate(candidate, item, settings)
-        if ok:
-            valid.append(candidate)
-        else:
-            rejected.append(Rejection(doi=candidate.doi, title=candidate.title,
-                                      rule=rule, reason=reason))
+
+    def keep(pool: list[Candidate], rule_set: Callable[[Candidate], tuple[bool, str, str]]
+             ) -> list[Candidate]:
+        kept: list[Candidate] = []
+        for candidate in pool:
+            ok, rule, reason = rule_set(candidate)
+            if ok:
+                kept.append(candidate)
+            else:
+                rejected.append(Rejection(doi=candidate.doi, title=candidate.title,
+                                          rule=rule, reason=reason))
+        return kept
+
+    survivors = keep([c for c in candidates if c.title],
+                     lambda c: is_valid_candidate(c, item, settings))
+    not_looked_up = _resolve_abstracts(survivors, item, settings, http)
+    valid = keep(survivors, lambda c: has_usable_abstract(c, settings))
 
     rejections = tuple(rejected)
+    budget_note = (
+        f"; {not_looked_up} candidate(s) without an abstract fell outside "
+        "binding.resolve_top_n and were not looked up"
+    ) if not_looked_up else ""
+
     if not valid:
         fired = ", ".join(sorted({r.rule for r in rejections})) or "none"
         return Unbound(
-            reason=f"all {len(rejections)} candidate(s) failed validity (rules: {fired})",
+            reason=(f"all {len(rejections)} candidate(s) failed validity "
+                    f"(rules: {fired}){budget_note}"),
             rejected=rejections,
         )
 
@@ -402,6 +471,6 @@ def bind_item(item: Item, settings: Settings) -> Binding:
 
     return Unbound(
         reason=(f"best valid candidate scored {best.score}, below the weak "
-                f"threshold {weak_at}"),
+                f"threshold {weak_at}{budget_note}"),
         rejected=rejections,
     )
